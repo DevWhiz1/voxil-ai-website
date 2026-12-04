@@ -14,6 +14,7 @@ export const SITE = {
     'https://www.linkedin.com/company/voxilai/',
     'https://clutch.co/profile/voxil-ai',
     'https://www.crunchbase.com/organization/voxil-ai',
+    'https://www.youtube.com/@voxilai',
   ],
   // Shown as "Last updated" on generated pages and used as dateModified.
   updated: '2026-09-26',
