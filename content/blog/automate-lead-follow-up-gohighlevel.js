@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'automate-lead-follow-up-gohighlevel',
   title: 'How to Automate Lead Follow-Up in GoHighLevel (So No Lead Goes Cold)',
-  metaTitle: 'Automate Lead Follow-Up in GoHighLevel | Voxil AI',
+  metaTitle: 'Automate Lead Follow-Up in GoHighLevel | Voxilai',
   description: 'Automate lead follow-up in GoHighLevel: instant reply, a 14-day multi-channel sequence, stop conditions and AI replies, with example timing and messages.',
   category: 'GoHighLevel',
   tags: ['Lead Generation'],

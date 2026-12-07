@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'ai-voice-agent-trends-2027',
   title: 'AI Voice Agent Trends 2027: What Service Businesses Should Prepare For',
-  metaTitle: 'AI Voice Agent Trends 2027: What to Prepare For | Voxil AI',
+  metaTitle: 'AI Voice Agent Trends 2027: What to Prepare For | Voxilai',
   description:
     'AI voice agent trends for 2027: multimodal agents, tighter compliance, cost shifts, CRM-native calling and how service businesses should plan phone automation now.',
   category: 'Guides',

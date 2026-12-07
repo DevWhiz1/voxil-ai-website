@@ -1,0 +1,342 @@
+{
+  "/case-studies/": {
+    "date": "2026-12-05",
+    "hash": "0e6874b3209d6f47"
+  },
+  "/case-studies/ecommerce-support-chatbot/": {
+    "date": "2026-12-05",
+    "hash": "8fa91f549f524670"
+  },
+  "/case-studies/finance-lead-qualification/": {
+    "date": "2026-12-05",
+    "hash": "0771ea4a1a845429"
+  },
+  "/case-studies/healthcare-patient-intake/": {
+    "date": "2026-12-05",
+    "hash": "854863d9a7ef6378"
+  },
+  "/case-studies/real-estate-listing-agent/": {
+    "date": "2026-12-05",
+    "hash": "ca513431c378fca1"
+  },
+  "/for-agencies/": {
+    "date": "2026-12-05",
+    "hash": "8df71eb1178a3e30"
+  },
+  "/for-agencies/per-project-overflow/": {
+    "date": "2026-12-05",
+    "hash": "6ad7123154886dc3"
+  },
+  "/for-agencies/white-label-ai-agents/": {
+    "date": "2026-12-05",
+    "hash": "ed6bbdcffc3f5602"
+  },
+  "/for-agencies/white-label-fulfillment/": {
+    "date": "2026-12-07",
+    "hash": "b38cbd61e3b7d840"
+  },
+  "/for-agencies/white-label-support-desk/": {
+    "date": "2026-12-07",
+    "hash": "6cedfa098054a96f"
+  },
+  "/industries/": {
+    "date": "2026-12-07",
+    "hash": "f6792201eb41ff69"
+  },
+  "/industries/chiropractic/": {
+    "date": "2026-12-07",
+    "hash": "b2eda6fbf4ee8210"
+  },
+  "/industries/fitness-gyms/": {
+    "date": "2026-12-07",
+    "hash": "6e8dff8cf6aa4081"
+  },
+  "/industries/home-services/": {
+    "date": "2026-12-07",
+    "hash": "a8c4d5f2ee9f3aac"
+  },
+  "/industries/hvac/": {
+    "date": "2026-12-07",
+    "hash": "515c7fa97144df11"
+  },
+  "/industries/insurance/": {
+    "date": "2026-12-07",
+    "hash": "f91b8f632921b203"
+  },
+  "/industries/law-firms/": {
+    "date": "2026-12-07",
+    "hash": "3c9b4d937d8d3144"
+  },
+  "/industries/med-spas/": {
+    "date": "2026-12-07",
+    "hash": "70ede130b710430f"
+  },
+  "/industries/medical-clinics/": {
+    "date": "2026-12-07",
+    "hash": "b2ced9b5ab9bef8c"
+  },
+  "/industries/real-estate/": {
+    "date": "2026-12-07",
+    "hash": "8c11c86d0f74fb35"
+  },
+  "/industries/roofing/": {
+    "date": "2026-12-07",
+    "hash": "dbc05c065a1bea1e"
+  },
+  "/industries/salons-beauty/": {
+    "date": "2026-12-07",
+    "hash": "c3adc66cbd317abf"
+  },
+  "/industries/solar/": {
+    "date": "2026-12-07",
+    "hash": "c6d06e668b043a38"
+  },
+  "/locations/": {
+    "date": "2026-12-05",
+    "hash": "937697ed20bbc802"
+  },
+  "/locations/australia/": {
+    "date": "2026-12-07",
+    "hash": "cdd32f1228141277"
+  },
+  "/locations/canada/": {
+    "date": "2026-12-07",
+    "hash": "2e6f2acc8ea63b2c"
+  },
+  "/locations/dubai-uae/": {
+    "date": "2026-12-07",
+    "hash": "7f2d4bec2b8cb18d"
+  },
+  "/locations/germany/": {
+    "date": "2026-12-07",
+    "hash": "d788fa94856b2708"
+  },
+  "/locations/netherlands/": {
+    "date": "2026-12-07",
+    "hash": "829ab5451871abbd"
+  },
+  "/locations/pakistan/": {
+    "date": "2026-12-07",
+    "hash": "22d373c0804f35e7"
+  },
+  "/locations/united-kingdom/": {
+    "date": "2026-12-07",
+    "hash": "d3f227549c5ae92f"
+  },
+  "/locations/united-states/": {
+    "date": "2026-12-07",
+    "hash": "7509bdcbf18f72b4"
+  },
+  "/portfolio/": {
+    "date": "2026-12-05",
+    "hash": "00fa0486ad3a23d2"
+  },
+  "/pricing/": {
+    "date": "2026-12-05",
+    "hash": "c3cde265e309e9be"
+  },
+  "/resources/": {
+    "date": "2026-12-05",
+    "hash": "289ef5e14bf79787"
+  },
+  "/resources/ai-agent-prompt-generator/": {
+    "date": "2026-12-05",
+    "hash": "9fd2375e3555a614"
+  },
+  "/resources/ai-automation-glossary/": {
+    "date": "2026-12-05",
+    "hash": "2043c06009d1522a"
+  },
+  "/resources/ai-chatbot-cost-calculator/": {
+    "date": "2026-12-05",
+    "hash": "203948f4a13bab59"
+  },
+  "/resources/ai-readiness-assessment/": {
+    "date": "2026-12-05",
+    "hash": "b16a66f754bfaa41"
+  },
+  "/resources/ai-roi-calculator/": {
+    "date": "2026-12-05",
+    "hash": "70f58041feb54390"
+  },
+  "/resources/ai-statistics-2026/": {
+    "date": "2026-12-07",
+    "hash": "d4512d9a8148acf2"
+  },
+  "/resources/ai-voice-agent-cost-calculator/": {
+    "date": "2026-12-05",
+    "hash": "9e12f898e1b2bd43"
+  },
+  "/resources/ai-voice-agent-scripts/": {
+    "date": "2026-12-05",
+    "hash": "d073e8b11fdfcf5b"
+  },
+  "/resources/automation-platform-picker/": {
+    "date": "2026-12-05",
+    "hash": "83109ef48a6b97ec"
+  },
+  "/resources/automation-savings-calculator/": {
+    "date": "2026-12-05",
+    "hash": "10ba42e49ed89a27"
+  },
+  "/resources/follow-up-templates/": {
+    "date": "2026-12-05",
+    "hash": "bf6d9a75d646a0c2"
+  },
+  "/resources/ghl-setup-checklist/": {
+    "date": "2026-12-05",
+    "hash": "8a81fb1bfb0b7d9b"
+  },
+  "/resources/lead-loss-calculator/": {
+    "date": "2026-12-05",
+    "hash": "6a9dcc0033cd8497"
+  },
+  "/resources/media-kit/": {
+    "date": "2026-12-05",
+    "hash": "0507c200a00a016b"
+  },
+  "/resources/sms-character-counter/": {
+    "date": "2026-12-05",
+    "hash": "ddeb48a9b92b82d8"
+  },
+  "/resources/speed-to-lead-scorecard/": {
+    "date": "2026-12-05",
+    "hash": "40d22315221a32d6"
+  },
+  "/resources/voice-ai-platform-picker/": {
+    "date": "2026-12-05",
+    "hash": "6cde8512185b870e"
+  },
+  "/services/": {
+    "date": "2026-12-05",
+    "hash": "b3084184071854ae"
+  },
+  "/services/ai-agent-development/": {
+    "date": "2026-12-05",
+    "hash": "3519018afdf4d6e4"
+  },
+  "/services/ai-appointment-booking/": {
+    "date": "2026-12-07",
+    "hash": "2cad802cb42415bb"
+  },
+  "/services/ai-call-analytics/": {
+    "date": "2026-12-05",
+    "hash": "d198847548ee9d41"
+  },
+  "/services/ai-chatbot-developer/": {
+    "date": "2026-12-07",
+    "hash": "e475bca3b419ea5a"
+  },
+  "/services/ai-customer-support/": {
+    "date": "2026-12-05",
+    "hash": "52499ce34dfeddac"
+  },
+  "/services/ai-document-processing/": {
+    "date": "2026-12-05",
+    "hash": "9f06a14f8494d5d2"
+  },
+  "/services/ai-email-automation/": {
+    "date": "2026-12-05",
+    "hash": "f0e6d5dad01bcb69"
+  },
+  "/services/ai-follow-up-system/": {
+    "date": "2026-12-07",
+    "hash": "1d6403a0182110d1"
+  },
+  "/services/ai-lead-reactivation/": {
+    "date": "2026-12-05",
+    "hash": "e6a4c7e89885f7ce"
+  },
+  "/services/ai-receptionist/": {
+    "date": "2026-12-07",
+    "hash": "6910b17ea8e7a85e"
+  },
+  "/services/ai-saas-development/": {
+    "date": "2026-12-05",
+    "hash": "81abc134db7d26d4"
+  },
+  "/services/ai-sdr-system/": {
+    "date": "2026-12-05",
+    "hash": "09b58a97e32320d5"
+  },
+  "/services/ai-voice-agents/": {
+    "date": "2026-12-07",
+    "hash": "83563900060249e1"
+  },
+  "/services/api-integration/": {
+    "date": "2026-12-05",
+    "hash": "60cf5ba8042c0148"
+  },
+  "/services/crm-automation/": {
+    "date": "2026-12-05",
+    "hash": "4142e4ca60006da9"
+  },
+  "/services/ghl-courses-onboarding/": {
+    "date": "2026-12-05",
+    "hash": "a32f186a95fae19b"
+  },
+  "/services/ghl-expert/": {
+    "date": "2026-12-07",
+    "hash": "52e05c325ded4be1"
+  },
+  "/services/ghl-migration/": {
+    "date": "2026-12-05",
+    "hash": "8248378640d30cbb"
+  },
+  "/services/ghl-setup/": {
+    "date": "2026-12-07",
+    "hash": "c3a7d72805d3eb3a"
+  },
+  "/services/ghl-snapshot/": {
+    "date": "2026-12-05",
+    "hash": "3e4a37b894f24128"
+  },
+  "/services/ghl-virtual-assistant/": {
+    "date": "2026-12-07",
+    "hash": "e4f2883236bae062"
+  },
+  "/services/ghl-white-label-saas/": {
+    "date": "2026-12-07",
+    "hash": "80c1f713cd7e98d6"
+  },
+  "/services/gohighlevel-ai/": {
+    "date": "2026-12-07",
+    "hash": "ad2b4e9856ed3973"
+  },
+  "/services/lead-capture-system/": {
+    "date": "2026-12-05",
+    "hash": "46a9fa14cb846e38"
+  },
+  "/services/multilingual-voice-agents/": {
+    "date": "2026-12-07",
+    "hash": "342ccfe44399b09b"
+  },
+  "/services/n8n-automation/": {
+    "date": "2026-12-05",
+    "hash": "0d58aa8f55e44d30"
+  },
+  "/services/retell-ai-setup/": {
+    "date": "2026-12-07",
+    "hash": "b05aff657eadaa32"
+  },
+  "/services/seo-paid-ads/": {
+    "date": "2026-12-05",
+    "hash": "bc1c666b614e84bd"
+  },
+  "/services/vapi-ai-integration/": {
+    "date": "2026-12-05",
+    "hash": "cea71697a7dcb30f"
+  },
+  "/services/website-design/": {
+    "date": "2026-12-05",
+    "hash": "8c3cdfdcb432f1ad"
+  },
+  "/services/whatsapp-automation/": {
+    "date": "2026-12-05",
+    "hash": "7014117cb06330fe"
+  },
+  "/services/workflow-automation/": {
+    "date": "2026-12-05",
+    "hash": "f9bacc002baf6cf5"
+  }
+}

@@ -3,12 +3,14 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-missed-call-text-back',
   title: 'GoHighLevel Missed Call Text-Back: Set It Up in 10 Minutes',
-  metaTitle: 'GoHighLevel Missed Call Text-Back Setup Guide | Voxil AI',
+  video: 'missed-call-text-back',
+  metaTitle: 'GoHighLevel Missed Call Text-Back Setup Guide | Voxilai',
   description: 'Set up GoHighLevel missed-call text-back in 10 minutes: the workflow trigger, message templates, after-hours logic, AI replies and mistakes to avoid.',
   category: 'GoHighLevel',
   tags: ['Lead Generation'],
   author: 'ahmad-ali',
   date: '2026-10-06',
+  updated: '2026-12-05',
   keywords: ['GoHighLevel missed call text back', 'missed call text back', 'GHL missed call workflow', 'missed call SMS', 'text back automation'],
   excerpt: 'The simplest automation in GoHighLevel and often the most profitable: text every missed caller within seconds. Here’s the setup, the messages and the mistakes to avoid.',
   takeaways: [
@@ -61,7 +63,7 @@ ${table(
 <p>Use an “if/else” branch on time of day. During business hours, promise a quick callback and alert the team. After hours, set expectations and offer a booking link, or let an AI agent take over the conversation immediately.</p>
 
 <h2>Upgrade it with AI</h2>
-<p>Text-back gets the conversation started. An AI agent can finish it. With GoHighLevel’s Conversation AI or a custom chatbot, replies such as “do you service Aurora?” or “can someone come tomorrow?” get an accurate answer and a booked appointment at 10pm on a Sunday. For callers who prefer to talk, an ${link('/services/ai-receptionist/', 'AI receptionist')} can answer the call itself so it’s never missed in the first place.</p>
+<p>Text-back gets the conversation started. An AI agent can finish it. With GoHighLevel’s Conversation AI or a custom chatbot, replies such as “do you service Aurora?” or “can someone come tomorrow?” get an accurate answer and a booked appointment at 10pm on a Sunday. Our ${link('/blog/gohighlevel-conversation-ai-setup/', 'GoHighLevel Conversation AI setup')} guide shows how to configure it. For callers who prefer to talk, an ${link('/services/ai-receptionist/', 'AI receptionist')} can answer the call itself so it’s never missed in the first place.</p>
 
 <h2>Mistakes to avoid</h2>
 <ul>

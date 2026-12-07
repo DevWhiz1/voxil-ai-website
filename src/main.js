@@ -21,3 +21,4 @@ import './js/common/blog-filter';
 import './js/common/resource-tools';
 import './js/common/resource-tools-2';
 import './js/common/calendly-loader';
+import './js/common/video-facade';

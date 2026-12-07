@@ -3,11 +3,12 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-fitness-studio',
   title: 'GoHighLevel for Fitness Studios: Member Acquisition and Retention Automation',
-  metaTitle: 'GoHighLevel for Gyms & Fitness Studios | Voxil AI',
+  metaTitle: 'GoHighLevel for Gyms & Fitness Studios | Voxilai',
   description: 'GoHighLevel for gyms and fitness studios: trial funnels, instant ad-lead follow-up, class reminders, no-show recovery and member retention automation.',
   category: 'Industry Guides',
   author: 'ahmad-ali',
   date: '2026-10-06',
+  updated: '2026-12-05',
   keywords: ['GoHighLevel for gyms', 'fitness studio automation', 'gym CRM', 'gym lead follow up', 'gym member retention automation'],
   excerpt: 'Gyms don’t have a lead problem; they have a follow-up problem. Here’s the GoHighLevel system that turns ad leads into trial visits, trials into members and members into regulars.',
   takeaways: [
@@ -39,7 +40,7 @@ ${table(
 )}
 
 <h2>1. Instant lead response</h2>
-<p>Leads from Facebook and Instagram ads cool down quickly. Connect lead forms to GoHighLevel and reply by SMS within a minute, using their name and goal. The Harvard Business Review research on lead response found that contacting leads within an hour made qualification far more likely ${cite('hbr-7x')}. DMs and comments can be handled the same way; see ${link('/blog/instagram-dm-automation-gohighlevel/', 'our Instagram DM automation guide')}.</p>
+<p>Leads from Facebook and Instagram ads cool down quickly. Connect lead forms to GoHighLevel and reply by SMS within a minute, using their name and goal. The Harvard Business Review research on lead response found that contacting leads within an hour made qualification far more likely ${cite('hbr-7x')}. DMs and comments can be handled the same way; see our guide to ${link('/blog/instagram-dm-automation-gohighlevel/', 'Instagram DM automation in GoHighLevel')}.</p>
 
 <h2>2. Trial booking and reminders</h2>
 <p>Let leads book a trial class directly from the text conversation or a booking page. Send a confirmation immediately, a reminder the evening before and one an hour before class with practical details. Read more about ${link('/blog/ai-booking-bots-appointment-rates/', 'how AI booking reduces no-shows')}.</p>

@@ -3,7 +3,7 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'how-to-choose-an-ai-automation-agency',
   title: 'How to Choose an AI Automation Agency: 12 Questions to Ask',
-  metaTitle: 'How to Choose an AI Automation Agency in 2026 | Voxil AI',
+  metaTitle: 'How to Choose an AI Automation Agency in 2026 | Voxilai',
   description: 'Hiring an AI automation agency? Ask these 12 questions about scope, ownership, data, testing, pricing and support before you sign, plus the red flags to avoid.',
   category: 'Guides',
   date: '2026-10-27',
@@ -71,7 +71,7 @@ ${callout('A quick test', 'Ask the agency to describe, in plain language, what h
 <h2>Agency, freelancer or in-house?</h2>
 <p>Freelancers can be great for a single well-defined workflow. An in-house hire makes sense once automation is core to how you operate and you have steady work for them. An agency fits in between: you get design, build, integration and support from one team, without hiring. Whichever you choose, the twelve questions above still apply.</p>
 
-<p>At Voxil AI you work directly with the people building your system, and you own everything we build. If you would like a second opinion on a proposal, or want to scope a first project, start with our ${link('/services/ai-automation-consultant/', 'AI automation consulting')} or ${link('/book-meeting.html', 'book a free call')}.</p>
+<p>At Voxilai you work directly with the people building your system, and you own everything we build. If you would like a second opinion on a proposal, or want to scope a first project, start with our ${link('/services/ai-automation-consultant/', 'AI automation consulting')} or ${link('/book-meeting.html', 'book a free call')}.</p>
 `,
   faqs: [
     { q: 'What does an AI automation agency do?', a: 'It designs, builds and maintains systems that use AI to handle business tasks, such as answering calls and chats, qualifying leads, booking appointments, processing documents and moving data between your tools.' },

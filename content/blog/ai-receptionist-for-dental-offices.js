@@ -3,9 +3,10 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-receptionist-for-dental-offices',
   title: 'AI Receptionist for Dental Offices: Answer Every Call and Fill the Schedule',
-  metaTitle: 'AI Receptionist for Dental Offices (2026 Guide) | Voxil AI',
+  metaTitle: 'AI Receptionist for Dental Offices (2026 Guide) | Voxilai',
   description: 'How an AI receptionist works in a dental office: new patient calls, booking, insurance questions, emergencies and recalls, plus HIPAA, integrations and costs.',
   category: 'Industry Guides',
+  updated: '2026-12-05',
   date: '2026-10-29',
   keywords: ['AI receptionist for dental office', 'AI receptionist for dentists', 'dental AI phone answering', 'AI for dental practices'],
   excerpt: 'New patients call once. If nobody answers, they call the next practice. Here’s how an AI receptionist answers, books and triages dental calls, and how to set one up safely.',
@@ -74,7 +75,7 @@ ${callout('The rule that keeps it safe', 'The AI books, informs and triages. It 
   <li><strong>Week 3:</strong> go live after hours and for overflow when the front desk doesn’t pick up.</li>
   <li><strong>After that:</strong> review call summaries weekly, refine answers, then add recall and reactivation calls.</li>
 </ol>
-<p>We build ${link('/services/ai-receptionist/', 'AI receptionists')} for dental and medical practices. See how it fits clinics on our ${link('/industries/medical-clinics/', 'medical clinics page')}, or ${link('/book-meeting.html', 'book a free call')} to talk through your practice.</p>
+<p>We build a done-for-you ${link('/services/ai-receptionist/', 'AI receptionist for small business')} for dental and medical practices. See how it fits clinics on our ${link('/industries/medical-clinics/', 'medical clinics page')}, or ${link('/book-meeting.html', 'book a free call')} to talk through your practice.</p>
 `,
   faqs: [
     { q: 'Can an AI receptionist book dental appointments?', a: 'Yes. Connected to your scheduling system or calendar, it can check availability, book, reschedule and cancel appointments, then send confirmation texts. Where a direct connection is not available, it captures the request for your team to confirm.' },

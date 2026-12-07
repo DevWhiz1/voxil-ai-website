@@ -3,12 +3,13 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'ai-for-med-spas',
   title: 'AI for Med Spas: Booking Automation, Instagram DMs and Client Retention',
-  metaTitle: 'AI for Med Spas: Booking, DMs & Retention | Voxil AI',
+  metaTitle: 'AI for Med Spas: Booking, DMs & Retention | Voxilai',
   description: 'How med spas use AI: instant Instagram and website replies, consultation booking with deposits, reminders and treatment-interval rebooking.',
   category: 'Industry Guides',
   tags: ['Chatbots & Automation'],
   author: 'abdul-moeez',
   date: '2026-10-09',
+  updated: '2026-12-05',
   keywords: ['AI for med spas', 'med spa automation', 'med spa booking', 'med spa Instagram DM automation', 'aesthetics clinic CRM'],
   excerpt: 'Med spa clients inquire late at night on Instagram and compare several clinics. Here’s how AI and automation help you reply first, book consultations and bring clients back on schedule.',
   takeaways: [
@@ -31,7 +32,7 @@ export default {
   <li>Offer two specific consultation times instead of a generic booking link.</li>
   <li>Collect a phone number and email for reminders.</li>
 </ul>
-<p>We cover the setup in ${link('/blog/instagram-dm-automation-gohighlevel/', 'Instagram DM automation with GoHighLevel')}.</p>
+<p>We cover the setup in ${link('/blog/instagram-dm-automation-gohighlevel/', 'Instagram DM automation in GoHighLevel')}.</p>
 
 ${callout('Medical boundaries', 'The assistant should never assess suitability, recommend treatments for a medical condition or discuss individual health details. Those questions belong in a consultation with a licensed provider, and the assistant should say so kindly.', '#0769b4')}
 

@@ -3,6 +3,7 @@ import { heroDecor } from './brand.js';
 // from the dark-premium primitives in src/styles/ui.css, so generated pages
 // look identical to the hand-written home page.
 import { SITE } from '../../content/site.js';
+import { VIDEOS } from '../../content/videos.js';
 import { arrow, icon, plus } from './icons.js';
 
 export { arrow, icon };
@@ -84,7 +85,7 @@ export const webPageSchema = ({ path, title, description }) => ({
   inLanguage: 'en',
   isPartOf: { '@id': `${SITE.url}/#website` },
   publisher: { '@id': ORG_ID },
-  dateModified: SITE.updated,
+  dateModified: '__UPDATED__',
   speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.answer-card'] },
 });
 
@@ -260,7 +261,9 @@ export const dataTable = ({ head, rows, caption }) => `
             </table>
           </div>`;
 
-export const updatedLine = (date = SITE.updated) => {
+export const updatedLine = (date) => {
+  // No date: the build stamps the page's real last-changed date.
+  if (!date) return '<time datetime="__UPDATED__">__UPDATED_LABEL__</time>';
   const d = new Date(`${date}T00:00:00Z`);
   const label = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
   return `<time datetime="${date}">${label}</time>`;
@@ -282,8 +285,70 @@ export const deepDive = (d, accent = '#1d8fe1') => {
           <div class="prose-ink mt-6">
             ${(d.paras ?? []).map((p) => `<p>${p}</p>`).join('\n            ')}
           </div>
+          ${d.video ? video({ key: d.video }).html : ''}
           ${d.html ?? ''}
         </div>
       </div>
     </section>`;
+};
+
+// ---------------------------------------------------------------------------
+// Video. Pass a YouTube id (or a key from content/videos.js); with no id
+// nothing is rendered. The embed is a click-to-load facade (thumbnail
+// + play button) so YouTube's player never slows the page. Returns the HTML
+// and the VideoObject schema to add to the page's schema list.
+//   video({ id, title, description, uploadDate: '2026-12-20', duration: 'PT1M15S', transcript: '<p>…</p>' })
+// ---------------------------------------------------------------------------
+export const video = (opts) => {
+  // { key } pulls a Voxilai Short from content/videos.js (vertical 9:16).
+  const v = opts.key ? { vertical: true, ...VIDEOS[opts.key], ...opts } : opts;
+  if (opts.key && !VIDEOS[opts.key]) throw new Error(`Unknown video key: ${opts.key}`);
+  const { id, title, description, uploadDate, duration, transcript, vertical, steps, caption = true } = v;
+  if (!id) return { html: '', schema: null };
+  const thumb = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+  const html = `
+          <figure class="video-embed${vertical ? ' video-embed--short' : ''}" data-reveal>
+            <button type="button" class="video-facade" data-video-id="${esc(id)}" aria-label="Play video: ${esc(plain(title))}">
+              <img src="${thumb}" alt="${esc(plain(title))}" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="video-play" aria-hidden="true"></span>
+            </button>
+            ${caption ? `<figcaption class="text-tagline-3 mt-2 text-secondary/60">${opts.key ? '<span class="video-badge">Real build, every step on screen</span>' : ''}${title}</figcaption>` : ''}
+            ${caption && steps?.length ? `<div class="video-steps mt-4"><p class="text-tagline-2 font-semibold text-secondary">What this real build shows</p><ol class="mt-2 list-decimal space-y-1 pl-5 text-tagline-2 text-secondary/70">${steps.map((st) => `<li>${st}</li>`).join('')}</ol></div>` : ''}
+            ${transcript ? `<details class="video-transcript mt-3"><summary class="cursor-pointer text-tagline-2 font-semibold text-secondary">Read the transcript</summary><div class="prose-ink mt-3">${transcript}</div></details>` : ''}
+          </figure>`;
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: plain(title),
+    description: plain(description ?? title) + (steps?.length ? ` Steps shown: ${steps.map(plain).join('; ')}.` : ''),
+    thumbnailUrl: [thumb],
+    uploadDate,
+    ...(duration ? { duration } : {}),
+    contentUrl: `https://www.youtube.com/${vertical ? 'shorts/' : 'watch?v='}${id}`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
+    ...(transcript ? { transcript: plain(transcript) } : {}),
+    publisher: { '@id': ORG_ID },
+  };
+  return { html, schema };
+};
+
+// A row of Voxilai Shorts (keys from content/videos.js), each with its title
+// and an optional link to the page that covers the topic. Returns html + schemas.
+export const videoGallery = (keys, { links = true, self = '' } = {}) => {
+  const items = keys.map((key) => ({ key, v: VIDEOS[key], ...video({ key, caption: false }) }));
+  const html = `
+        <div class="video-gallery">
+          ${items
+            .map(
+              ({ v, html: h }) => `
+          <div class="video-gallery-item">
+            ${h}
+            <span class="video-badge mt-3">Real build, every step on screen</span>
+            <h3 class="text-tagline-2 mt-1.5 font-semibold text-secondary">${v.title}</h3>
+            ${links && v.href && v.href !== self ? `<a href="${v.href}" class="link-arrow mt-1.5 text-tagline-3 text-primary-600">${v.short}${arrow()}</a>` : ''}
+          </div>`
+            )
+            .join('')}
+        </div>`;
+  return { html, schemas: items.map((i) => i.schema) };
 };

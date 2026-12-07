@@ -2,7 +2,7 @@
 // /portfolio/<slug>/ and a card in the "Websites" tab of /portfolio/.
 //
 // These are DEMO designs for fictional businesses, built to show the kind of
-// funnel Voxil AI delivers. Pages are labeled as demos, set to noindex and
+// funnel Voxilai delivers. Pages are labeled as demos, set to noindex and
 // excluded from the sitemap, so they never compete with real pages in search.
 // Keep brand names clearly fictional and avoid real company names.
 

@@ -3,7 +3,7 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-patient-intake',
   title: 'AI Patient Intake: Automate New Patient Calls, Forms and Scheduling',
-  metaTitle: 'AI Patient Intake: Calls, Forms & Scheduling | Voxil AI',
+  metaTitle: 'AI Patient Intake: Calls, Forms & Scheduling | Voxilai',
   description: 'How AI patient intake works: voice agents that answer new patient calls, collect details, verify insurance info, book visits and route urgent calls, HIPAA-ready.',
   category: 'Industry Guides',
   date: '2026-11-08',

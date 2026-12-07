@@ -1,6 +1,6 @@
 // Location page content. Each entry is unique local copy, markets, areas,
 // industries and compliance notes, so no two pages are near-duplicates.
-// Voxil AI is remote-first: never claim a local office or street address here.
+// Voxilai is remote-first: never claim a local office or street address here.
 
 const city = (name, state) => ({ '@type': 'City', name, containedInPlace: { '@type': 'State', name: state } });
 const country = (name) => ({ '@type': 'Country', name });
@@ -8,12 +8,59 @@ const country = (name) => ({ '@type': 'Country', name });
 const TCPA = 'Outbound AI calls and texts to US numbers fall under the TCPA and FCC rules, the FCC confirmed in 2024 that AI-generated voices count as "artificial" voices, so automated outbound calls need prior express consent.';
 
 export default {
+  // ------------------------------------------------------- UNITED STATES
+  // One national page. The old city pages 301 here (see vercel.json).
+  'united-states': {
+    shortName: 'the US',
+    title: 'AI Automation Agency USA | AI Receptionists | Voxilai',
+    h1: 'AI automation agency serving <span class="text-gradient-teal">the United States</span>',
+    description: 'AI receptionists, missed-call text-back and booking automation for US service businesses, in every time zone. Prices in USD. Book a free missed-lead audit.',
+    lead: 'AI receptionists, missed-call text-back, online booking and follow-up for US service businesses, from New York to Los Angeles, set up for you and managed in your time zone.',
+    answer: 'Voxilai builds <strong>AI receptionists, missed-call text-back and booking automation for US service businesses</strong>: home services, clinics, real estate, law firms and med spas. The AI answers 24/7 in every US time zone, books into your calendar and texts you a summary. Prices are in USD and most systems go live in 7 to 10 days.',
+    tzShort: 'ET · CT · MT · PT',
+    languages: 'EN · ES',
+    pills: ['All 50 states', 'ET · CT · MT · PT', 'English & Spanish', 'Prices in USD'],
+    marketTitle: 'US callers expect an answer the first time they ring',
+    market: [
+      'Across the US, the business that answers first usually gets the job. A homeowner with a broken AC, a patient looking for a same-week appointment or a buyer asking about a listing will try the next number on Google if nobody picks up. Staffing a phone line every evening and weekend is expensive, so most small teams let those calls go to voicemail.',
+      'An AI receptionist closes that gap. It answers every call in your business name, books the job into your calendar, texts back anyone who hangs up, and passes urgent calls to you. We set it up for you, test it on real calls and keep improving it each month.',
+      'We work with US clients remotely over video calls and messages, and schedule calls inside your business hours whether you are on Eastern, Central, Mountain or Pacific time. Every price is in US dollars and listed on our <a href="/pricing/">pricing page</a>.',
+    ],
+    industries: ['home-services', 'hvac', 'medical-clinics', 'real-estate', 'law-firms', 'med-spas'],
+    areas: ['New York', 'Los Angeles', 'Chicago', 'Houston', 'Dallas', 'Austin', 'San Antonio', 'Phoenix', 'Philadelphia', 'San Diego', 'San Francisco', 'San Jose', 'Seattle', 'Portland', 'Denver', 'Salt Lake City', 'Las Vegas', 'Sacramento', 'Miami', 'Tampa', 'Orlando', 'Atlanta', 'Charlotte', 'Raleigh', 'Nashville', 'Boston', 'Washington DC', 'Detroit', 'Minneapolis', 'Kansas City'],
+    services: ['ai-receptionist', 'ai-appointment-booking', 'ai-follow-up-system', 'ai-voice-agents', 'ai-lead-reactivation', 'ghl-setup'],
+    servicesLead: 'Most US clients start with call answering and booking, then add follow-up for old leads and quotes.',
+    compliance: {
+      title: 'US calling and texting rules (TCPA)',
+      text: `${TCPA} Inbound calls (customers calling you) are the simplest case. For outbound calls and marketing texts we only contact people who have opted in, include opt-out wording in every text, and keep a record of consent. Some states, such as California and Florida, add their own rules on call recording and telemarketing, so recording disclosures are set per state.`,
+    },
+    faqs: [
+      { q: 'Do you work with businesses in every US state?', a: 'Yes. We work remotely, so location does not matter. The AI answers calls 24/7 in every US time zone, and we schedule setup calls inside your business hours.' },
+      { q: 'Are your prices in US dollars?', a: 'Yes. Every price on our pricing page is in USD, from the Starter plan at a $200 setup fee and $97 per month to the AI Voice Receptionist at $697 setup, $297 per month and $0.40 per minute of calls the AI answers.' },
+      { q: 'Can the AI answer in English and Spanish?', a: 'Yes. It can detect the caller’s language and reply in English or Spanish, which matters for many businesses in Texas, Florida, California and New York.' },
+      { q: 'Do I need a new phone number?', a: 'No. You forward your existing business number to the AI all the time, after hours only, or when you do not pick up, so customers keep calling the number they know.' },
+      { q: 'Is AI calling legal in the US?', a: 'Answering inbound calls with AI is common and allowed. Outbound AI calls and marketing texts need prior consent under the TCPA. We only set up outbound calling to people who have opted in, and we recommend checking your plans with your own lawyer.' },
+    ],
+    deepDive: [
+      {
+        eyebrow: 'Coverage',
+        title: 'Every US time zone, one team',
+        paras: [
+          'The AI itself works around the clock, so a 10pm call in Phoenix is answered the same way as a 9am call in Boston. For setup and check-ins, we book calls inside your working hours: Eastern, Central, Mountain or Pacific.',
+          'Whether your business is in New York, Los Angeles, Chicago, Houston, Miami, Phoenix or a small town, the setup, the plans and the prices are the same.',
+        ],
+      },
+    ],
+    schemaPlace: country('United States'),
+    nearby: ['canada'],
+  },
+
   // ------------------------------------------------------------- US EAST
   'new-york': {
     shortName: 'New York',
     description: 'New York AI automation agency: AI voice agents, receptionists and CRM automation for real estate, law firms, finance and healthcare. Free strategy call.',
     lead: 'AI receptionists, voice agents, chatbots and CRM automation for New York businesses that can’t afford to miss a call or let a lead wait, built by a senior team working in Eastern Time.',
-    answer: 'Voxil AI builds <strong>AI voice agents, chatbots and workflow automation for New York businesses</strong>, from Manhattan law firms and brokerages to Brooklyn clinics and Long Island home-service companies. Systems integrate with your CRM and calendar and go live in two to four weeks.',
+    answer: 'Voxilai builds <strong>AI voice agents, chatbots and workflow automation for New York businesses</strong>, from Manhattan law firms and brokerages to Brooklyn clinics and Long Island home-service companies. Systems integrate with your CRM and calendar and go live in two to four weeks.',
     tzShort: 'Eastern Time',
     languages: 'EN · ES',
     pills: ['Manhattan', 'Brooklyn', 'Queens', 'Long Island'],
@@ -50,7 +97,7 @@ export default {
   philadelphia: {
     description: 'Philadelphia AI automation: AI receptionists, voice agents and CRM automation for healthcare practices, law firms and home-service teams. Free call.',
     lead: 'Voice agents, chatbots and automation for Philadelphia’s healthcare, legal, education and home-service businesses, built to handle volume without adding headcount.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and automations for Philadelphia businesses</strong>, from Center City practices to Main Line and South Jersey service companies. Every system integrates with your existing tools and includes a supervised pilot before full launch.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and automations for Philadelphia businesses</strong>, from Center City practices to Main Line and South Jersey service companies. Every system integrates with your existing tools and includes a supervised pilot before full launch.',
     tzShort: 'Eastern Time',
     languages: 'EN · ES',
     pills: ['Center City', 'University City', 'Main Line', 'South Jersey'],
@@ -78,7 +125,7 @@ export default {
   charlotte: {
     description: 'Charlotte AI automation agency: AI voice agents, AI SDRs and CRM automation for insurance, financial services, real estate and home services.',
     lead: 'AI SDRs, voice agents, chatbots and CRM automation for Charlotte’s financial services, insurance, real-estate and home-service businesses.',
-    answer: 'Voxil AI builds <strong>AI voice agents, AI SDR systems and CRM automation for Charlotte businesses</strong>, helping banking, insurance, real-estate and home-service teams respond to every lead in seconds and keep pipelines moving without extra headcount.',
+    answer: 'Voxilai builds <strong>AI voice agents, AI SDR systems and CRM automation for Charlotte businesses</strong>, helping banking, insurance, real-estate and home-service teams respond to every lead in seconds and keep pipelines moving without extra headcount.',
     tzShort: 'Eastern Time',
     languages: 'EN · ES',
     pills: ['Uptown', 'South End', 'Ballantyne', 'Lake Norman'],
@@ -106,7 +153,7 @@ export default {
   atlanta: {
     description: 'AI automation agency in Atlanta: AI receptionists, voice agents and GoHighLevel automation for home services, real estate and healthcare. Free call.',
     lead: 'AI receptionists, voice agents, GoHighLevel automation and workflow systems for Atlanta’s home-service, real-estate, healthcare and logistics businesses.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and GoHighLevel automation for Atlanta businesses</strong> across Metro Atlanta, from Buckhead brokerages to Alpharetta clinics and Gwinnett home-service companies, integrated with your CRM and live in weeks.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and GoHighLevel automation for Atlanta businesses</strong> across Metro Atlanta, from Buckhead brokerages to Alpharetta clinics and Gwinnett home-service companies, integrated with your CRM and live in weeks.',
     tzShort: 'Eastern Time',
     languages: 'EN · ES',
     pills: ['Buckhead', 'Midtown', 'Alpharetta', 'Marietta'],
@@ -134,7 +181,7 @@ export default {
   miami: {
     description: 'Bilingual AI automation for Miami: English and Spanish AI voice agents and WhatsApp chatbots for real estate, med spas and hospitality. Free call.',
     lead: 'Bilingual English-Spanish voice agents, WhatsApp bots and CRM automation for Miami’s real-estate, med-spa, hospitality and international-trade businesses.',
-    answer: 'Voxil AI builds <strong>bilingual AI voice agents, WhatsApp chatbots and CRM automation for Miami businesses</strong>. Agents switch between English and Spanish automatically, answer 24/7 and book directly into your calendar, ideal for South Florida’s international, always-on market.',
+    answer: 'Voxilai builds <strong>bilingual AI voice agents, WhatsApp chatbots and CRM automation for Miami businesses</strong>. Agents switch between English and Spanish automatically, answer 24/7 and book directly into your calendar, ideal for South Florida’s international, always-on market.',
     tzShort: 'Eastern Time',
     languages: 'EN · ES · PT',
     pills: ['Brickell', 'Miami Beach', 'Coral Gables', 'Fort Lauderdale'],
@@ -160,10 +207,10 @@ export default {
   },
 
   nashville: {
-    title: 'Nashville AI Agency & Automation Services | Voxil AI',
+    title: 'Nashville AI Agency & Automation Services | Voxilai',
     description: 'Nashville AI agency: AI automation for small businesses, from AI receptionists and booking to CRM automation for clinics and home services. Free call.',
     lead: 'AI receptionists, voice agents and automation for Nashville’s healthcare, home-service, real-estate and hospitality businesses, growing as fast as the city.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Nashville businesses</strong> in Middle Tennessee, helping practices, service companies and real-estate teams answer every inquiry and book appointments automatically.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Nashville businesses</strong> in Middle Tennessee, helping practices, service companies and real-estate teams answer every inquiry and book appointments automatically.',
     tzShort: 'Central Time',
     languages: 'EN · ES',
     pills: ['Downtown', 'The Gulch', 'Brentwood', 'Franklin'],
@@ -199,10 +246,10 @@ export default {
 
   // ---------------------------------------------------------- US CENTRAL
   chicago: {
-    title: 'Chicago Business Automation & AI Consulting | Voxil AI',
+    title: 'Chicago Business Automation & AI Consulting | Voxilai',
     description: 'Chicago business automation and AI consulting: workflow automation, AI voice agents and chatbots for professional services, healthcare and logistics.',
     lead: 'Voice agents, chatbots and workflow automation for Chicago’s professional-services, healthcare, logistics and home-service businesses, built with Illinois’ strict privacy rules in mind.',
-    answer: 'Voxil AI builds <strong>AI voice agents, chatbots, workflow and CRM automation for Chicago businesses</strong>, from Loop law firms and River North agencies to suburban clinics and contractors, designed around Illinois’ biometric and recording-consent laws.',
+    answer: 'Voxilai builds <strong>AI voice agents, chatbots, workflow and CRM automation for Chicago businesses</strong>, from Loop law firms and River North agencies to suburban clinics and contractors, designed around Illinois’ biometric and recording-consent laws.',
     tzShort: 'Central Time',
     languages: 'EN · ES · PL',
     pills: ['The Loop', 'River North', 'Naperville', 'Schaumburg'],
@@ -237,10 +284,10 @@ export default {
   },
 
   dallas: {
-    title: 'AI Business Automation Dallas | AI Integration | Voxil AI',
+    title: 'AI Business Automation Dallas | AI Integration | Voxilai',
     description: 'AI business automation in Dallas-Fort Worth: AI integration, workflow automation, voice agents and AI SDRs for real estate, roofing and B2B teams.',
     lead: 'AI SDRs, voice agents, GoHighLevel and CRM automation for DFW’s real-estate, insurance, roofing, HVAC and corporate sales teams.',
-    answer: 'Voxil AI builds <strong>AI voice agents, AI SDR systems and CRM automation for Dallas-Fort Worth businesses</strong>, from Uptown brokerages and Plano sales teams to roofing and HVAC companies across the Metroplex, integrated with your stack and live in weeks.',
+    answer: 'Voxilai builds <strong>AI voice agents, AI SDR systems and CRM automation for Dallas-Fort Worth businesses</strong>, from Uptown brokerages and Plano sales teams to roofing and HVAC companies across the Metroplex, integrated with your stack and live in weeks.',
     tzShort: 'Central Time',
     languages: 'EN · ES',
     pills: ['Uptown', 'Plano', 'Frisco', 'Fort Worth'],
@@ -275,10 +322,10 @@ export default {
   },
 
   houston: {
-    title: 'Houston AI Voice Agents & AI Automation | Voxil AI',
+    title: 'Houston AI Voice Agents & AI Automation | Voxilai',
     description: 'Houston AI voice agents and automation consulting: bilingual AI receptionists, call handling and CRM automation for clinics, HVAC and law firms. Free call.',
     lead: 'AI receptionists, bilingual voice agents and automation for Houston’s healthcare, energy, home-service and legal businesses.',
-    answer: 'Voxil AI builds <strong>AI receptionists, bilingual voice agents, chatbots and CRM automation for Houston businesses</strong>, from Texas Medical Center-area practices to HVAC, roofing and legal teams across Greater Houston, answering every call in English or Spanish, 24/7.',
+    answer: 'Voxilai builds <strong>AI receptionists, bilingual voice agents, chatbots and CRM automation for Houston businesses</strong>, from Texas Medical Center-area practices to HVAC, roofing and legal teams across Greater Houston, answering every call in English or Spanish, 24/7.',
     tzShort: 'Central Time',
     languages: 'EN · ES · VI',
     pills: ['Galleria', 'The Woodlands', 'Katy', 'Sugar Land'],
@@ -307,7 +354,7 @@ export default {
   'san-antonio': {
     description: 'Bilingual AI automation for San Antonio: English and Spanish AI receptionists and voice agents for healthcare, home services and law firms.',
     lead: 'Bilingual AI receptionists, voice agents and automation for San Antonio’s healthcare, home-service, legal and hospitality businesses.',
-    answer: 'Voxil AI builds <strong>bilingual AI receptionists, voice agents and automation for San Antonio businesses</strong>. Agents answer in English or Spanish, book appointments and follow up automatically, ideal for a city where bilingual service is the norm.',
+    answer: 'Voxilai builds <strong>bilingual AI receptionists, voice agents and automation for San Antonio businesses</strong>. Agents answer in English or Spanish, book appointments and follow up automatically, ideal for a city where bilingual service is the norm.',
     tzShort: 'Central Time',
     languages: 'EN · ES',
     pills: ['Downtown', 'Stone Oak', 'Alamo Heights', 'New Braunfels'],
@@ -335,7 +382,7 @@ export default {
   austin: {
     description: 'Austin AI automation agency: AI agents, chatbots, n8n and API automation for startups, tech companies and fast-growing service businesses. Free call.',
     lead: 'AI agents, SaaS builds, n8n and API automation for Austin startups, plus voice and chat automation for the service businesses keeping up with the city’s growth.',
-    answer: 'Voxil AI builds <strong>AI agents, AI SaaS products, n8n workflows and CRM automation for Austin businesses</strong>, from Domain-area startups adding AI features to Round Rock and Cedar Park service companies automating calls and follow-up.',
+    answer: 'Voxilai builds <strong>AI agents, AI SaaS products, n8n workflows and CRM automation for Austin businesses</strong>, from Domain-area startups adding AI features to Round Rock and Cedar Park service companies automating calls and follow-up.',
     tzShort: 'Central Time',
     languages: 'EN · ES',
     pills: ['Downtown', 'The Domain', 'Round Rock', 'Cedar Park'],
@@ -362,11 +409,11 @@ export default {
 
   // ------------------------------------------------------------- US WEST
   'los-angeles': {
-    title: 'AI Agency Los Angeles | AI Automation Services | Voxil AI',
+    title: 'AI Agency Los Angeles | AI Automation Services | Voxilai',
     h1: 'AI automation services in <span class="text-gradient-teal">Los Angeles</span>',
     description: 'Los Angeles AI agency building AI voice agents, chatbots and automation for med spas, real estate and legal teams. Fixed price, live in 2-4 weeks.',
     lead: 'Bilingual voice agents, chatbots and CRM automation for LA’s med-spa, real-estate, entertainment, ecommerce and legal businesses, California-compliant by design.',
-    answer: 'Voxil AI builds <strong>bilingual AI voice agents, chatbots and CRM automation for Los Angeles businesses</strong>, from Beverly Hills med spas and Santa Monica brands to Pasadena law firms, configured for California’s bot-disclosure, recording and privacy laws.',
+    answer: 'Voxilai builds <strong>bilingual AI voice agents, chatbots and CRM automation for Los Angeles businesses</strong>, from Beverly Hills med spas and Santa Monica brands to Pasadena law firms, configured for California’s bot-disclosure, recording and privacy laws.',
     tzShort: 'Pacific Time',
     languages: 'EN · ES · KO',
     pills: ['Santa Monica', 'Beverly Hills', 'Pasadena', 'Orange County'],
@@ -402,11 +449,11 @@ export default {
   },
 
   'san-francisco': {
-    title: 'AI Development & Consulting Company San Francisco | Voxil AI',
+    title: 'AI Development & Consulting Company San Francisco | Voxilai',
     h1: 'AI automation, AI SDRs and AI marketing for the <span class="text-gradient-teal">Bay Area</span>',
     description: 'San Francisco AI development and consulting: AI agent development, implementation and AI marketing automation for Bay Area teams. Free scoping call.',
     lead: 'Senior AI engineering for Bay Area startups and scale-ups, agents, RAG, SaaS features and integrations, plus voice, chat and CRM automation for customer-facing teams.',
-    answer: 'Voxil AI provides <strong>AI engineering and automation for San Francisco Bay Area companies</strong>: production AI agents, RAG chatbots, AI SaaS features, API integrations and self-hosted automation, delivered by a senior team that ships, at a fraction of Bay Area hiring costs.',
+    answer: 'Voxilai provides <strong>AI engineering and automation for San Francisco Bay Area companies</strong>: production AI agents, RAG chatbots, AI SaaS features, API integrations and self-hosted automation, delivered by a senior team that ships, at a fraction of Bay Area hiring costs.',
     tzShort: 'Pacific Time',
     languages: 'EN · ES · ZH',
     pills: ['SoMa', 'Financial District', 'Oakland', 'Palo Alto'],
@@ -444,7 +491,7 @@ export default {
   'san-jose': {
     description: 'AI automation agency in San Jose and Silicon Valley: AI agents, chatbots, API integration and AI SaaS development for tech and local businesses.',
     lead: 'AI agents, integrations and workflow automation for Silicon Valley companies, and voice and chat automation for the South Bay businesses that serve them.',
-    answer: 'Voxil AI builds <strong>AI agents, chatbots, API integrations and workflow automation for San Jose and Silicon Valley businesses</strong>, engineering-grade systems for tech teams and practical voice and chat automation for South Bay service providers.',
+    answer: 'Voxilai builds <strong>AI agents, chatbots, API integrations and workflow automation for San Jose and Silicon Valley businesses</strong>, engineering-grade systems for tech teams and practical voice and chat automation for South Bay service providers.',
     tzShort: 'Pacific Time',
     languages: 'EN · ES · VI',
     pills: ['Downtown SJ', 'Santa Clara', 'Sunnyvale', 'Mountain View'],
@@ -479,11 +526,11 @@ export default {
   },
 
   'san-diego': {
-    title: 'San Diego AI Consulting Services & Strategy | Voxil AI',
+    title: 'San Diego AI Consulting Services & Strategy | Voxilai',
     h1: 'AI consulting services in San Diego, <span class="text-gradient-teal">from strategy to automation</span>',
     description: 'San Diego AI consulting firm: AI strategy, readiness assessment and done-for-you AI agents, chatbots and automation. Fixed-price projects. Free call.',
     lead: 'Bilingual AI receptionists, voice agents and automation for San Diego’s healthcare, life-science, real-estate, hospitality and home-service businesses.',
-    answer: 'Voxil AI builds <strong>bilingual AI receptionists, voice agents, chatbots and CRM automation for San Diego businesses</strong>, from La Jolla practices to North County contractors, California-compliant and live in weeks.',
+    answer: 'Voxilai builds <strong>bilingual AI receptionists, voice agents, chatbots and CRM automation for San Diego businesses</strong>, from La Jolla practices to North County contractors, California-compliant and live in weeks.',
     tzShort: 'Pacific Time',
     languages: 'EN · ES',
     pills: ['Downtown', 'La Jolla', 'Carlsbad', 'Chula Vista'],
@@ -521,7 +568,7 @@ export default {
   seattle: {
     description: 'Seattle AI automation agency: AI agents, chatbots and voice agents for tech, healthcare and home services, deployed on AWS or Azure. Free call.',
     lead: 'AI agents, chatbots and workflow automation for Seattle’s tech, healthcare and professional-services companies, with Washington’s health-data and recording laws built in.',
-    answer: 'Voxil AI builds <strong>AI agents, chatbots, voice agents and workflow automation for Seattle businesses</strong>, from South Lake Union tech teams to Bellevue clinics and Eastside contractors, designed around Washington’s privacy and recording-consent rules.',
+    answer: 'Voxilai builds <strong>AI agents, chatbots, voice agents and workflow automation for Seattle businesses</strong>, from South Lake Union tech teams to Bellevue clinics and Eastside contractors, designed around Washington’s privacy and recording-consent rules.',
     tzShort: 'Pacific Time',
     languages: 'EN · ES · ZH',
     pills: ['South Lake Union', 'Bellevue', 'Redmond', 'Tacoma'],
@@ -549,7 +596,7 @@ export default {
   phoenix: {
     description: 'Phoenix AI automation agency: AI receptionists and voice agents for HVAC, solar, roofing and real estate, built for summer call surges. Free call.',
     lead: 'AI receptionists, voice agents and GoHighLevel automation for the Valley’s HVAC, solar, roofing, real-estate and home-service businesses.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, GoHighLevel and CRM automation for Phoenix-area businesses</strong>, helping HVAC, solar, roofing and real-estate teams across the Valley answer every call and book every job, even in peak summer.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, GoHighLevel and CRM automation for Phoenix-area businesses</strong>, helping HVAC, solar, roofing and real-estate teams across the Valley answer every call and book every job, even in peak summer.',
     tzShort: 'Mountain Standard Time',
     languages: 'EN · ES',
     pills: ['Scottsdale', 'Tempe', 'Mesa', 'Chandler'],
@@ -577,7 +624,7 @@ export default {
   denver: {
     description: 'Denver AI automation agency: AI voice agents, chatbots and workflow automation for roofing, home services, healthcare and fitness. Free strategy call.',
     lead: 'Voice agents, chatbots and workflow automation for Denver and Front Range businesses, home services, healthcare, real estate, fitness and tech.',
-    answer: 'Voxil AI builds <strong>AI voice agents, chatbots, workflow and CRM automation for Denver businesses</strong> across the Front Range, from Cherry Creek practices to Boulder startups and Aurora contractors, with Colorado’s emerging AI rules in mind.',
+    answer: 'Voxilai builds <strong>AI voice agents, chatbots, workflow and CRM automation for Denver businesses</strong> across the Front Range, from Cherry Creek practices to Boulder startups and Aurora contractors, with Colorado’s emerging AI rules in mind.',
     tzShort: 'Mountain Time',
     languages: 'EN · ES',
     pills: ['LoDo', 'Cherry Creek', 'Boulder', 'Aurora'],
@@ -605,11 +652,11 @@ export default {
   // -------------------------------------------------------- INTERNATIONAL
   'united-kingdom': {
     shortName: 'the UK',
-    title: 'AI Automation Agency UK | Voice Agents & Chatbots | Voxil AI',
+    title: 'AI Automation Agency UK | Voice Agents & Chatbots | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">the United Kingdom</span>',
     description: 'AI automation for UK businesses: AI voice agents, receptionists and WhatsApp chatbots, built for UK GDPR and PECR. London to Manchester. Free call.',
     lead: 'AI receptionists, voice agents, WhatsApp bots and CRM automation for UK businesses, UK GDPR- and PECR-aware, with British voices and working sessions in UK hours.',
-    answer: 'Voxil AI builds <strong>AI voice agents, receptionists, WhatsApp chatbots and CRM automation for UK businesses</strong>, in London, Manchester, Birmingham, Leeds, Glasgow and across the country, designed around UK GDPR, the Data Protection Act 2018 and PECR.',
+    answer: 'Voxilai builds <strong>AI voice agents, receptionists, WhatsApp chatbots and CRM automation for UK businesses</strong>, in London, Manchester, Birmingham, Leeds, Glasgow and across the country, designed around UK GDPR, the Data Protection Act 2018 and PECR.',
     tzShort: 'UK time (GMT/BST)',
     languages: 'EN-GB',
     pills: ['London', 'Manchester', 'Birmingham', 'Glasgow'],
@@ -645,11 +692,11 @@ export default {
 
   'dubai-uae': {
     shortName: 'Dubai & the UAE',
-    title: 'Conversational AI & AI Voice Agents Dubai, UAE | Voxil AI',
+    title: 'Conversational AI & AI Voice Agents Dubai, UAE | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">Dubai & the UAE</span>',
     description: 'Conversational AI in Dubai and the UAE: Arabic and English AI voice agents and WhatsApp chatbots for real estate, clinics and hospitality. Free call.',
     lead: 'Arabic and English voice agents, WhatsApp chatbots and CRM automation for real-estate, healthcare, hospitality and retail businesses in Dubai, Abu Dhabi and across the Emirates.',
-    answer: 'Voxil AI builds <strong>Arabic-English AI voice agents, WhatsApp chatbots and CRM automation for businesses in Dubai and the UAE</strong>. Systems handle inquiries around the clock on WhatsApp and phone, qualify leads and book viewings or appointments, built with the UAE PDPL in mind.',
+    answer: 'Voxilai builds <strong>Arabic-English AI voice agents, WhatsApp chatbots and CRM automation for businesses in Dubai and the UAE</strong>. Systems handle inquiries around the clock on WhatsApp and phone, qualify leads and book viewings or appointments, built with the UAE PDPL in mind.',
     tzShort: 'Gulf Standard Time',
     languages: 'EN · AR · HI · UR',
     pills: ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ras Al Khaimah'],
@@ -685,11 +732,11 @@ export default {
 
   canada: {
     shortName: 'Canada',
-    title: 'AI Automation Agency Canada | AI Voice Agents | Voxil AI',
+    title: 'AI Automation Agency Canada | AI Voice Agents | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">Canada</span>',
     description: 'AI automation for Canadian businesses: English and French AI voice agents, receptionists and chatbots, built for PIPEDA, Law 25 and CASL. Free call.',
     lead: 'English and French voice agents, AI receptionists, chatbots and CRM automation for Canadian businesses, designed around PIPEDA, Quebec’s Law 25 and CASL.',
-    answer: 'Voxil AI builds <strong>AI voice agents, receptionists, chatbots and CRM automation for Canadian businesses</strong> in Toronto, Vancouver, Montreal, Calgary, Ottawa and beyond, bilingual English-French where needed and compliant with Canada’s privacy and anti-spam laws.',
+    answer: 'Voxilai builds <strong>AI voice agents, receptionists, chatbots and CRM automation for Canadian businesses</strong> in Toronto, Vancouver, Montreal, Calgary, Ottawa and beyond, bilingual English-French where needed and compliant with Canada’s privacy and anti-spam laws.',
     tzShort: 'ET · CT · MT · PT',
     languages: 'EN · FR',
     pills: ['Toronto', 'Vancouver', 'Montreal', 'Calgary'],
@@ -716,11 +763,11 @@ export default {
 
   australia: {
     shortName: 'Australia',
-    title: 'AI Voice Agents Australia | AI Receptionists | Voxil AI',
+    title: 'AI Voice Agents Australia | AI Receptionists | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">Australia</span>',
     description: 'AI voice agents and AI receptionists for Australian businesses, with natural Australian voices. Privacy Act and Spam Act ready. Sydney to Perth. Free call.',
     lead: 'AI receptionists, voice agents, chatbots and GoHighLevel automation for Australian tradies, clinics, real-estate agencies and service businesses, with Australian voices and compliance built in.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Australian businesses</strong> in Sydney, Melbourne, Brisbane, Perth, Adelaide and regional centers, with Australian-accented voices and systems designed around the Privacy Act, Spam Act and Do Not Call Register.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Australian businesses</strong> in Sydney, Melbourne, Brisbane, Perth, Adelaide and regional centers, with Australian-accented voices and systems designed around the Privacy Act, Spam Act and Do Not Call Register.',
     tzShort: 'AEST · ACST · AWST',
     languages: 'EN-AU',
     pills: ['Sydney', 'Melbourne', 'Brisbane', 'Perth'],
@@ -756,11 +803,11 @@ export default {
 
   pakistan: {
     shortName: 'Pakistan',
-    title: 'AI Automation Agency Pakistan | Urdu AI Chatbots | Voxil AI',
-    h1: 'AI automation agency serving <span class="text-gradient-teal">Pakistan</span>',
-    description: 'AI automation in Pakistan: Urdu and English WhatsApp chatbots, AI voice agents and CRM automation for real estate, education and healthcare. Free call.',
-    lead: 'Urdu-English WhatsApp chatbots, voice agents and CRM automation for Pakistan’s real-estate, education, healthcare, ecommerce and export businesses.',
-    answer: 'Voxil AI builds <strong>Urdu and English WhatsApp chatbots, AI voice agents and CRM automation for businesses in Pakistan</strong>, in Karachi, Lahore, Islamabad and beyond, so inquiries on WhatsApp and phone are answered instantly and every lead is tracked.',
+    title: 'AI Automation Agency Pakistan | Urdu AI Chatbots | Voxilai',
+    h1: 'AI automation agency in Pakistan for <span class="text-gradient-teal">WhatsApp, calls and follow-up</span>',
+    description: 'AI automation agency in Pakistan: Urdu and English WhatsApp chatbots, AI voice agents and lead follow-up for real estate, schools, clinics and ecommerce.',
+    lead: 'Voxilai is an AI automation agency serving Pakistan, building Urdu-English WhatsApp chatbots, phone agents and automatic follow-up for real-estate, education, healthcare, ecommerce and export businesses.',
+    answer: 'As an <strong>AI automation agency for Pakistan</strong>, Voxilai builds WhatsApp chatbots and phone agents that reply in Urdu, Roman Urdu and English, answer common questions, book visits or appointments and pass serious buyers to your team. We work with businesses in Karachi, Lahore, Islamabad and beyond, on Pakistan Standard Time. Our plans are priced in US dollars, starting at a $200 setup fee and $97 per month; see the <a href="/pricing/" class="font-semibold text-primary-700 underline underline-offset-4">pricing page</a>.',
     tzShort: 'Pakistan Standard Time',
     languages: 'UR · EN',
     pills: ['Karachi', 'Lahore', 'Islamabad', 'Rawalpindi'],
@@ -780,16 +827,43 @@ export default {
     faqs: [
       { q: 'Can the chatbot understand Roman Urdu?', a: 'Yes. Our assistants understand Urdu script, Roman Urdu and English, and reply in the customer’s preferred style.' },
       { q: 'Do you build for overseas Pakistanis buying property?', a: 'Yes, real-estate bots that answer in English or Urdu across time zones, share project details and book calls with your sales team.' },
+      { q: 'Which AI automation agency in Pakistan builds Urdu WhatsApp chatbots?', a: 'Voxilai builds WhatsApp chatbots that understand Urdu script, Roman Urdu and English for businesses across Pakistan, from Karachi and Lahore to Islamabad and Peshawar.' },
+      { q: 'Do you charge in Pakistani rupees?', a: 'No. All our plans are priced in US dollars, and the same prices apply in every country. Full details are on our pricing page.' },
+      { q: 'Can you work with my business remotely from anywhere in Pakistan?', a: 'Yes. Setup, training and support happen over video calls and WhatsApp during Pakistan business hours, so location within Pakistan does not matter.' },
+      { q: 'Do you build WhatsApp chatbots for schools and academies in Pakistan?', a: 'Yes. A chatbot can answer admission, fee and timing questions in Urdu or English, share the prospectus and book campus visits or callbacks with your admissions team.' },
+      { q: 'How long does it take to go live?', a: 'Most of our plans are live in 7 days, and the AI Voice Receptionist in 10 days, once we have your information and access.' },
     ],
-    deepDive: {
-      eyebrow: 'Pakistan delivery',
-      title: 'Urdu-English WhatsApp that feeds a real CRM',
-      paras: [
-        'Most Pakistani sales conversations already live on WhatsApp. We replace scattered staff phones with a WhatsApp Business assistant that understands Urdu, Roman Urdu and English, shares approved prices or brochures, and logs every lead in a CRM.',
-        'Real-estate, education, clinics and ecommerce see the fastest payoff. Overseas buyer inquiries get answered across time zones instead of waiting for morning replies.',
-        'Start with <a href="/services/whatsapp-automation/">WhatsApp automation</a> or <a href="/book-meeting.html">book a PST call</a>.',
-      ],
-    },
+    deepDive: [
+      {
+        eyebrow: 'Pakistan delivery',
+        title: 'Urdu-English WhatsApp that feeds a real CRM',
+        paras: [
+          'Most Pakistani sales conversations already live on WhatsApp. We replace scattered staff phones with a WhatsApp Business assistant that understands Urdu, Roman Urdu and English, shares approved prices or brochures, and logs every lead in a CRM.',
+          'Real-estate, education, clinics and ecommerce see the fastest payoff. Overseas buyer inquiries get answered across time zones instead of waiting for morning replies.',
+          'Start with <a href="/services/whatsapp-automation/">WhatsApp automation</a> or <a href="/book-meeting.html">book a PST call</a>.',
+        ],
+      },
+      {
+        eyebrow: 'Use cases',
+        title: 'What an AI automation agency in Pakistan can take off your team',
+        paras: [
+          '<strong>Real estate and housing projects.</strong> The assistant answers questions about plot sizes, payment plans and location in Urdu or English, sends the approved brochure, asks whether the buyer is local or overseas and books a site visit or a call with your sales team. Overseas Pakistanis in the Gulf, UK or North America get a reply at any hour.',
+          '<strong>Schools, colleges and academies.</strong> Admission season brings the same questions hundreds of times: fees, timings, transport, test dates. The assistant answers them, shares the prospectus and books campus visits, and passes parents with specific concerns to your admissions office.',
+          '<strong>Clinics.</strong> The system handles booking, reminders and enquiry follow-up only: it shares doctor timings, books appointments and sends reminders on WhatsApp. Medical questions always go to your staff.',
+          '<strong>Ecommerce and cash-on-delivery stores.</strong> The assistant confirms new orders and delivery addresses on WhatsApp before dispatch, answers delivery and return questions, and sends order updates, so your team spends less time on routine messages.',
+          '<strong>Exporters and service companies.</strong> International enquiries are answered in English across time zones, with the key details collected so your team can quote the next morning.',
+        ],
+      },
+      {
+        eyebrow: 'Working with us',
+        title: 'How we work with businesses in Pakistan',
+        paras: [
+          'Everything starts with a free call on Pakistan Standard Time. We look at where your enquiries come from, which questions take up most of your team’s time and what a good outcome looks like: more site visits, more admissions or fewer missed orders.',
+          'We then write the answers with you in Urdu, Roman Urdu and English, connect WhatsApp and your phone line, test with your team and go live. You get a simple summary of every conversation and a clear path for staff to take over any chat.',
+          'Prices are the same as everywhere else, in US dollars only. See our <a href="/pricing/">pricing page</a> for the full plans.',
+        ],
+      },
+    ],
     schemaPlace: country('Pakistan'),
     nearby: ['dubai-uae', 'united-kingdom'],
   },
@@ -797,7 +871,7 @@ export default {
   london: {
     description: 'AI automation agency in London: AI receptionists, voice agents and WhatsApp chatbots for law firms, lettings, clinics and hospitality. UK GDPR ready.',
     lead: 'AI receptionists, voice agents, WhatsApp bots and CRM automation for London firms that can’t afford to miss a call, a viewing request or a new client inquiry.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, WhatsApp chatbots and CRM automation for London businesses</strong>, from City law firms and West End clinics to estate and lettings agents across Greater London, designed around UK GDPR and PECR and live in two to four weeks.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, WhatsApp chatbots and CRM automation for London businesses</strong>, from City law firms and West End clinics to estate and lettings agents across Greater London, designed around UK GDPR and PECR and live in two to four weeks.',
     tzShort: 'UK time (GMT/BST)',
     languages: 'EN-GB',
     pills: ['City of London', 'Canary Wharf', 'Shoreditch', 'Westminster'],
@@ -823,10 +897,10 @@ export default {
   },
 
   manchester: {
-    title: 'AI Automation Agency Manchester | AI Agents | Voxil AI',
+    title: 'AI Automation Agency Manchester | AI Agents | Voxilai',
     description: 'Manchester AI agency: AI receptionists, voice agents, WhatsApp bots and business automation for trades, clinics and professional firms. UK GDPR ready.',
     lead: 'AI receptionists, voice agents and workflow automation for Manchester businesses, from home-service trades to professional firms and fast-growing digital companies.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and workflow automation for Manchester and North West businesses</strong>, answering every call and inquiry instantly, booking jobs and appointments, and keeping your CRM up to date, all designed around UK GDPR and PECR.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and workflow automation for Manchester and North West businesses</strong>, answering every call and inquiry instantly, booking jobs and appointments, and keeping your CRM up to date, all designed around UK GDPR and PECR.',
     tzShort: 'UK time (GMT/BST)',
     languages: 'EN-GB',
     pills: ['City Centre', 'Salford', 'Trafford', 'Stockport'],
@@ -853,11 +927,11 @@ export default {
 
   europe: {
     shortName: 'Europe',
-    title: 'AI Automation Agency Europe | GDPR-Ready AI | Voxil AI',
+    title: 'AI Automation Agency Europe | GDPR-Ready AI | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">Europe</span>',
     description: 'GDPR-ready AI automation for European businesses: multilingual AI voice agents, receptionists and WhatsApp chatbots, designed for the EU AI Act.',
     lead: 'Multilingual AI voice agents, receptionists, WhatsApp chatbots and CRM automation for European businesses, designed around GDPR and the EU AI Act from day one.',
-    answer: 'Voxil AI builds <strong>GDPR-ready AI voice agents, chatbots and automation for businesses across the European Union</strong>. Agents speak your customers’ languages, disclose that they are AI as the EU AI Act requires, keep data handling documented, and connect to your CRM and calendar.',
+    answer: 'Voxilai builds <strong>GDPR-ready AI voice agents, chatbots and automation for businesses across the European Union</strong>. Agents speak your customers’ languages, disclose that they are AI as the EU AI Act requires, keep data handling documented, and connect to your CRM and calendar.',
     tzShort: 'CET · GMT · EET',
     languages: 'EN · DE · FR · NL · ES',
     pills: ['GDPR-ready', 'EU AI Act aware', 'Multilingual', 'WhatsApp-first'],
@@ -884,11 +958,11 @@ export default {
 
   ireland: {
     shortName: 'Ireland',
-    title: 'Conversational AI Consultancy Ireland | AI Agents | Voxil AI',
+    title: 'Conversational AI Consultancy Ireland | AI Agents | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">Ireland</span>',
     description: 'Conversational AI consultants in Ireland: custom AI agents, voice agents and WhatsApp chatbots integrated with your systems, GDPR-ready. Dublin to Mayo.',
     lead: 'AI receptionists, voice agents, WhatsApp chatbots and CRM automation for Irish businesses, GDPR-ready and built for customers who expect a fast, friendly reply.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and CRM automation for businesses in Ireland</strong>, from Dublin clinics and law firms to trades and property businesses in Cork, Galway and Limerick, with GDPR-ready data handling and natural English voices.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and CRM automation for businesses in Ireland</strong>, from Dublin clinics and law firms to trades and property businesses in Cork, Galway and Limerick, with GDPR-ready data handling and natural English voices.',
     tzShort: 'Irish time (GMT/IST)',
     languages: 'EN',
     pills: ['Dublin', 'Cork', 'Galway', 'Limerick'],
@@ -924,11 +998,11 @@ export default {
 
   netherlands: {
     shortName: 'the Netherlands',
-    title: 'Conversational AI Consultants Netherlands | Voxil AI',
+    title: 'Conversational AI Consultants Netherlands | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">the Netherlands</span>',
     description: 'Conversational AI consultants for Dutch businesses: Dutch and English voice agents and WhatsApp chatbots, GDPR-ready. Amsterdam to Eindhoven. Free call.',
     lead: 'Dutch and English voice agents, WhatsApp chatbots and CRM automation for businesses in the Netherlands, GDPR-ready and built for WhatsApp-first customers.',
-    answer: 'Voxil AI builds <strong>Dutch and English AI voice agents, WhatsApp chatbots and CRM automation for businesses in the Netherlands</strong>. Agents reply instantly on WhatsApp and phone, qualify inquiries, book appointments and connect to your CRM, with GDPR-ready data handling.',
+    answer: 'Voxilai builds <strong>Dutch and English AI voice agents, WhatsApp chatbots and CRM automation for businesses in the Netherlands</strong>. Agents reply instantly on WhatsApp and phone, qualify inquiries, book appointments and connect to your CRM, with GDPR-ready data handling.',
     tzShort: 'Central European Time',
     languages: 'NL · EN',
     pills: ['Amsterdam', 'Rotterdam', 'The Hague', 'Utrecht'],
@@ -964,11 +1038,11 @@ export default {
 
   germany: {
     shortName: 'Germany',
-    title: 'Conversational AI Consultancy Germany | AI Agents | Voxil AI',
+    title: 'Conversational AI Consultancy Germany | AI Agents | Voxilai',
     h1: 'AI automation agency serving <span class="text-gradient-teal">Germany</span>',
     description: 'Conversational AI consultants for German businesses: German-speaking voice agents, chatbots and AI agents, GDPR-ready with EU hosting options. Free call.',
     lead: 'German and English AI voice agents, chatbots and CRM automation for businesses in Germany, built for strict data protection and clear consent from the start.',
-    answer: 'Voxil AI builds <strong>German and English AI voice agents, chatbots and CRM automation for businesses in Germany</strong>. Systems follow GDPR and German consent rules for calls and recording, disclose that they are AI, and connect to your CRM and calendar.',
+    answer: 'Voxilai builds <strong>German and English AI voice agents, chatbots and CRM automation for businesses in Germany</strong>. Systems follow GDPR and German consent rules for calls and recording, disclose that they are AI, and connect to your CRM and calendar.',
     tzShort: 'Central European Time',
     languages: 'DE · EN',
     pills: ['Berlin', 'Munich', 'Hamburg', 'Frankfurt'],
@@ -1006,7 +1080,7 @@ export default {
   toronto: {
     description: 'AI automation agency in Toronto and the GTA: AI receptionists, voice agents and CRM automation for real estate, clinics and law firms. CASL aware.',
     lead: 'AI receptionists, voice agents and CRM automation for Toronto and GTA businesses, from Bay Street firms to clinics, brokerages and home-service companies.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Toronto and GTA businesses</strong>, answering every call and inquiry instantly, booking appointments and following up automatically, designed around PIPEDA and CASL.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Toronto and GTA businesses</strong>, answering every call and inquiry instantly, booking appointments and following up automatically, designed around PIPEDA and CASL.',
     tzShort: 'Eastern Time',
     languages: 'EN · FR',
     pills: ['Downtown', 'Mississauga', 'Markham', 'Vaughan'],
@@ -1034,7 +1108,7 @@ export default {
   vancouver: {
     description: 'Vancouver AI automation agency: multilingual AI receptionists and voice agents for real estate, clinics and hospitality. BC PIPA and CASL aware.',
     lead: 'Multilingual AI receptionists, voice agents and CRM automation for Vancouver businesses, from real-estate teams and clinics to tech and hospitality.',
-    answer: 'Voxil AI builds <strong>multilingual AI receptionists, voice agents, chatbots and CRM automation for Vancouver and Lower Mainland businesses</strong>, answering in English, Mandarin, Cantonese, Punjabi and more, and designed around BC privacy law and CASL.',
+    answer: 'Voxilai builds <strong>multilingual AI receptionists, voice agents, chatbots and CRM automation for Vancouver and Lower Mainland businesses</strong>, answering in English, Mandarin, Cantonese, Punjabi and more, and designed around BC privacy law and CASL.',
     tzShort: 'Pacific Time',
     languages: 'EN · ZH · PA',
     pills: ['Downtown', 'Burnaby', 'Richmond', 'Surrey'],
@@ -1062,7 +1136,7 @@ export default {
   sydney: {
     description: 'AI automation agency in Sydney: AI receptionists and voice agents for tradies, clinics and real estate, with Australian voices. Privacy Act ready.',
     lead: 'AI receptionists, voice agents and GoHighLevel automation for Sydney tradies, clinics, real-estate agencies and professional firms, with Australian voices and compliance built in.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Sydney businesses</strong>, from Parramatta trades to North Shore clinics and CBD firms, with Australian-accented voices and systems designed around the Privacy Act, Spam Act and Do Not Call Register.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Sydney businesses</strong>, from Parramatta trades to North Shore clinics and CBD firms, with Australian-accented voices and systems designed around the Privacy Act, Spam Act and Do Not Call Register.',
     tzShort: 'AEST/AEDT',
     languages: 'EN-AU',
     pills: ['CBD', 'Parramatta', 'North Sydney', 'Chatswood'],
@@ -1090,7 +1164,7 @@ export default {
   melbourne: {
     description: 'Melbourne AI automation agency: AI receptionists, voice agents and booking automation for clinics, trades, salons and fitness studios. Free call.',
     lead: 'AI receptionists, voice agents and CRM automation for Melbourne businesses, from trades and clinics to hospitality, education and real estate.',
-    answer: 'Voxil AI builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Melbourne businesses</strong>, answering every call and inquiry instantly, booking appointments and jobs, and following up automatically, with Australian voices and compliance built in.',
+    answer: 'Voxilai builds <strong>AI receptionists, voice agents, chatbots and CRM automation for Melbourne businesses</strong>, answering every call and inquiry instantly, booking appointments and jobs, and following up automatically, with Australian voices and compliance built in.',
     tzShort: 'AEST/AEDT',
     languages: 'EN-AU',
     pills: ['CBD', 'Southbank', 'Richmond', 'St Kilda'],

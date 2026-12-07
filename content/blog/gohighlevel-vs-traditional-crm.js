@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-vs-traditional-crm',
   title: 'GoHighLevel vs Traditional CRMs: Why All-in-One Wins for Service Businesses',
-  metaTitle: 'GoHighLevel vs Traditional CRMs for Service Firms | Voxil AI',
+  metaTitle: 'GoHighLevel vs Traditional CRMs for Service Firms | Voxilai',
   description: 'GoHighLevel vs traditional CRMs like Salesforce, Pipedrive and Zoho for service businesses: features, full-stack cost and when each is the better pick.',
   category: 'GoHighLevel',
   author: 'ahmad-ali',

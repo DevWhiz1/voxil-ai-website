@@ -6,7 +6,7 @@ const MS_MCP = 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-a
 export default {
   slug: 'connect-gohighlevel-to-copilot',
   title: 'How to Connect GoHighLevel to Microsoft Copilot (3 Ways)',
-  metaTitle: 'How to Connect GoHighLevel to Copilot (2026) | Voxil AI',
+  metaTitle: 'How to Connect GoHighLevel to Copilot (2026) | Voxilai',
   description: 'Connect GoHighLevel to Microsoft Copilot Studio: the HighLevel MCP server, a custom connector to the HighLevel API, or a no-code bridge, with security tips.',
   category: 'GoHighLevel',
   date: '2026-10-30',

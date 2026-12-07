@@ -3,7 +3,7 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-document-processing-guide',
   title: 'AI Document Processing: Automate Invoices, Forms and Intake',
-  metaTitle: 'AI Document Processing for Small Business (2026) | Voxil AI',
+  metaTitle: 'AI Document Processing for Small Business (2026) | Voxilai',
   description: 'How AI document processing turns invoices, forms, contracts and intake paperwork into clean data in your systems, with accuracy checks and human review.',
   category: 'Chatbots & Automation',
   date: '2026-10-27',

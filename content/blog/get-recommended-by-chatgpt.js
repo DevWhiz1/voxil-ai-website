@@ -3,12 +3,12 @@ import { callout, link, statGrid, table } from '../../scripts/lib/content-helper
 export default {
   slug: 'get-recommended-by-chatgpt',
   title: 'How to Get Your Business Recommended by ChatGPT, Perplexity & Google AI Overviews (AEO & GEO Guide)',
-  metaTitle: 'AEO & GEO Guide: Get Recommended by ChatGPT | Voxil AI',
+  metaTitle: 'AEO & GEO Guide: Get Recommended by ChatGPT | Voxilai',
   description: 'How to get your business recommended by ChatGPT, Perplexity and Google AI Overviews: the AEO and GEO content, schema and review signals that matter.',
   category: 'Guides',
   tags: ['Lead Generation'],
   date: '2026-08-12',
-  updated: '2026-09-26',
+  updated: '2026-11-10',
   keywords: ['answer engine optimization', 'generative engine optimization', 'AEO', 'GEO', 'get recommended by ChatGPT', 'AI Overviews SEO'],
   excerpt: 'Customers increasingly ask AI assistants for recommendations. Here’s how answer engines pick businesses to mention, and the practical steps that improve your odds.',
   takeaways: [

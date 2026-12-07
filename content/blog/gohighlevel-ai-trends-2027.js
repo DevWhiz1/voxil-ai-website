@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-ai-trends-2027',
   title: 'GoHighLevel AI Trends 2027: Conversation AI, Voice, Workflows & White-Label',
-  metaTitle: 'GoHighLevel AI Trends 2027: Voice & Workflows | Voxil AI',
+  metaTitle: 'GoHighLevel AI Trends 2027: Voice & Workflows | Voxilai',
   description:
     'GoHighLevel AI trends for 2027: Conversation AI, Voice AI, workflow design, SaaS mode and what agencies should standardize before the next wave of client demand.',
   category: 'GoHighLevel',
@@ -105,7 +105,7 @@ ${table(
   <li>Training so location managers know when to escalate</li>
   <li>Reporting that shows bookings and conversations, not vanity AI scores</li>
 </ul>
-<p>That ops layer is where ${link('/for-agencies/', 'Voxil AI for agencies')} fulfillment and ${link('/for-agencies/white-label-ai-agents/', 'white-label AI agents')} fit.</p>
+<p>That ops layer is where ${link('/for-agencies/', 'Voxilai for agencies')} fulfillment and ${link('/for-agencies/white-label-ai-agents/', 'white-label AI agents')} fit.</p>
 
 <h2>What to standardize before 2027 demand spikes</h2>
 <ol>

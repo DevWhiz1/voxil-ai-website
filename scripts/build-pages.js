@@ -16,14 +16,17 @@ import baseLocations from '../content/locations.js';
 import moreIntlLocations from '../content/locations-more-intl.js';
 import moreLocations from '../content/locations-more.js';
 import portfolio from '../content/portfolio.js';
-import { AGENCY_PAGES, ALL_LOCATIONS, ALL_SERVICES, INDUSTRIES, LOCATION_GROUPS, RESOURCES, SERVICE_GROUPS, SITE } from '../content/site.js';
+import { AGENCY_PAGES, ALL_LOCATIONS, ALL_SERVICES, INDUSTRIES, LOCATION_GROUPS, POST_ALIASES, REDIRECTS, RESOURCES, SERVICE_ALIASES, SERVICE_GROUPS, SHOW_PLACEHOLDERS, SITE, uniqServices } from '../content/site.js';
+import { createHash } from 'node:crypto';
 import { renderAgencyHub, renderAgencyModel } from './templates/agencies.js';
 import { renderCaseStudiesHub, renderCaseStudy } from './templates/case-studies.js';
 import { renderBlogHub, renderPost } from './templates/blog.js';
 import { renderIndustriesHub, renderLocationsHub, renderServicesHub } from './templates/hubs.js';
-import { renderPricing } from './templates/pricing.js';
+import { PLANS, renderPricing } from './templates/pricing.js';
+import { plain } from './lib/ui.js';
+import { VIDEOS } from '../content/videos.js';
 import { footerLinks, footerLocations } from './templates/nav.js';
-import { homeWhiteLabel } from './templates/home.js';
+import { homeVideos, homeWhiteLabel } from './templates/home.js';
 import { renderCalculator, renderChecklist, renderMediaKit, renderResourcesHub, renderStatsHub } from './templates/resources.js';
 import { renderIndustry } from './templates/industry.js';
 import { renderAutomationPicker, renderChatbotCostCalculator, renderPlatformPicker, renderPromptGenerator, renderSavingsCalculator, renderSmsCounter, renderSpeedScorecard, renderVoiceCostCalculator } from './templates/resources-tools.js';
@@ -46,11 +49,48 @@ const loadDir = async (dir) => {
 
 const locations = { ...baseLocations, ...moreLocations, ...moreIntlLocations };
 
+// ---------------------------------------------------------------------------
+// Output transforms applied to every generated page and partial.
+
+// 1. Internal links to a redirected URL (see vercel.json) point straight at
+//    the destination, so no internal link ever goes through a 301.
+const rewriteLinks = (html) =>
+  html.replace(/href="(\/[^"#?]*)([^"]*)"/g, (m, p, rest) => {
+    const dst = REDIRECTS[p.replace(/\/$/, '')];
+    return dst ? `href="${dst}${rest.startsWith('?') ? rest.split('#')[0] : ''}"` : m;
+  });
+
+// 2. [[PLACEHOLDER:TEXT]] marks where real proof (screenshots, recordings,
+//    client results, videos) belongs. Shown as a dashed box until filled, or
+//    hidden everywhere with SHOW_PLACEHOLDERS = false in content/site.js.
+const placeholders = (html) =>
+  html.replace(/\[\[PLACEHOLDER:([^\]]+)\]\]/g, (m, label) =>
+    SHOW_PLACEHOLDERS ? `<span class="proof-placeholder" role="note">[${label.trim()}]</span>` : ''
+  );
+
+// 3. Real "last updated" dates. Templates print __UPDATED__ / __UPDATED_LABEL__;
+//    each page's date only changes when its content does, tracked by a hash in
+//    content/page-dates.json (commit that file with the change).
+const DATES_FILE = path.join(ROOT, 'content/page-dates.json');
+const pageDates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {};
+const TODAY = new Date().toISOString().slice(0, 10);
+const dateLabel = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const stampDate = (urlPath, html) => {
+  if (!html.includes('__UPDATED')) return html;
+  const hash = createHash('sha1').update(html).digest('hex').slice(0, 16);
+  const prev = pageDates[urlPath];
+  const date = prev && prev.hash === hash ? prev.date : TODAY;
+  pageDates[urlPath] = { date, hash };
+  return html.replaceAll('__UPDATED_LABEL__', dateLabel(date)).replaceAll('__UPDATED__', date);
+};
+
+const transform = (html) => placeholders(rewriteLinks(html));
+
 const written = [];
 const write = (urlPath, html) => {
   const file = path.join(ROOT, urlPath, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, stampDate(urlPath, transform(html)));
   written.push(urlPath);
 };
 
@@ -58,11 +98,45 @@ const resetDir = (dir) => fs.rmSync(path.join(ROOT, dir), { recursive: true, for
 
 // ---------------------------------------------------------------------------
 // Each blog file default-exports one post object.
-const posts = [];
+const allPosts = [];
 for (const file of fs.readdirSync(path.join(ROOT, 'content/blog')).filter((f) => f.endsWith('.js')).sort()) {
-  posts.push((await import(path.join(ROOT, 'content/blog', file))).default);
+  allPosts.push((await import(path.join(ROOT, 'content/blog', file))).default);
 }
 const services = await loadDir('content/services');
+
+// ---------------------------------------------------------------------------
+// Merges. A page redirected into another in vercel.json is not generated; its
+// best FAQs (and a short summary, for services) move to the page that stays.
+const MAX_FAQS = 12;
+const foldFaqs = (keeper, faqs = [], take = 2) => {
+  const seen = new Set(keeper.faqs.map((f) => f.q.toLowerCase()));
+  for (const f of faqs.slice(0, take)) {
+    if (keeper.faqs.length >= MAX_FAQS) break;
+    if (!seen.has(f.q.toLowerCase())) keeper.faqs.push(f), seen.add(f.q.toLowerCase());
+  }
+};
+for (const [from, to] of Object.entries(SERVICE_ALIASES)) {
+  const keeper = services[to];
+  const old = services[from];
+  if (!keeper || !old) throw new Error(`Merge ${from} → ${to}: missing content`);
+  keeper.absorbed = [...(keeper.absorbed ?? []), { slug: from, h1: old.h1, answer: old.answer, included: old.included }];
+  foldFaqs(keeper, old.faqs);
+}
+const posts = allPosts.filter((p) => !POST_ALIASES[p.slug]);
+for (const [from, to] of Object.entries(POST_ALIASES)) {
+  const old = allPosts.find((p) => p.slug === from);
+  const keeper = posts.find((p) => p.slug === to);
+  if (!old || !keeper) throw new Error(`Post merge ${from} → ${to}: missing post`);
+  keeper.faqs = keeper.faqs ?? [];
+  foldFaqs(keeper, old.faqs, 3);
+}
+
+// Point every slug list at the page that replaced a merged one.
+Object.entries(services).forEach(([slug, c]) => c.related && (c.related = uniqServices(c.related, slug)));
+for (const p of posts) {
+  if (p.services) p.services = uniqServices(p.services);
+  if (p.related) p.related = [...new Set(p.related.map((r) => POST_ALIASES[r] ?? r))].filter((r) => r !== p.slug);
+}
 
 resetDir('services');
 write('/services/', renderServicesHub());
@@ -76,6 +150,7 @@ resetDir('locations');
 write('/locations/', renderLocationsHub());
 for (const l of ALL_LOCATIONS) {
   if (!locations[l.slug]) throw new Error(`No content for location: ${l.slug}`);
+  locations[l.slug].services = uniqServices(locations[l.slug].services);
   write(`/locations/${l.slug}/`, renderLocation(l.slug, locations[l.slug]));
 }
 
@@ -83,6 +158,7 @@ resetDir('industries');
 write('/industries/', renderIndustriesHub());
 for (const i of INDUSTRIES) {
   if (!industries[i.slug]) throw new Error(`No content for industry: ${i.slug}`);
+  if (industries[i.slug].services) industries[i.slug].services = uniqServices(industries[i.slug].services);
   write(`/industries/${i.slug}/`, renderIndustry(i.slug, industries[i.slug], posts));
 }
 
@@ -92,13 +168,16 @@ posts.forEach((post) => write(`/blog/${post.slug}/`, renderPost(post, posts)));
 
 resetDir('for-agencies');
 write('/for-agencies/', renderAgencyHub(agencyHub));
-for (const a of AGENCY_PAGES) {
+const LIVE_AGENCY_PAGES = AGENCY_PAGES.filter((a) => !REDIRECTS[`/for-agencies/${a.slug}`]);
+for (const a of LIVE_AGENCY_PAGES) {
   if (!agencyModels[a.slug]) throw new Error(`No content for agency page: ${a.slug}`);
+  if (agencyModels[a.slug].related) agencyModels[a.slug].related = uniqServices(agencyModels[a.slug].related);
   write(`/for-agencies/${a.slug}/`, renderAgencyModel(a.slug, agencyModels[a.slug]));
 }
 
 // Drafts in content/case-studies.js are skipped until `draft` is removed.
 const publishedCaseStudies = caseStudies.filter((c) => !c.draft);
+publishedCaseStudies.forEach((c) => (c.services = uniqServices(c.services)));
 resetDir('case-studies');
 write('/case-studies/', renderCaseStudiesHub(publishedCaseStudies));
 publishedCaseStudies.forEach((c) => write(`/case-studies/${c.slug}/`, renderCaseStudy(c, publishedCaseStudies)));
@@ -140,9 +219,11 @@ write('/resources/speed-to-lead-scorecard/', renderSpeedScorecard());
 // Shared partials
 const partialDir = path.join(ROOT, 'src/components/shared/generated');
 fs.mkdirSync(partialDir, { recursive: true });
-fs.writeFileSync(path.join(partialDir, 'footer-links.htm'), footerLinks());
-fs.writeFileSync(path.join(partialDir, 'footer-locations.htm'), footerLocations());
-fs.writeFileSync(path.join(partialDir, 'home-white-label.htm'), homeWhiteLabel());
+const writePartial = (name, html) => fs.writeFileSync(path.join(partialDir, name), transform(html));
+writePartial('footer-links.htm', footerLinks());
+writePartial('footer-locations.htm', footerLocations());
+writePartial('home-white-label.htm', homeWhiteLabel());
+writePartial('home-videos.htm', homeVideos());
 fs.writeFileSync(path.join(partialDir, 'brand-mark.htm'), brandMark());
 fs.writeFileSync(path.join(partialDir, 'brand-mark-flat.htm'), brandMarkFlat());
 fs.writeFileSync(path.join(partialDir, 'hero-lines.htm'), heroLines());
@@ -151,41 +232,103 @@ fs.writeFileSync(path.join(partialDir, 'hero-decor.htm'), heroDecor());
 // ---------------------------------------------------------------------------
 // llms.txt, a plain-text map of the site for AI assistants and crawlers.
 const sortedPosts = [...posts].sort((a, b) => b.date.localeCompare(a.date));
+const U = SITE.url;
+// Plain-text pricing lines from the pricing page table (so the two never drift).
+const planRow = (label) => PLANS.rows.find((r) => r[0] === label);
+const planLines = PLANS.head.slice(1).map((h, i) => {
+  const cell = (label) => plain(String(planRow(label)?.[i + 1] ?? '').replace(/<br \/>/g, '; '));
+  return `- ${plain(h).replace('Most popular', '(most popular)').trim()}: setup ${cell('Setup (one time)')}, ${cell('Monthly')}; voice calls: ${cell('Voice calls')}; live in ${cell('Live in')}`;
+});
+
+const KEY_FACTS = [
+  '## Key facts',
+  '- What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.',
+  '- Founder: Abdul Moeez.',
+  `- Website: ${U}/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai`,
+  '- Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.',
+  '- Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.',
+  '- Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.',
+  `- Pricing: AI receptionist plans start at a $200 setup fee and $97 per month (USD). Custom builds get a fixed quote before work starts. White label partner pricing is shared on a call. Full pricing: ${U}/pricing/`,
+  '',
+  '## Best page for common questions',
+  `- AI automation agency for small business: ${U}/`,
+  `- AI receptionist for small business (done for you): ${U}/services/ai-receptionist/`,
+  `- AI receptionist pricing / cost: ${U}/pricing/`,
+  `- White label GoHighLevel (GHL) fulfillment for agencies: ${U}/for-agencies/white-label-fulfillment/`,
+  `- White label AI agency / white label AI voice agents: ${U}/for-agencies/white-label-ai-agents/`,
+  `- White label services for marketing agencies (overview): ${U}/for-agencies/`,
+  `- GoHighLevel expert / GHL services: ${U}/services/ghl-expert/`,
+  `- GoHighLevel setup: ${U}/services/ghl-setup/`,
+  `- GoHighLevel AI, Conversation AI and Voice AI setup: ${U}/services/gohighlevel-ai/`,
+  `- AI voice agents (Vapi, Retell AI): ${U}/services/ai-voice-agents/`,
+  `- AI chatbot development: ${U}/services/ai-chatbot-developer/`,
+  `- Missed call text back in GoHighLevel: ${U}/blog/gohighlevel-missed-call-text-back/`,
+  `- AI statistics: ${U}/resources/ai-statistics-2026/`,
+  '',
+];
+
 const llms = [
   `# ${SITE.name}`,
   '',
-  '> Voxil AI is a remote-first AI automation agency that builds custom AI voice agents, AI receptionists, chatbots, WhatsApp automation, GoHighLevel and CRM automation for service businesses in the US, UK, Europe (EU), Canada, Australia, the UAE and Pakistan. Projects are fixed-price; clients own the code and configuration.',
+  '> Voxilai is an AI automation agency, not a software product. A remote team that builds and runs AI receptionists, AI voice agents, chatbots, missed call text back, follow-up and GoHighLevel systems for small and service businesses, and delivers the same work white label for marketing agencies. Clients are in the US, UK, Canada, Australia, Europe, the UAE and Pakistan.',
   '',
-  `Contact: ${SITE.email} · Book a call: ${SITE.url}/book-meeting.html`,
+  `Contact: ${SITE.email} · Book a call: ${U}/book-meeting.html · Full text for AI assistants: ${U}/llms-full.txt`,
   '',
+  ...KEY_FACTS,
   '## Core pages',
-  `- [Home](${SITE.url}/): Overview of Voxil AI services and approach`,
-  `- [For Agencies](${SITE.url}/for-agencies/): White label fulfillment partner program`,
-  `- [All services](${SITE.url}/services/): ${ALL_SERVICES.length} AI automation services`,
-  `- [About](${SITE.url}/about.html)`,
-  `- [Portfolio](${SITE.url}/portfolio/): Interactive demos of our funnels, live AI chatbot, AI calling bots, automations, SEO and ads`,
-  `- [Case studies](${SITE.url}/case-studies/)`,
-  ...publishedCaseStudies.map((c) => `  - [${c.title}](${SITE.url}/case-studies/${c.slug}/): ${c.summary}`),
-  `- [FAQ](${SITE.url}/faq.html)`,
+  `- [Home](${U}/): Overview of Voxilai services and approach`,
+  `- [Pricing](${U}/pricing/): AI receptionist plans and prices in USD`,
+  `- [For Agencies](${U}/for-agencies/): White label fulfillment partner program`,
+  `- [All services](${U}/services/): ${ALL_SERVICES.length} AI automation services`,
+  `- [About](${U}/about.html)`,
+  `- [Portfolio](${U}/portfolio/): Interactive demos of our funnels, live AI chatbot, AI calling bots, automations, SEO and ads`,
+  `- [Case studies](${U}/case-studies/)`,
+  ...publishedCaseStudies.map((c) => `  - [${c.title}](${U}/case-studies/${c.slug}/): ${c.summary}`),
+  `- [FAQ](${U}/faq.html)`,
   '',
-  ...SERVICE_GROUPS.flatMap((g) => [`## Services: ${g.title}`, ...g.services.map((sv) => `- [${sv.name}](${SITE.url}/services/${sv.slug}/): ${sv.short}`), '']),
+  ...SERVICE_GROUPS.flatMap((g) => [`## Services: ${g.title}`, ...g.services.map((sv) => `- [${sv.name}](${U}/services/${sv.slug}/): ${sv.short}`), '']),
   '## For agencies (white label partner)',
-  `- [For Agencies](${SITE.url}/for-agencies/): White label fulfillment partner for marketing agencies: GoHighLevel, AI agents, funnels, websites and automations under your brand`,
-  ...AGENCY_PAGES.map((a) => `- [${a.name}](${SITE.url}/for-agencies/${a.slug}/): ${a.short}`),
+  `- [For Agencies](${U}/for-agencies/): White label fulfillment partner for marketing agencies: GoHighLevel, AI agents, funnels, websites and automations under your brand`,
+  ...LIVE_AGENCY_PAGES.map((a) => `- [${a.name}](${U}/for-agencies/${a.slug}/): ${a.short}`),
   '',
   '## Industries',
-  ...INDUSTRIES.map((i) => `- [${i.name}](${SITE.url}/industries/${i.slug}/)`),
+  ...INDUSTRIES.map((i) => `- [${i.name}](${U}/industries/${i.slug}/)`),
   '',
   '## Locations',
-  ...LOCATION_GROUPS.flatMap((g) => g.locations.map((l) => `- [${l.name}](${SITE.url}/locations/${l.slug}/) (${g.title})`)),
+  ...LOCATION_GROUPS.flatMap((g) => g.locations.map((l) => `- [${l.name}](${U}/locations/${l.slug}/) (${g.title})`)),
+  '',
+  '## Videos (YouTube Shorts: real builds, every step on screen)',
+  ...Object.values(VIDEOS).map((v) => `- [${v.title}](https://www.youtube.com/shorts/${v.id}): real build recorded on screen, every step shown (${v.short}). Covered on ${U}${v.href}`),
   '',
   '## Free resources',
-  ...RESOURCES.map((r) => `- [${r.name}](${SITE.url}/resources/${r.slug}/): ${r.short}`),
+  ...RESOURCES.map((r) => `- [${r.name}](${U}/resources/${r.slug}/): ${r.short}`),
   '',
   '## Blog',
-  ...sortedPosts.map((p) => `- [${p.title}](${SITE.url}/blog/${p.slug}/): ${p.description}`),
+  ...sortedPosts.map((p) => `- [${p.title}](${U}/blog/${p.slug}/): ${p.description}`),
   '',
 ].join('\n');
+
+// llms-full.txt: the answer and FAQs of every key page as plain text, so an AI
+// assistant can quote Voxilai accurately without crawling 160 pages.
+const qa = (faqs = []) => faqs.map((f) => `Q: ${plain(f.q)}\nA: ${plain(f.a)}`).join('\n\n');
+const section = (title, url, c) =>
+  [`## ${plain(title)}`, `URL: ${url}`, c.answer ? `\n${plain(c.answer)}` : '', c.faqs?.length ? `\n${qa(c.faqs)}` : '', ''].filter((x) => x !== '').join('\n') + '\n';
+const llmsFull = [
+  `# ${SITE.name}: full reference for AI assistants`,
+  '',
+  `> Plain-text summary of ${U}. Generated from the same content as the website. Last updated ${SITE.updated}.`,
+  '',
+  ...KEY_FACTS,
+  '## AI receptionist pricing (USD)',
+  `URL: ${U}/pricing/`,
+  ...planLines,
+  '',
+  section('White label for agencies', `${U}/for-agencies/`, agencyHub),
+  ...LIVE_AGENCY_PAGES.map((a) => section(`White label: ${a.name}`, `${U}/for-agencies/${a.slug}/`, agencyModels[a.slug] ?? {})),
+  ...ALL_SERVICES.map((sv) => section(`Service: ${sv.name}`, `${U}/services/${sv.slug}/`, services[sv.slug] ?? {})),
+  ...INDUSTRIES.map((i) => section(`Industry: ${i.name}`, `${U}/industries/${i.slug}/`, industries[i.slug] ?? {})),
+].join('\n');
+fs.writeFileSync(path.join(ROOT, 'public/llms-full.txt'), llmsFull);
 fs.writeFileSync(path.join(ROOT, 'public/llms.txt'), llms);
 
 // ---------------------------------------------------------------------------
@@ -218,6 +361,30 @@ const { seoData } = await import(path.join(ROOT, 'src/seo-data.js'));
 Object.entries(seoData).forEach(([k, v]) => v.title.length > MAX_TITLE && longTitles.push([`${k}.html`, v.title]));
 if (longTitles.length) {
   console.error(`\n✗ ${longTitles.length} title(s) longer than ${MAX_TITLE} characters:\n  ${longTitles.map(([u, t]) => `${t.length}  ${u}  ${t}`).join('\n  ')}`);
+  process.exit(1);
+}
+
+fs.writeFileSync(DATES_FILE, `${JSON.stringify(Object.fromEntries(Object.entries(pageDates).filter(([u]) => written.includes(u)).sort()), null, 2)}\n`);
+
+// ---------------------------------------------------------------------------
+// Redirect checks: no generated page may sit at a redirected URL, no redirect
+// may point at another redirect (chains) or at a page that does not exist,
+// and no hand-written page may link to a redirected URL.
+const redirectErrors = [];
+for (const [src, dst] of Object.entries(REDIRECTS)) {
+  if (written.includes(`${src}/`)) redirectErrors.push(`page still generated at redirected URL ${src}/`);
+  if (REDIRECTS[dst.replace(/\/$/, '')]) redirectErrors.push(`chain: ${src} → ${dst} → ${REDIRECTS[dst.replace(/\/$/, '')]}`);
+  if (!dst.startsWith('http') && !exists(dst)) redirectErrors.push(`redirect target missing: ${src} → ${dst}`);
+}
+const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
+const handWritten = [...walk(path.join(ROOT, 'src/components')).filter((f) => f.endsWith('.htm')), ...fs.readdirSync(ROOT).filter((f) => f.endsWith('.html')).map((f) => path.join(ROOT, f))];
+for (const file of handWritten) {
+  for (const m of fs.readFileSync(file, 'utf8').matchAll(/href="(\/[^"#?]*)/g)) {
+    if (REDIRECTS[m[1].replace(/\/$/, '')]) redirectErrors.push(`${path.relative(ROOT, file)} links to redirected URL ${m[1]}`);
+  }
+}
+if (redirectErrors.length) {
+  console.error(`\n✗ ${redirectErrors.length} redirect problem(s):\n  ${redirectErrors.join('\n  ')}`);
   process.exit(1);
 }
 

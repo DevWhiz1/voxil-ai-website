@@ -3,12 +3,13 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'is-an-ai-receptionist-worth-it',
   title: 'Is an AI Receptionist Worth It in 2027? A Simple Way to Decide',
-  metaTitle: 'Is an AI Receptionist Worth It in 2027? | Voxil AI',
+  metaTitle: 'Is an AI Receptionist Worth It in 2027? | Voxilai',
   description:
     'Is an AI receptionist worth it for your business in 2027? A simple break-even check, the businesses it suits, the ones it doesn’t, and the questions to ask first.',
   category: 'Guides',
   tags: ['AI Calling Bots'],
   author: 'abdul-moeez',
+  updated: '2026-12-05',
   date: '2026-11-27',
   keywords: [
     'is an AI receptionist worth it',
@@ -44,7 +45,7 @@ ${table(
     ['$197 (Never-Miss-A-Job, trades)', '$400', 'Less than 1'],
     ['$297 + voice minutes (AI Voice Receptionist)', '$400', 'About 1 to 2, depending on minutes used'],
   ],
-  'Break-even examples using Voxil AI prices and a $400 job'
+  'Break-even examples using Voxilai prices and a $400 job'
 )}
 <p>These are examples using our ${link('/pricing/', 'AI receptionist pricing')} and an illustrative $400 job. Use your own numbers, or try the ${link('/resources/lead-loss-calculator/', 'Missed Call Calculator')}.</p>
 ${callout('In short', 'If one recovered job covers the month, and you miss more than a couple of calls a month, an AI receptionist is usually worth it.')}
@@ -69,7 +70,7 @@ ${statGrid(['zd-24-7-74', 'qualtrics-human-50'], '#1d8fe1')}
 <p>Customers want fast answers at any hour: 74% now expect 24/7 service because of AI ${cite('zd-24-7-74')}. They also want a way out: half of consumers worry AI will stop them reaching a human ${cite('qualtrics-human-50')}. A good AI receptionist does both, answering instantly and passing anything urgent or unusual to you.</p>
 
 <h2>AI receptionist or a person?</h2>
-<p>It doesn’t have to be one or the other. Many businesses let the AI handle after-hours calls, overflow and simple bookings, while a person handles the calls that need a human touch. Compare the options in ${link('/blog/ai-receptionist-vs-answering-service/', 'AI receptionist vs answering service')}.</p>
+<p>It doesn’t have to be one or the other. Many businesses let the AI handle after-hours calls, overflow and simple bookings, while a person handles the calls that need a human touch. Compare the options in ${link('/blog/ai-receptionist-vs-answering-service/', 'AI virtual receptionist vs live answering service')}.</p>
 
 <h2>How to test it without much risk</h2>
 <ol>
@@ -78,7 +79,7 @@ ${statGrid(['zd-24-7-74', 'qualtrics-human-50'], '#1d8fe1')}
   <li>Read every call summary for the first few weeks.</li>
   <li>Add AI voice answering if you’re still missing calls.</li>
 </ol>
-<p>Our plans come with a 30-day guarantee: if we don’t capture extra leads in your first 30 days, you don’t pay for month two. See the ${link('/services/ai-receptionist/', 'AI receptionist service')} or book a ${link('/book-meeting.html?source=blog', 'free missed-lead audit')}.</p>
+<p>Our plans come with a 30-day guarantee: if we don’t capture extra leads in your first 30 days, you don’t pay for month two. See our done-for-you ${link('/services/ai-receptionist/', 'AI receptionist for small business')} or book a ${link('/book-meeting.html?source=blog', 'free missed-lead audit')}.</p>
 `,
   faqs: [
     { q: 'Is an AI receptionist worth it for a small business?', a: 'Usually yes, if you get calls or messages every day and one recovered job covers the monthly price. It is not worth it if you get almost no enquiries.' },

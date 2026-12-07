@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-law-firms',
   title: 'GoHighLevel for Law Firms: Client Intake, Follow-Up and AI Automation',
-  metaTitle: 'GoHighLevel for Law Firms: Intake & Automation | Voxil AI',
+  metaTitle: 'GoHighLevel for Law Firms: Intake & Automation | Voxilai',
   description: 'GoHighLevel for law firms: 24/7 AI client intake, case-type pipelines, consultation booking, follow-up and case management integration.',
   category: 'Industry Guides',
   author: 'ahmad-ali',

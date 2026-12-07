@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'ai-automation-predictions-2027',
   title: 'AI Automation Predictions 2027: A Practical Plan for Service Businesses',
-  metaTitle: 'AI Automation Predictions 2027 | Service Biz Plan | Voxil AI',
+  metaTitle: 'AI Automation Predictions 2027 | Service Biz Plan | Voxilai',
   description:
     'AI automation predictions for 2027: where service businesses will see ROI, which projects to prioritize, budgets to expect and mistakes to avoid as AI becomes default operations.',
   category: 'Guides',

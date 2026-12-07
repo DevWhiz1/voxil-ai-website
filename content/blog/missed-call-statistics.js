@@ -3,12 +3,12 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'missed-call-statistics',
   title: 'Missed Call Statistics: What Unanswered Calls Really Cost Small Businesses',
-  metaTitle: 'Missed Call Statistics 2026: Cost of Missed Calls | Voxil AI',
+  metaTitle: 'Missed Call Statistics 2026: Cost of Missed Calls | Voxilai',
   description: 'Missed call statistics for small businesses: how many calls go unanswered, why speed matters and a simple formula for what missed calls cost you.',
   category: 'Statistics',
   tags: ['Lead Generation', 'AI Calling Bots'],
   date: '2026-01-20',
-  updated: '2026-09-26',
+  updated: '2026-11-10',
   keywords: ['missed call statistics', 'unanswered calls small business', 'cost of missed calls', 'missed call text back'],
   excerpt: 'How many small-business calls go unanswered, why callers rarely wait, and a simple formula to put a dollar figure on your missed calls.',
   takeaways: [

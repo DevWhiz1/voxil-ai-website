@@ -3,11 +3,11 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-small-business-statistics',
   title: 'AI in Small Business: 2026 Adoption Statistics and What They Mean',
-  metaTitle: 'AI Small Business Statistics 2026 | Voxil AI',
+  metaTitle: 'AI Small Business Statistics 2026 | Voxilai',
   description: 'AI small business statistics for 2026: who uses generative AI, time savings, productivity gains and where small businesses see the fastest return.',
   category: 'Statistics',
   date: '2026-05-12',
-  updated: '2026-09-26',
+  updated: '2026-11-10',
   keywords: ['AI small business statistics', 'small business AI adoption', 'SMB AI statistics', 'generative AI small business'],
   excerpt: 'Small businesses adopted generative AI remarkably fast. Here’s the data on adoption and time savings, and the use cases where SMBs see returns first.',
   takeaways: [

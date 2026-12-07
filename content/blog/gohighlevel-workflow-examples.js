@@ -3,11 +3,12 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-workflow-examples',
   title: '15 GoHighLevel Workflow Examples Every Service Business Should Set Up',
-  metaTitle: '15 GoHighLevel Workflow Examples (With Triggers) | Voxil AI',
+  metaTitle: '15 GoHighLevel Workflow Examples (With Triggers) | Voxilai',
   description: '15 GoHighLevel workflow examples with triggers, actions and stop conditions: lead response, booking, no-shows, reviews, reactivation and alerts.',
   category: 'GoHighLevel',
   author: 'ahmad-ali',
   date: '2026-10-08',
+  updated: '2026-12-05',
   keywords: ['GoHighLevel workflow examples', 'GHL workflows', 'GoHighLevel automation examples', 'GHL workflow templates', 'GoHighLevel triggers'],
   excerpt: 'The fifteen GoHighLevel workflows we set up most often, each with its trigger, actions and stop conditions, grouped by stage of the customer journey.',
   takeaways: [
@@ -83,6 +84,7 @@ ${table(
   <li>Review workflow history weekly for errors and skipped steps.</li>
   <li>Archive workflows you no longer use, so the account stays understandable.</li>
 </ul>
+<p>When a workflow needs to reach an app GoHighLevel doesn’t connect to, our ${link('/blog/make-gohighlevel-integration/', 'Make GoHighLevel integration')} guide shows how to send data out and back with webhooks.</p>
 <p>Want these built and tested for you? See our ${link('/services/gohighlevel-automation/', 'GoHighLevel automation service')} or start with the free ${link('/resources/ghl-setup-checklist/', 'GHL setup checklist')}.</p>
 `,
   faqs: [

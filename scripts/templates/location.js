@@ -21,32 +21,11 @@ import {
 const sharedFaqs = (l) => [
   {
     q: `Do you have an office in ${l.name}?`,
-    a: `Voxil AI is a remote-first agency. We serve ${l.name} businesses through video calls, shared workspaces and async updates, and schedule working sessions inside ${l.tzShort} business hours. Remote delivery keeps costs lower than a local agency while giving you the same senior team.`,
+    a: `Voxilai is a remote-first agency. We serve ${l.name} businesses through video calls, shared workspaces and async updates, and schedule working sessions inside ${l.tzShort} business hours. Remote delivery keeps costs lower than a local agency while giving you the same senior team.`,
   },
 ];
 
-// Indexable location pages only. Secondary city pages stay live for users who
-// land on them, but are noindex so they do not look like a thin doorway set.
-export const PRIMARY_LOCATIONS = [
-  'pakistan',
-  'germany',
-  'chicago',
-  'los-angeles',
-  'netherlands',
-  'new-york',
-  'san-jose',
-  'australia',
-  'san-diego',
-  'nashville',
-  'san-francisco',
-  'dallas',
-  'dubai-uae',
-  'ireland',
-  'united-kingdom',
-];
-
 export const renderLocation = (slug, l) => {
-  const isPrimary = PRIMARY_LOCATIONS.includes(slug);
   const meta = ALL_LOCATIONS.find((x) => x.slug === slug);
   const path = locationUrl(slug);
   const crumbs = [
@@ -58,8 +37,8 @@ export const renderLocation = (slug, l) => {
   const faqs = [...l.faqs, ...(local.faq ? [local.faq] : []), ...sharedFaqs({ name: l.shortName ?? meta.name, tzShort: l.tzShort })];
   const industries = l.industries.map((s) => INDUSTRIES.find((i) => i.slug === s));
   const group = LOCATION_GROUPS.find((g) => g.key === meta.group);
-  const nearby = ALL_LOCATIONS.filter((x) => x.slug !== slug && (x.group === meta.group || l.nearby?.includes(x.slug))).slice(0, 8);
-  const accent = meta.group.startsWith('us-') ? '#1d8fe1' : '#38bdf8';
+  const nearby = ALL_LOCATIONS.filter((x) => x.slug !== slug);
+  const accent = meta.group === 'north-america' ? '#1d8fe1' : '#38bdf8';
   const place = l.shortName ?? meta.name;
 
   const body = [
@@ -68,7 +47,7 @@ export const renderLocation = (slug, l) => {
       eyebrowText: `${meta.name} · ${group.title}`,
       accent,
       h1: l.h1 ?? `AI automation agency serving <span class="text-gradient-teal">${place}</span>`,
-      lead: isPrimary ? `${l.lead} We work with clients here remotely.` : l.lead,
+      lead: `${l.lead} We work with clients here remotely.`,
       answer: l.answer,
       answerLabel: 'At a glance',
       facts: [
@@ -148,6 +127,19 @@ export const renderLocation = (slug, l) => {
       </div>
     </section>`,
 
+
+    // --- Pricing ---
+    `
+    <section class="section-base section-pad-sm section-seam">
+      <div class="main-container relative z-10">
+        <div data-reveal class="rounded-2xl border border-secondary/[0.08] bg-white p-6 md:p-8">
+          <h2 class="text-heading-6 font-semibold text-secondary">Pricing for ${place}</h2>
+          <p class="text-tagline-2 mt-2 text-secondary/65">The same plans apply everywhere, priced in US dollars: from a $200 setup fee and $97 per month for missed-call text-back and booking, up to the AI Voice Receptionist at $697 setup, $297 per month and $0.40 per minute of calls the AI answers. <a href="/pricing/" class="font-semibold text-primary-700 underline underline-offset-4">See full pricing</a>.</p>
+          <p class="text-tagline-2 mt-3 text-secondary/65">Time zones covered: ${l.tzShort}. The AI answers 24/7; we book setup calls inside your business hours.</p>
+        </div>
+      </div>
+    </section>`,
+
     faqBlock({ faqs, title: `AI automation in ${place}: <span class="text-gradient-teal">FAQ</span>` }),
 
     // --- Nearby ---------------------------------------------------------
@@ -166,8 +158,8 @@ export const renderLocation = (slug, l) => {
   ].join('\n');
 
   // Keep titles within ~60 characters so Google shows them in full.
-  const longTitle = `AI Automation Agency in ${meta.name} | AI Voice Agents | Voxil AI`;
-  const title = l.title ?? (longTitle.length <= 60 ? longTitle : `AI Automation Agency in ${meta.name} | Voxil AI`);
+  const longTitle = `AI Automation Agency in ${meta.name} | AI Voice Agents | Voxilai`;
+  const title = l.title ?? (longTitle.length <= 60 ? longTitle : `AI Automation Agency in ${meta.name} | Voxilai`);
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -190,7 +182,6 @@ export const renderLocation = (slug, l) => {
     title,
     description: l.description,
     body,
-    robots: isPrimary ? undefined : 'noindex, follow',
     schema: [webPageSchema({ path, title, description: l.description }), serviceSchema, breadcrumbSchema(crumbs), faqSchema(faqs)],
   });
 };

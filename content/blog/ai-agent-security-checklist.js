@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'ai-agent-security-checklist',
   title: 'AI Agent Security and Privacy: A Practical Checklist for Businesses',
-  metaTitle: 'AI Agent Security & Privacy Checklist | Voxil AI',
+  metaTitle: 'AI Agent Security & Privacy Checklist | Voxilai',
   description: 'A practical AI agent security checklist: data minimization, access control, prompt injection, tool permissions, logging and vendor checks for chatbots.',
   category: 'Guides',
   tags: ['Chatbots & Automation'],

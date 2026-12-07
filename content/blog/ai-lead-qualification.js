@@ -3,12 +3,13 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'ai-lead-qualification',
   title: 'How AI Lead Qualification Works, and Where It Beats Human Reps',
-  metaTitle: 'How AI Lead Qualification Works (2026 Guide) | Voxil AI',
+  metaTitle: 'How AI Lead Qualification Works (2026 Guide) | Voxilai',
   description: 'How AI lead qualification works: questions, scoring and routing by voice, SMS and chat, where AI beats human reps, where it doesn’t, and how to start.',
   category: 'Lead Generation',
   tags: ['AI Calling Bots'],
   author: 'abdul-moeez',
   date: '2026-10-06',
+  updated: '2026-12-05',
   keywords: ['AI lead qualification', 'AI lead scoring', 'automated lead qualification', 'AI SDR', 'qualify leads with AI'],
   excerpt: 'AI qualifies leads by asking the right questions instantly, scoring the answers consistently and routing the best ones to your closers. Here’s how it works and where humans still win.',
   takeaways: [
@@ -66,7 +67,7 @@ ${table(
 ${callout('The best setup', 'AI handles the first conversation and the data; humans handle the conversations that close. Clear hand-off rules, with the full transcript attached, make the combination feel seamless to the lead.', '#0769b4')}
 
 <h2>Voice, SMS or chat?</h2>
-<p>Use the channel the lead chose. Form leads respond well to an instant call followed by a text. Ad leads on mobile often prefer SMS or DMs. Website visitors prefer chat. A good system uses one set of questions and scoring rules across all three. See ${link('/blog/ai-voice-calling-lead-generation/', 'our AI voice calling guide')} for phone-specific design.</p>
+<p>Use the channel the lead chose. Form leads respond well to an instant call followed by a text. Ad leads on mobile often prefer SMS or DMs. Website visitors prefer chat. A good system uses one set of questions and scoring rules across all three. See ${link('/blog/ai-voice-calling-lead-generation/', 'our AI voice calling guide')} for phone-specific design. If you run GoHighLevel and want leads qualified by text, read our ${link('/blog/closebot-review/', 'Closebot review')} before choosing a tool.</p>
 
 <h2>Rolling it out</h2>
 <ol>

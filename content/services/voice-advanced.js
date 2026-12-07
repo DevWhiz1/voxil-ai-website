@@ -2,7 +2,7 @@
 // agents, lead reactivation and call analytics.
 export default {
   'ai-call-center': {
-    title: 'AI Call Center Automation for Inbound & Outbound | Voxil AI',
+    title: 'AI Call Center Automation for Inbound & Outbound | Voxilai',
     description: 'AI call center automation: voice agents take overflow, after-hours and routine calls at scale, with live transfer, CRM logging and QA on every call.',
     h1: 'AI call center automation that <span class="text-gradient-warm">scales without hiring</span>',
     lead: 'AI voice agents take the routine calls your contact center handles all day, order status, bookings, verification and FAQs, so your human agents spend their time on the conversations that need them.',
@@ -78,7 +78,7 @@ export default {
   },
 
   'conversational-ivr': {
-    title: 'Conversational AI IVR: Replace Phone Menus | Voxil AI',
+    title: 'Conversational AI IVR: Replace Phone Menus | Voxilai',
     description: 'Replace “press 1 for sales” with a conversational AI IVR that understands callers, routes them correctly and resolves simple requests without a queue.',
     h1: 'A conversational IVR callers <span class="text-gradient-warm">don’t have to fight</span>',
     lead: 'Callers say what they need in their own words. The AI understands, answers simple requests itself and routes everything else to the right person, first time.',
@@ -151,11 +151,11 @@ export default {
   },
 
   'multilingual-voice-agents': {
-    title: 'Multilingual AI Voice Agents (Spanish, French+) | Voxil AI',
-    description: 'Multilingual AI voice agents that answer and call customers in Spanish, French, German, Arabic, Urdu and more, switching language automatically.',
-    h1: 'AI voice agents that speak <span class="text-gradient-warm">your customers’ language</span>',
-    lead: 'Serve every caller in their own language, at any hour, without hiring bilingual staff for every shift. The agent detects the language and replies naturally.',
-    answer: '<strong>Multilingual AI voice agents</strong> answer and place phone calls in several languages, detecting which one the caller speaks and switching automatically. They use the same knowledge, booking rules and CRM integration in every language, so Spanish, French or Arabic speakers get the same service as English speakers.',
+    title: 'Multilingual Voice AI & Spanish Voice AI Agents | Voxilai',
+    description: 'Multilingual voice AI that answers calls in Spanish, French, Arabic, Urdu and more, switching language automatically. Spanish voice AI for clinics, trades and apartments.',
+    h1: 'Multilingual and Spanish voice AI that speaks <span class="text-gradient-warm">your customers’ language</span>',
+    lead: 'Multilingual voice AI answers every caller in their own language, at any hour, without hiring bilingual staff for every shift. It hears which language the caller speaks and replies naturally.',
+    answer: '<strong>Multilingual voice AI</strong> is an AI phone agent that answers and makes calls in more than one language, noticing which language the caller speaks and switching to it without a menu. With <strong>Spanish voice AI</strong>, for example, Spanish-speaking callers get the same answers, booking and follow-up as English speakers. Every language uses one shared set of prices, policies and calendar rules, and your team gets the call summary in English.',
     serviceType: 'Multilingual AI voice agents',
     facts: [
       { label: 'Detection', value: 'Automatic' },
@@ -207,13 +207,40 @@ export default {
       { q: 'Which languages can the AI speak?', a: 'Most major languages, including Spanish, French, German, Portuguese, Italian, Dutch, Arabic, Hindi, Urdu, Mandarin and Korean. Quality varies by language and voice, so we test with native speakers before launch.' },
       { q: 'Does the caller have to choose a language?', a: 'No. The agent detects the language from what the caller says and responds in it, and can switch if the caller does.' },
       { q: 'Can my team read conversations in English?', a: 'Yes. Transcripts can be kept in the original language and summaries delivered in English.' },
+      { q: 'Can one phone number answer in both English and Spanish?', a: 'Yes. The same number and the same AI handle both. The caller simply starts speaking, and the AI replies in English or Spanish, switching if the caller does.' },
+      { q: 'Does Spanish voice AI understand different accents?', a: 'Modern speech recognition handles most common Spanish accents, but quality varies by voice and provider. We pick voices for your market and test with native speakers before launch.' },
+      { q: 'Can multilingual voice AI handle maintenance calls for apartment buildings?', a: 'Yes. It can take maintenance requests in the tenant’s language, sort emergencies from routine jobs, send urgent ones to the on-call contact and log the details in English for your team.' },
+      { q: 'Which languages work best for multilingual voice AI?', a: 'Widely spoken languages such as Spanish, French, German and Portuguese tend to have the most natural voices. Others, including Arabic, Urdu and Hindi, work well but need more testing with native speakers.' },
+      { q: 'How much does multilingual voice AI cost?', a: 'It depends on the languages, call volume and systems it connects to. Our standard plans are on the <a href="/pricing/" class="text-primary-600 underline underline-offset-4">pricing page</a>, and we confirm multilingual scope on a call.' },
       { q: 'Is translation accurate enough for medical or legal calls?', a: 'For booking, logistics and intake, yes. For clinical or legal advice, the agent should transfer to a qualified professional, as it would in English.' },
+    ],
+    deepDive: [
+      {
+        eyebrow: 'Use case',
+        title: 'Multilingual voice AI for apartments and property management',
+        paras: [
+          'Property managers take calls from tenants and applicants in many languages, often at night and at weekends when the office is closed. A multilingual voice AI can answer every one of those calls in the caller’s language and hand your team a clear English summary in the morning.',
+          '<strong>Maintenance requests.</strong> The AI asks for the unit number, what is wrong and whether it is an emergency, using your own rules: a burst pipe, no heat in winter, a gas smell or a lockout goes straight to the on-call contact; a dripping tap becomes a work order for the next business day. Tenants hear the next step in their own language, so fewer people call back to check.',
+          '<strong>Viewing and tour bookings.</strong> Applicants asking about an available unit can hear the rent range, move-in date and pet policy from your listing details, then book a viewing straight into the leasing calendar.',
+          '<strong>General questions.</strong> Office hours, parking, trash days, how to pay rent and who to contact. For anything about payments, the AI explains where to pay rather than taking card numbers on the call.',
+          '<strong>Hand-off.</strong> Complaints, lease disputes, legal notices and anything the AI is unsure about go to a person, with the conversation summarised in English so nobody has to translate before acting.',
+        ],
+      },
+      {
+        eyebrow: 'Spanish voice AI',
+        title: 'What good Spanish voice AI sounds like',
+        paras: [
+          'Spanish voice AI is more than an English script run through a translator. Callers notice when the words are stiff or the accent is wrong. We localise the answers for your market, for example Mexican, Caribbean or Spain Spanish, use the formal or informal “you” consistently, and make sure prices, dates and addresses are read the way Spanish speakers expect.',
+          'Many bilingual callers move between English and Spanish in the same sentence. The AI is set up to follow them rather than forcing one language, and to keep names, street names and product terms in their original form.',
+          'Before launch, native speakers place test calls covering bookings, emergencies, unclear answers and requests for a person, and we adjust the wording based on what they hear.',
+        ],
+      },
     ],
     related: ['ai-voice-agents', 'ai-receptionist', 'conversational-ivr', 'whatsapp-automation'],
   },
 
   'ai-lead-reactivation': {
-    title: 'AI Lead Reactivation: Revive Old Leads | Voxil AI',
+    title: 'AI Lead Reactivation: Revive Old Leads | Voxilai',
     description: 'AI lead reactivation: re-engage old leads and past customers with consent-based AI calls, SMS and email, and book the ones ready now into your calendar.',
     h1: 'Turn your old leads into <span class="text-gradient-warm">booked appointments</span>',
     lead: 'Your CRM is full of people who once asked about your services. AI reactivation campaigns reach them with a relevant reason, find who’s ready now and book them in.',
@@ -275,7 +302,7 @@ export default {
   },
 
   'ai-call-analytics': {
-    title: 'AI Call Analytics & Call QA Automation | Voxil AI',
+    title: 'AI Call Analytics & Call QA Automation | Voxilai',
     description: 'AI call analytics: transcribe, summarize and score every sales and support call, human or AI, to find lost deals, coach teams and spot why customers call.',
     h1: 'Know what happens on <span class="text-gradient-warm">every call</span>',
     lead: 'AI transcribes, summarizes and scores 100% of your calls, human and AI, so you can coach your team, catch problems early and understand why customers call.',

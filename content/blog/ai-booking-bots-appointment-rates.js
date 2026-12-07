@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'ai-booking-bots-appointment-rates',
   title: 'How AI Booking Bots Increase Appointment Rates and Cut No-Shows',
-  metaTitle: 'How AI Booking Bots Increase Appointment Rates | Voxil AI',
+  metaTitle: 'How AI Booking Bots Increase Appointment Rates | Voxilai',
   description: 'Why AI booking bots book more appointments and cut no-shows: instant replies, 24/7 booking and smart reminders, with examples and how to measure it.',
   category: 'AI Calling Bots',
   tags: ['Lead Generation'],

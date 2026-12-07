@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-real-estate',
   title: 'GoHighLevel for Real Estate Agents: The Complete Automation Guide (2026)',
-  metaTitle: 'GoHighLevel for Real Estate Agents (2026 Guide) | Voxil AI',
+  metaTitle: 'GoHighLevel for Real Estate Agents (2026 Guide) | Voxilai',
   description: 'GoHighLevel for real estate agents: buyer and seller pipelines, instant portal lead response, AI ISA calls, showing booking and long-term nurture.',
   category: 'Industry Guides',
   author: 'ahmad-ali',

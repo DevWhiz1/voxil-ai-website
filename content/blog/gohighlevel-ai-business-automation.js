@@ -3,12 +3,13 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-ai-business-automation',
   title: 'Complete Business Automation with GoHighLevel + AI: The 2026 Playbook',
-  metaTitle: 'Business Automation with GoHighLevel + AI (2026) | Voxil AI',
+  metaTitle: 'Business Automation with GoHighLevel + AI (2026) | Voxilai',
   description: 'Automate a service business end to end with GoHighLevel, AI calling bots, chatbots and Make.com or n8n: capture, qualify, book, deliver and review.',
   category: 'GoHighLevel',
   tags: ['Chatbots & Automation'],
   author: 'abdul-moeez',
   date: '2026-10-06',
+  updated: '2026-12-05',
   keywords: ['GoHighLevel automation', 'GoHighLevel AI', 'business automation', 'GHL Make.com integration', 'AI automation for small business'],
   excerpt: 'A practical blueprint for automating the whole customer journey: GoHighLevel as the hub, AI agents for conversations, and Make.com or n8n for everything GHL can’t do alone.',
   takeaways: [
@@ -56,7 +57,7 @@ ${callout('One rule', 'Every system writes back to GoHighLevel. If an AI agent b
   <li>Sending “technician on the way” texts from job-management status changes.</li>
   <li>Posting new-sale alerts to Slack with the deal value and source.</li>
 </ul>
-<p>Not sure which integration tool to use? Read our ${link('/blog/n8n-vs-make-vs-zapier/', 'n8n vs Make vs Zapier comparison')}.</p>
+<p>Not sure which integration tool to use? Read our ${link('/blog/n8n-vs-make-vs-zapier/', 'n8n vs Make vs Zapier comparison')}. If you pick Make, our ${link('/blog/make-gohighlevel-integration/', 'Make GoHighLevel integration')} guide walks through the setup step by step.</p>
 
 <h2>Stage 6: Reviews and referrals</h2>
 <p>When a job is complete, request a review with a single link. Satisfied customers can receive a referral message a week later. Unhappy replies route to a manager instead of a review link.</p>

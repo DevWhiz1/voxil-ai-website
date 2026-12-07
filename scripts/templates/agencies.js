@@ -1,4 +1,4 @@
-import { AGENCY_PAGES, SITE, agencyUrl, findService, serviceUrl } from '../../content/site.js';
+import { AGENCY_PAGES, REDIRECTS, SITE, agencyUrl, findService, serviceUrl } from '../../content/site.js';
 import {
   ORG_ID,
   arrow,
@@ -17,6 +17,7 @@ import {
   stepsBlock,
   webPageSchema,
   deepDive,
+  video,
 } from '../lib/ui.js';
 
 const MODEL_SLUGS = ['white-label-fulfillment', 'dedicated-ghl-va', 'white-label-support-desk', 'per-project-overflow'];
@@ -208,10 +209,10 @@ export const renderAgencyHub = (c) => {
   const howTo = {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
-    name: 'How to start a white label fulfillment partnership with Voxil AI',
+    name: 'How to start a white label fulfillment partnership with Voxilai',
     step: c.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.title, text: s.desc })),
   };
-  const offers = AGENCY_PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.name, description: p.short, url: `${SITE.url}${agencyUrl(p.slug)}` } }));
+  const offers = AGENCY_PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.name, description: p.short, url: `${SITE.url}${REDIRECTS[agencyUrl(p.slug).replace(/\/$/, '')] ?? agencyUrl(p.slug)}` } }));
 
   return page({
     path,
@@ -293,6 +294,6 @@ export const renderAgencyModel = (slug, c) => {
     title: c.title,
     description: c.description,
     body,
-    schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema({ path, name: meta.name, description: plain(c.answer) }), breadcrumbSchema(crumbs), faqSchema(c.faqs)],
+    schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema({ path, name: meta.name, description: plain(c.answer) }), breadcrumbSchema(crumbs), faqSchema(c.faqs), ...[c.deepDive].flat().filter((d) => d?.video).map((d) => video({ key: d.video }).schema)],
   });
 };

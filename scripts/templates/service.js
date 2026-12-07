@@ -19,13 +19,17 @@ import {
   stepsBlock,
   webPageSchema,
   deepDive,
+  video,
 } from '../lib/ui.js';
 
 // GoHighLevel hub: ghl-setup is the main GoHighLevel page. The overlapping
 // specialist pages point to it (banner + first related link) and the hub links
 // back to each, so ranking signals concentrate on one page instead of seven.
+// Services we don't actively sell: live for visitors, kept out of Google.
+const NOINDEX_SERVICES = ['seo-paid-ads', 'website-design'];
+
 const GHL_HUB = 'ghl-setup';
-const GHL_SPOKES = ['ghl-consultant', 'ghl-expert', 'ghl-support', 'ghl-integration', 'gohighlevel-ai', 'gohighlevel-automation'];
+const GHL_SPOKES = ['ghl-expert', 'gohighlevel-ai', 'ghl-migration', 'ghl-snapshot', 'ghl-virtual-assistant', 'ghl-white-label-saas'];
 
 const ghlHubBanner = () => `
     <section class="section-base pt-10 pb-2">
@@ -54,7 +58,7 @@ const ghlSpokesSection = () => `
     </section>`;
 
 // Cities featured in the "available in" strip on every service page.
-const FEATURED_LOCATIONS = ['new-york', 'los-angeles', 'chicago', 'houston', 'dallas', 'miami', 'atlanta', 'united-kingdom', 'dubai-uae', 'canada', 'australia'];
+const FEATURED_LOCATIONS = ['united-states', 'canada', 'united-kingdom', 'australia', 'germany', 'netherlands', 'dubai-uae', 'pakistan'];
 
 // Free tools that fit each service group, linked from every service page.
 const GROUP_TOOLS = {
@@ -82,6 +86,8 @@ export const renderService = (slug, c, posts = []) => {
   const tools = (GROUP_TOOLS[meta.group] ?? []).map((t) => RESOURCES.find((r) => r.slug === t)).filter(Boolean);
 
   const industries = (c.industries ?? []).map((s) => INDUSTRIES.find((i) => i.slug === s)).filter(Boolean);
+  // Optional demo video right under the hero: { id, title, description, uploadDate, duration, transcript }.
+  const heroVideo = c.heroVideo ? video(c.heroVideo.key ? c.heroVideo : { title: `${meta.name} demo`, ...c.heroVideo }) : null;
 
   const body = [
     hero({
@@ -94,6 +100,13 @@ export const renderService = (slug, c, posts = []) => {
       facts: c.facts,
       pills: c.pills,
     }),
+
+    heroVideo?.html
+      ? `
+    <section class="section-base pt-2 pb-10">
+      <div class="main-container relative z-10"><div class="mx-auto max-w-3xl">${heroVideo.html}</div></div>
+    </section>`
+      : '',
 
     GHL_SPOKES.includes(slug) ? ghlHubBanner() : '',
 
@@ -114,7 +127,7 @@ export const renderService = (slug, c, posts = []) => {
           <div data-reveal class="glass-card glass-card-topline self-start" style="--accent: ${accent}">
             <p class="text-tagline-3 font-semibold tracking-[0.14em] text-secondary/60 uppercase">What's included</p>
             <div class="mt-5">${checkList(c.included, accent)}</div>
-            <a href="/book-meeting.html" class="cta cta-md cta-teal mt-7 w-full">Get a fixed-price scope${arrow()}</a>
+            <a href="/book-meeting.html" class="cta cta-md cta-teal mt-7 w-full">${slug === 'ai-receptionist' ? 'Book a free call' : 'Get a fixed-price scope'}${arrow()}</a>
           </div>
         </div>
       </div>
@@ -154,6 +167,26 @@ export const renderService = (slug, c, posts = []) => {
       : '',
 
     deepDive(c.deepDive, accent),
+
+    // --- Pages merged into this one (see vercel.json) ---------------------
+    c.absorbed?.length
+      ? `
+    <section class="section-soft section-pad section-seam" id="also-covers">
+      <div class="main-container relative z-10">
+        ${sectionHead({ eyebrowText: 'Also covered', dot: accent, title: `More ways we deliver <span class="text-gradient-teal">${meta.name}</span>`, lead: 'These related services are part of this offer, so you get one team and one connected system.' })}
+        <div class="grid gap-4 md:grid-cols-2">
+          ${c.absorbed
+            .map(
+              (a) => `<div data-reveal id="${a.slug}" class="glass-card" style="--accent: ${accent}">
+            <h3 class="text-heading-6 font-semibold text-secondary">${plain(a.h1)}</h3>
+            <p class="text-tagline-2 mt-3 text-secondary/65">${a.answer}</p>
+          </div>`
+            )
+            .join('\n          ')}
+        </div>
+      </div>
+    </section>`
+      : '',
 
     slug === GHL_HUB ? ghlSpokesSection() : '',
 
@@ -288,6 +321,7 @@ export const renderService = (slug, c, posts = []) => {
     title: c.title,
     description: c.description,
     body,
-    schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema, breadcrumbSchema(crumbs), faqSchema(c.faqs)],
+    robots: NOINDEX_SERVICES.includes(slug) ? 'noindex, follow' : undefined,
+    schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema, breadcrumbSchema(crumbs), faqSchema(c.faqs), heroVideo?.schema].filter(Boolean),
   });
 };

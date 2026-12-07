@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'ghl-crm-setup-small-business',
   title: 'GoHighLevel CRM Setup for Small Businesses: A Step-by-Step Guide (2026)',
-  metaTitle: 'GoHighLevel CRM Setup for Small Business (2026) | Voxil AI',
+  metaTitle: 'GoHighLevel CRM Setup for Small Business (2026) | Voxilai',
   description: 'Set up GoHighLevel for a small business step by step: pipelines, instant lead response, calendars, missed-call text-back and reviews, in payback order.',
   category: 'GoHighLevel',
   author: 'ahmad-ali',

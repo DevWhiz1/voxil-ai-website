@@ -128,7 +128,7 @@ export const renderRoiCalculator = () => {
     </section>`;
   return shell({
     slug,
-    title: 'AI Automation ROI Calculator (Free) | Voxil AI',
+    title: 'AI Automation ROI Calculator (Free) | Voxilai',
     description: 'Free AI automation ROI calculator: estimate monthly gain, payback period and 12-month ROI from extra appointments and hours saved. Industry presets.',
     h1: 'AI Automation <span class="text-gradient-teal">ROI Calculator</span>',
     lead: 'Estimate what AI answering, follow-up and booking could return for your business: monthly gain, payback period and 12-month ROI. Runs in your browser; nothing is saved.',
@@ -205,7 +205,7 @@ export const renderReadiness = () => {
     </section>`;
   return shell({
     slug,
-    title: 'AI Readiness Assessment for Small Business | Voxil AI',
+    title: 'AI Readiness Assessment for Small Business | Voxilai',
     description: 'Free 10-question AI readiness assessment: score your call answering, lead response, follow-up and CRM, and get a prioritized automation plan.',
     h1: 'AI Readiness <span class="text-gradient-warm">Assessment</span>',
     lead: 'Ten quick yes-or-no questions to find out how ready your business is for AI automation, and which system to build first. Takes about a minute; nothing is saved.',
@@ -361,7 +361,7 @@ export const renderVoiceScripts = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Free AI Voice Agent Script Templates | Voxil AI',
+    title: 'Free AI Voice Agent Script Templates | Voxilai',
     description: 'Free AI voice agent scripts: inbound receptionist, outbound speed-to-lead, confirmation and reactivation calls. Copy-ready for Vapi, Retell and GHL.',
     eyebrowText: 'Free templates',
     h1: 'AI Voice Agent <span class="text-gradient-warm">Script Templates</span>',
@@ -432,7 +432,7 @@ export const renderFollowUpTemplates = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Free Lead Follow-Up SMS & Email Templates | Voxil AI',
+    title: 'Free Lead Follow-Up SMS & Email Templates | Voxilai',
     description: 'Free follow-up templates for service businesses: instant replies, nurture nudges, no-show recovery, reminders and review requests. Ready for GHL.',
     eyebrowText: 'Free templates',
     h1: 'Follow-Up Message <span class="text-gradient-teal">Templates</span>',
@@ -525,7 +525,7 @@ export const renderGlossary = () => {
   };
   return shell({
     slug,
-    title: 'AI Automation Glossary: Key Terms Explained | Voxil AI',
+    title: 'AI Automation Glossary: Key Terms Explained | Voxilai',
     description: 'Plain-English AI automation glossary: AI agents, voice agents, AI receptionists, GoHighLevel, A2P 10DLC, TCPA, AEO, GEO, Vapi, n8n and more.',
     eyebrowText: 'Free resource',
     h1: 'AI Automation <span class="text-gradient-teal">Glossary</span>',

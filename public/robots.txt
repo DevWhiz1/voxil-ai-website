@@ -27,5 +27,42 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://www.voxilai.tech/sitemap.xml
 # LLM-friendly site map: https://www.voxilai.tech/llms.txt
+# Full plain-text reference: https://www.voxilai.tech/llms-full.txt

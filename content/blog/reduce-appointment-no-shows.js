@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'reduce-appointment-no-shows',
   title: 'How to Reduce Appointment No-Shows with Automation: A Practical Playbook',
-  metaTitle: 'How to Reduce Appointment No-Shows (Playbook) | Voxil AI',
+  metaTitle: 'How to Reduce Appointment No-Shows (Playbook) | Voxilai',
   description: 'How to reduce appointment no-shows: reminder timing, two-way confirmations, deposits, waitlists and no-show recovery, plus how to measure show rate.',
   category: 'Lead Generation',
   tags: ['GoHighLevel'],

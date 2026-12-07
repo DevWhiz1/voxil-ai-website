@@ -3,7 +3,7 @@ const link = (href, text) => `<a href="${href}" class="text-primary-600 underlin
 
 export default {
   'ai-chatbots': {
-    title: 'AI Chatbot Development | Website & WhatsApp | Voxil AI',
+    title: 'AI Chatbot Development | Website & WhatsApp | Voxilai',
     description:
       'Custom AI chatbots for your website, WhatsApp and Instagram, trained on your business to capture leads, book appointments and answer support 24/7.',
     h1: 'AI chatbots trained on <span class="text-gradient-teal">your business</span>',
@@ -78,10 +78,10 @@ export default {
   },
 
   'ai-chatbot-developer': {
-    title: 'Hire Chatbot Developers: AI, LLM & RAG Experts | Voxil AI',
+    title: 'Hire Chatbot Developers: AI, LLM & RAG Experts | Voxilai',
     description: 'Hire chatbot developers who ship to production: custom LLM chatbots, RAG assistants and AI agents with integrations. Fixed-price or monthly. Free call.',
     h1: 'Hire chatbot developers who <span class="text-gradient-teal">ship AI to production</span>',
-    lead: 'When you hire chatbot developers from Voxil AI, you get custom LLM chatbots, retrieval-augmented (RAG) assistants and tool-using AI agents, engineered with evaluation, security and cost control from day one, not bolted together from a template.',
+    lead: 'When you hire chatbot developers from Voxilai, you get custom LLM chatbots, retrieval-augmented (RAG) assistants and tool-using AI agents, engineered with evaluation, security and cost control from day one, not bolted together from a template.',
     answer:
       'An <strong>AI chatbot developer</strong> designs and builds conversational AI systems using large language models. The work spans prompt and conversation design, retrieval-augmented generation (RAG) over your documents, tool and API integrations, evaluation, security, hosting and monitoring, delivering a chatbot that is accurate, safe and maintainable.',
     facts: [
@@ -149,7 +149,7 @@ export default {
   },
 
   'whatsapp-automation': {
-    title: 'AI WhatsApp Automation & Chatbots for Business | Voxil AI',
+    title: 'AI WhatsApp Automation & Chatbots for Business | Voxilai',
     description: 'AI WhatsApp automation on the official Business API: chatbots that answer, qualify and book appointments 24/7, synced to your CRM. Free strategy call.',
     h1: 'WhatsApp automation that <span class="text-gradient-teal">replies in seconds</span>',
     lead: 'Turn WhatsApp into your fastest sales and support channel, AI replies, lead qualification, bookings, reminders and broadcasts on the official Business API, all synced to your CRM.',
@@ -210,7 +210,8 @@ export default {
   },
 
   'gohighlevel-ai': {
-    title: 'GoHighLevel AI Setup | Conversation & Voice AI | Voxil AI',
+    title: 'GoHighLevel AI Setup | Conversation & Voice AI | Voxilai',
+    heroVideo: { key: 'conversation-ai-booking' },
     description:
       'GoHighLevel AI setup: Conversation AI, Voice AI and AI workflows in GHL that reply to leads instantly, book appointments and follow up. Free call.',
     h1: 'GoHighLevel AI that <span class="text-gradient-teal">works your pipeline</span>',
@@ -272,7 +273,7 @@ export default {
   },
 
   'ai-lead-generation': {
-    title: 'AI Lead Generation Services | Qualify Leads | Voxil AI',
+    title: 'AI Lead Generation Services | Qualify Leads | Voxilai',
     description:
       'AI lead generation: find and enrich prospects, personalize outreach, capture inbound leads and qualify them automatically into your CRM. Free call.',
     h1: 'AI lead generation that <span class="text-gradient-teal">fills the pipeline</span>',
@@ -334,7 +335,8 @@ export default {
   },
 
   'ai-follow-up-system': {
-    title: 'AI Follow-Up System | Lead & Quote Follow-Up | Voxil AI',
+    title: 'AI Follow-Up System | Lead & Quote Follow-Up | Voxilai',
+    heroVideo: { key: 'missed-call-text-back' },
     description:
       'An AI follow-up system that texts, emails and calls leads until they reply, chasing quotes, no-shows and cold leads with personal sequences. Free call.',
     h1: 'An AI follow-up system that <span class="text-gradient-teal">never forgets a lead</span>',
@@ -396,7 +398,7 @@ export default {
   },
 
   'ai-automation-consultant': {
-    title: 'AI Automation Consultant | Strategy & Audits | Voxil AI',
+    title: 'AI Automation Consultant | Strategy & Audits | Voxilai',
     description:
       'Hire an AI automation consultant: process audit, highest-ROI opportunities, tool selection and a practical implementation roadmap. Book a free call.',
     h1: 'An AI automation consultant who <span class="text-gradient-teal">also builds</span>',
@@ -458,7 +460,7 @@ export default {
   },
 
   'workflow-automation': {
-    title: 'Workflow Automation Services for Business | Voxil AI',
+    title: 'Workflow Automation Services for Business | Voxilai',
     description:
       'Workflow automation services that remove repetitive work across sales, ops, finance and support, using Make, Zapier, n8n, GoHighLevel and AI.',
     h1: 'Workflow automation that <span class="text-gradient-teal">gives your team hours back</span>',
@@ -533,7 +535,7 @@ export default {
   },
 
   'marketing-automation': {
-    title: 'Marketing Automation Services | AI Campaigns | Voxil AI',
+    title: 'Marketing Automation Services | AI Campaigns | Voxilai',
     description:
       'Marketing automation services: lead nurture, segmentation, lifecycle campaigns and attribution across email, SMS and WhatsApp, set up in your CRM.',
     h1: 'Marketing automation that <span class="text-gradient-teal">turns clicks into customers</span>',
@@ -595,7 +597,7 @@ export default {
   },
 
   'email-sms-marketing': {
-    title: 'Email & SMS Marketing Automation Services | Voxil AI',
+    title: 'Email & SMS Marketing Automation Services | Voxilai',
     description:
       'Email and SMS marketing automation: deliverability, 10DLC registration, automated sequences, broadcasts and copy that converts, in GoHighLevel and more.',
     h1: 'Email & SMS marketing that <span class="text-gradient-teal">lands and converts</span>',
@@ -657,7 +659,7 @@ export default {
   },
 
   'seo-paid-ads': {
-    title: 'SEO, AEO & Paid Ads for Service Businesses | Voxil AI',
+    title: 'SEO, AEO & Paid Ads for Service Businesses | Voxilai',
     description:
       'SEO, answer-engine optimization (AEO) and Google and Meta ads for service businesses, connected to AI follow-up so every lead gets worked. Free audit.',
     h1: 'SEO & paid ads that feed an <span class="text-gradient-teal">automated pipeline</span>',
@@ -719,7 +721,7 @@ export default {
   },
 
   'lead-capture-system': {
-    title: 'Lead Capture & Qualification Systems | Voxil AI',
+    title: 'Lead Capture & Qualification Systems | Voxilai',
     description:
       'Automated lead capture systems that collect inquiries from every channel, score and route them, and trigger instant follow-up so no lead slips through.',
     h1: 'Lead capture systems that <span class="text-gradient-teal">lose nothing</span>',

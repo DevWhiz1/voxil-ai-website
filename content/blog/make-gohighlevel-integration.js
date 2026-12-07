@@ -2,14 +2,15 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 
 export default {
   slug: 'make-gohighlevel-integration',
-  title: 'How to Connect Make.com and GoHighLevel: Webhooks, API and Real Examples',
-  metaTitle: 'Make.com GoHighLevel Integration: 5 Scenarios | Voxil AI',
-  description: 'Connect Make.com and GoHighLevel: the HighLevel app vs webhooks vs API, five real automation scenarios, error handling, costs, and when to use Zapier or n8n.',
+  title: 'Make GoHighLevel Integration: Step-by-Step Setup, Webhooks and 5 Examples',
+  metaTitle: 'Make GoHighLevel Integration: Step-by-Step | Voxilai',
+  description: 'Make GoHighLevel integration, step by step: connect Make.com with webhooks, the HighLevel app or the API, five real scenarios, error handling and costs.',
   category: 'Chatbots & Automation',
   tags: ['GoHighLevel'],
   author: 'ahmad-ali',
   date: '2026-10-09',
-  keywords: ['Make.com GoHighLevel', 'GoHighLevel Make integration', 'GHL webhook Make', 'GoHighLevel API integration', 'Make scenarios GHL'],
+  updated: '2026-12-05',
+  keywords: ['Make GoHighLevel integration', 'Make.com GoHighLevel', 'GoHighLevel Make integration', 'GHL webhook Make', 'GoHighLevel API integration', 'Make scenarios GHL'],
   excerpt: 'GoHighLevel handles marketing and follow-up brilliantly, but it doesn’t talk to every system you use. Make.com fills the gaps. Here’s how to connect them reliably.',
   takeaways: [
     'Use GoHighLevel workflows for anything GHL can do natively; use Make for everything else.',
@@ -21,7 +22,10 @@ export default {
   services: ['make-automation', 'ghl-integration', 'gohighlevel-automation', 'api-integration'],
   related: ['n8n-vs-make-vs-zapier', 'gohighlevel-workflow-examples', 'gohighlevel-ai-business-automation'],
   body: `
-<p>GoHighLevel is excellent at capturing leads, messaging, booking and follow-up. But most businesses also use accounting software, job management tools, spreadsheets, payment systems and industry-specific apps. Make.com (formerly Integromat) connects GoHighLevel to those systems with visual scenarios. This guide covers the connection methods, five scenarios we build often and how to keep them reliable.</p>
+<p>A Make GoHighLevel integration lets GoHighLevel send and receive data from the other apps you use, such as accounting, job management and spreadsheets, without writing code. GoHighLevel is excellent at capturing leads, messaging, booking and follow-up. But most businesses also use accounting software, job management tools, spreadsheets, payment systems and industry-specific apps. Make.com (formerly Integromat) connects GoHighLevel to those systems with visual scenarios. This guide covers the connection methods, five scenarios we build often and how to keep them reliable.</p>
+
+${callout('Quick answer', 'To set up a Make GoHighLevel integration, create a scenario in Make that starts with a Custom webhook, paste that webhook address into a Webhook action in a GoHighLevel workflow, send one test contact, then add the Make steps that pass the data to your other app. To send data back into GoHighLevel, use Make’s HighLevel app or GoHighLevel’s inbound webhook trigger.')}
+
 
 <h2>When to use Make with GoHighLevel</h2>
 ${table(
@@ -43,6 +47,30 @@ ${table(
 <p><strong>Outbound:</strong> a GoHighLevel workflow’s webhook action sends contact and event data to a Make custom webhook URL, starting a scenario. <strong>Inbound:</strong> GoHighLevel’s inbound webhook trigger lets Make start a GHL workflow by posting data to it. Webhooks are flexible and fast, and they work even when an app module doesn’t exist for the action you need.</p>
 <h3>3. Direct API calls</h3>
 <p>Make’s HTTP module can call the GoHighLevel API directly for actions not covered by the app, using a private integration token or OAuth credentials with the minimum scopes required. Store credentials in Make connections, never in plain text in scenarios.</p>
+
+<h2>Step by step: your first Make GoHighLevel integration</h2>
+<p>This example sends a deal marked “Won” in GoHighLevel to Make, creates the customer in another app, then saves the new record’s ID back on the GoHighLevel contact. The same pattern works for almost any app Make supports. Menu names in both tools change from time to time, so yours may look slightly different.</p>
+<ol>
+  <li><strong>Create a scenario in Make.</strong> Add the Webhooks app as the first step, choose <em>Custom webhook</em>, name it (for example “GHL won deals”) and copy the webhook address Make gives you.</li>
+  <li><strong>Create the GoHighLevel workflow.</strong> In Automation, create a workflow with the trigger you want, such as <em>Opportunity Status Changed</em> filtered to “Won”.</li>
+  <li><strong>Add the Webhook action.</strong> In the same workflow, add a <em>Webhook</em> action, paste the Make address and choose POST. Add any custom data you want to send, such as the deal value or service type, then save and publish.</li>
+  <li><strong>Send one test record.</strong> In Make, click <em>Run once</em> so the webhook is listening, then mark a test opportunity as Won in GoHighLevel. Make reads the data it receives and learns the field names, so you can pick them in later steps.</li>
+  <li><strong>Add the step for your other app.</strong> For example, create a client in your job management or accounting app, and match each field (name, phone, email, address) to the data from GoHighLevel.</li>
+  <li><strong>Write the result back.</strong> Add the HighLevel (LeadConnector) app, connect your account, choose <em>Update a contact</em> and save the new client ID into a GoHighLevel custom field. That ID stops duplicates later.</li>
+  <li><strong>Add a filter and an error route.</strong> Put a filter straight after the webhook so only real Won deals continue, and add an error handler that sends a Slack message or email when a step fails.</li>
+  <li><strong>Test end to end, then switch it on.</strong> Run two or three test deals, check every app, then turn the scenario on and set it to run immediately when data arrives.</li>
+</ol>
+
+<h3>Sending data from Make into GoHighLevel</h3>
+<p>For the opposite direction, for example when a payment clears in another app and you want GoHighLevel to send a thank-you message, create a workflow in GoHighLevel with the <em>Inbound Webhook</em> trigger and copy its address. In Make, add an HTTP step that posts the contact’s email or phone and any extra details to that address. GoHighLevel matches the contact and runs the workflow. If you only need to create or update a record, Make’s HighLevel app modules are usually simpler.</p>
+
+<h3>Common setup mistakes</h3>
+<ul>
+  <li><strong>Workflow saved but not published:</strong> GoHighLevel will not send anything from a draft workflow.</li>
+  <li><strong>Scenario switched off:</strong> outside of <em>Run once</em>, Make only processes webhook data when the scenario is on.</li>
+  <li><strong>Field names changed:</strong> if you add new custom data to the webhook later, run one new test so Make picks up the new fields.</li>
+  <li><strong>No unique ID saved:</strong> without an ID written back to GoHighLevel, a re-run can create the same customer twice.</li>
+</ul>
 
 <h2>Five practical scenarios</h2>
 <h3>Scenario 1: Won deal to job management</h3>
@@ -77,6 +105,10 @@ ${callout('Build for failure', 'APIs time out, data arrives malformed and apps c
     { q: 'Does GoHighLevel integrate with Make.com?', a: 'Yes. You can use Make’s HighLevel app, webhooks in both directions, or direct calls to the GoHighLevel API through Make’s HTTP module.' },
     { q: 'How do I send GoHighLevel data to Make?', a: 'Add a webhook action to a GoHighLevel workflow pointing at a Make custom webhook URL. The workflow sends contact and event data whenever it runs.' },
     { q: 'Can Make trigger GoHighLevel workflows?', a: 'Yes. Use GoHighLevel’s inbound webhook workflow trigger, then have Make post data to that webhook to start the workflow.' },
+    { q: 'How do I set up a Make GoHighLevel integration step by step?', a: 'Create a Make scenario that starts with a Custom webhook, paste its address into a Webhook action in a GoHighLevel workflow, send a test record, then add the Make steps for your other apps and switch the scenario on.' },
+    { q: 'Is the Make GoHighLevel integration free?', a: 'Connecting the two costs nothing extra in GoHighLevel, but Make charges by the number of operations a scenario runs. Make offers a free plan with a monthly limit, so check Make’s pricing page for current allowances.' },
+    { q: 'Why is my Make scenario not receiving GoHighLevel webhook data?', a: 'The most common causes are a workflow that is saved but not published, a Make scenario that is switched off, or a pasted webhook address with a typo. Run the scenario once and trigger a test contact to check.' },
+    { q: 'Can I export a Make scenario and reuse it for another GoHighLevel client?', a: 'Yes. Make lets you export a scenario as a blueprint file and import it into another account, then you reconnect the apps and update the webhook address.' },
     { q: 'Should I use Zapier or Make with GoHighLevel?', a: 'Zapier is quicker for simple, low-volume connections. Make is usually better value and more flexible for multi-step, data-heavy scenarios.' },
   ],
 };

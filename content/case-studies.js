@@ -9,7 +9,7 @@
 export default [
   {
     slug: 'healthcare-patient-intake',
-    seoTitle: 'AI Patient Intake for Clinics: Case Study | Voxil AI',
+    seoTitle: 'AI Patient Intake for Clinics: Case Study | Voxilai',
     metaDescription:
       'How a multi-location clinic used AI patient intake to book after-hours appointments without a night desk. Setup, tools, process and what changed.',
     title: 'Patient intake automation for a multi-location clinic',
@@ -63,7 +63,7 @@ export default [
     slug: 'ecommerce-support-chatbot',
     metaDescription:
       'How a DTC ecommerce brand used an AI support chatbot connected to order data to resolve shipping and returns questions automatically.',
-    seoTitle: 'DTC Ecommerce Support Chatbot | Case Study | Voxil AI',
+    seoTitle: 'DTC Ecommerce Support Chatbot | Case Study | Voxilai',
     title: 'Support deflection chatbot for a DTC ecommerce brand',
     client: 'A growing direct-to-consumer brand',
     industry: null,
@@ -115,7 +115,7 @@ export default [
     slug: 'finance-lead-qualification',
     metaDescription:
       'How a lending team used AI lead qualification to respond to applicants instantly and focus sales time on people ready to talk.',
-    seoTitle: 'Lending Lead Qualification | Case Study | Voxil AI',
+    seoTitle: 'Lending Lead Qualification | Case Study | Voxilai',
     title: 'Automated lead qualification for a lending team',
     client: 'A lending sales team',
     industry: 'insurance',
@@ -165,7 +165,7 @@ export default [
   },
   {
     slug: 'real-estate-listing-agent',
-    seoTitle: 'Real Estate Listing AI Agent | Case Study | Voxil AI',
+    seoTitle: 'Real Estate Listing AI Agent | Case Study | Voxilai',
     metaDescription:
       'How a residential brokerage used a 24/7 listing inquiry agent to answer questions, book showings and log every conversation in the CRM.',
     title: '24/7 listing inquiry agent for a real-estate brokerage',

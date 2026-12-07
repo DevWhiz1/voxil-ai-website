@@ -3,11 +3,12 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'how-to-build-an-ai-voice-agent',
   title: 'How to Build an AI Voice Agent for Your Business: A Step-by-Step Guide (2026)',
-  metaTitle: 'How to Build an AI Voice Agent (2026 Guide) | Voxil AI',
+  metaTitle: 'How to Build an AI Voice Agent (2026 Guide) | Voxilai',
   description: 'How to build an AI voice agent in 10 steps: pick the use case and platform, write the prompt, connect calendar and CRM, test hard and launch safely.',
   category: 'AI Calling Bots',
   author: 'abdul-moeez',
   date: '2026-10-08',
+  updated: '2026-12-05',
   keywords: ['how to build an AI voice agent', 'build AI phone agent', 'AI voice agent tutorial', 'create AI receptionist', 'voice AI setup'],
   excerpt: 'Most AI voice agents fail for the same reasons: vague goals, no real integrations and too little testing. Here’s the step-by-step process we use to build agents that work on real calls.',
   takeaways: [
@@ -57,7 +58,7 @@ ${table(
   <li><strong>Confirmation:</strong> repeat the key details back.</li>
   <li><strong>Escape hatches:</strong> clear rules for emergencies, upset callers and requests for a person.</li>
 </ul>
-<p>Then turn the design into a system prompt. Our ${link('/blog/voice-agent-prompt-engineering/', 'voice agent prompt engineering guide')} covers structure and wording in detail, and the free ${link('/resources/ai-agent-prompt-generator/', 'AI agent prompt generator')} gives you a solid first draft.</p>
+<p>Then turn the design into a system prompt. Our ${link('/blog/voice-agent-prompt-engineering/', 'voice agent prompt engineering')} guide covers structure and wording in detail, and the free ${link('/resources/ai-agent-prompt-generator/', 'AI agent prompt generator')} gives you a solid first draft.</p>
 
 <h2>Step 4: Choose the platform</h2>
 <p>With the use case defined, the platform choice becomes much easier:</p>

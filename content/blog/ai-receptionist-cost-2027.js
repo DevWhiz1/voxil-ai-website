@@ -9,6 +9,7 @@ export default {
   category: 'Guides',
   tags: ['AI Calling Bots'],
   author: 'abdul-moeez',
+  updated: '2026-12-05',
   date: '2026-11-27',
   keywords: [
     'AI receptionist cost',
@@ -40,7 +41,7 @@ export default {
 ${callout('Good to know', 'Missed-call text-back and booking links normally don’t use call minutes. You only pay per minute while the AI is talking to a caller.')}
 
 <h2>Our 2027 prices</h2>
-<p>Here is what we charge, in USD, so you have real numbers to compare against. Full details are on our ${link('/pricing/', 'AI receptionist pricing page')}.</p>
+<p>Here is what we charge, in USD, so you have real numbers to compare against. Full details are on our ${link('/pricing/', 'AI receptionist pricing page')}, and the service itself is explained on our ${link('/services/ai-receptionist/', 'AI receptionist for small business')} page.</p>
 ${table(
   ['Plan', 'Setup (one time)', 'Monthly', 'Voice calls'],
   [
@@ -49,7 +50,7 @@ ${table(
     ['Never-Miss-A-Job (dental clinics)', '$697', '$297 per month', 'Not included'],
     ['AI Voice Receptionist', '$697', '$297 per month', '$0.40 per minute'],
   ],
-  'Voxil AI receptionist plans in USD'
+  'Voxilai receptionist plans in USD'
 )}
 
 <h2>Worked examples: what voice calls cost per month</h2>
@@ -85,7 +86,7 @@ ${table(
   ],
   'How AI receptionist costs compare with a receptionist and an answering service'
 )}
-<p>For the full comparison, read ${link('/blog/ai-receptionist-vs-answering-service/', 'AI receptionist vs answering service')}.</p>
+<p>For the full comparison, read ${link('/blog/ai-receptionist-vs-answering-service/', 'AI virtual receptionist vs live answering service')}.</p>
 
 <h2>Is the cost worth it?</h2>
 <p>Compare the monthly price with the jobs you currently lose. For example, if you miss 8 calls a month and an average job is worth $400, that’s $3,200 going to competitors. Estimate your own number with the ${link('/resources/lead-loss-calculator/', 'Missed Call Calculator')}, then read ${link('/blog/is-an-ai-receptionist-worth-it/', 'is an AI receptionist worth it?')}</p>

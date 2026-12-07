@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-roofing-contractors',
   title: 'GoHighLevel for Roofing Contractors: Storm Leads, Inspections and Follow-Up',
-  metaTitle: 'GoHighLevel for Roofing Contractors (2026 Guide) | Voxil AI',
+  metaTitle: 'GoHighLevel for Roofing Contractors (2026 Guide) | Voxilai',
   description: 'GoHighLevel for roofing contractors: storm-surge call handling, inspection booking by territory, estimate follow-up, claim intake and reviews.',
   category: 'Industry Guides',
   author: 'ahmad-ali',

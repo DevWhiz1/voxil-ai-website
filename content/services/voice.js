@@ -17,7 +17,7 @@ const VOICE_STACK = ['Vapi', 'Retell AI', 'Twilio', 'Telnyx', 'ElevenLabs', 'Dee
 
 export default {
   'ai-calling-bots': {
-    title: 'AI Calling Bots Built on Vapi & Retell AI | Voxil AI',
+    title: 'AI Calling Bots Built on Vapi & Retell AI | Voxilai',
     description:
       'Custom AI calling bots for inbound and outbound calls: lead qualification, reminders, reactivation and booking. Built on Vapi and Retell AI. Free call.',
     h1: 'AI calling bots that <span class="text-gradient-warm">pick up, qualify and book</span>',
@@ -92,7 +92,7 @@ export default {
   },
 
   'ai-voice-agents': {
-    title: 'AI Voice Agent Development Services | Voxil AI',
+    title: 'AI Voice Agent Development Services | Voxilai',
     description:
       'Custom AI voice agents that answer calls, qualify leads, book appointments and handle support 24/7. Built on Vapi and Retell, synced to your CRM.',
     h1: 'AI voice agents that <span class="text-gradient-warm">sound human</span> and do real work',
@@ -148,174 +148,154 @@ export default {
       { q: 'What happens if the AI doesn’t know the answer?', a: 'It says so and hands off. We constrain every agent to your approved content and define exactly when it must transfer to a person or take a message. It never guesses about pricing, medical, legal or account-specific matters unless you explicitly allow it.' },
       { q: 'Can it use my existing phone number?', a: 'Yes. We can forward your existing number (for overflow or after-hours only, if you prefer), or port it to a provider such as Twilio or Telnyx. Your callers dial the same number they always have.' },
       { q: 'How long does it take to build?', a: 'Most single-purpose voice agents go live in two to four weeks. More integrations or several call types add time; we give you a fixed timeline in the proposal.' },
-      { q: 'Is call data secure?', a: 'We scope data handling at the start: what is recorded, where it is stored, retention periods and which providers process it. For healthcare we design HIPAA-aware architectures using vendors that sign BAAs, and we tell you plainly what we can and cannot commit to.' },
+      { q: 'Is call data secure?', a: 'We scope data handling at the start: what is recorded, where it is stored, retention periods and which providers process it. For clinics we do not make HIPAA compliance claims: the system handles booking, reminders and enquiry follow-up only, and we tell you plainly what we can and cannot commit to.' },
     ],
     related: ['ai-receptionist', 'ai-calling-bots', 'ai-appointment-booking', 'ai-customer-support'],
   },
 
   'ai-receptionist': {
-    title: 'AI Automated Receptionist for Small Business | Voxil AI',
-    description: 'An automated AI receptionist that answers every call 24/7, books appointments and routes urgent calls. Custom-built, live in 2-3 weeks. Book a free call.',
-    h1: 'An AI receptionist that <span class="text-gradient-warm">never misses a call</span>',
-    lead: 'Greets every caller in your business’s name, answers common questions, books appointments and forwards the urgent ones, day, night and weekend, for a fraction of the cost of another hire.',
+    title: 'Done-For-You AI Receptionist for Small Business | Voxilai',
+    description: 'A done-for-you AI receptionist for small businesses: answers every call 24/7, books into your calendar and texts you a summary. From $97/month. Live in 7–10 days.',
+    h1: 'AI receptionist for small businesses, <span class="text-gradient-warm">built and managed for you</span>',
+    lead: 'We set up an AI receptionist that answers every call in your business name, asks the right questions, books the job and texts you a summary. You don’t touch any software: we build it, test it and keep improving it.',
     answer:
-      'An <strong>AI receptionist</strong> is a virtual front-desk agent that answers your business phone 24/7. It greets callers, answers questions about hours, pricing and services, books or reschedules appointments, takes messages and transfers urgent calls, then texts or emails your team a summary of every conversation.',
+      'A <strong>done-for-you AI receptionist for small business</strong> is a voice assistant we build, connect and manage for you. It answers your phone 24/7, qualifies callers, books appointments into your calendar or GoHighLevel, hands urgent calls to you and texts you a summary of every call. Plans start at a $200 setup fee and $97 per month.',
     facts: [
-      { label: 'Answers', value: 'First ring' },
-      { label: 'Hours', value: '24/7/365' },
-      { label: 'Setup', value: '2-3 weeks' },
-      { label: 'Summaries', value: 'SMS + email' },
+      { label: 'Answers', value: 'First ring, 24/7' },
+      { label: 'Live in', value: '7–10 days' },
+      { label: 'From', value: '$97 per month' },
+      { label: 'Guarantee', value: '30 days' },
     ],
-    pills: ['After-hours cover', 'Appointment booking', 'Call routing', 'Message taking'],
+    pills: ['Done for you', 'Books into your calendar', 'Urgent calls to you', 'Call summaries by text'],
+    heroVideo: { key: 'ai-receptionist-ghl' },
     whatIs: {
-      title: 'Your front desk, without the hold music',
+      eyebrow: 'What it does',
+      title: 'What your AI receptionist does, in four lines',
       paras: [
-        'Small businesses miss a large share of inbound calls, during lunch, after hours, or while staff are with customers, and many callers who reach voicemail simply call the next business on the list. An AI receptionist answers every one of those calls on the first ring.',
-        'It is trained on your services, pricing guidance, service area and policies. It books into your scheduling tool, sends confirmations, and escalates emergencies to an on-call number. Your team gets a clean summary instead of a voicemail to decode.',
+        '<strong>1. Answers 24/7.</strong> Every call is picked up on the first ring in your business name, including nights, weekends and when five people call at once.',
+        '<strong>2. Qualifies the caller.</strong> It asks the questions you would ask: what they need, where they are, how urgent it is.',
+        '<strong>3. Books the appointment.</strong> It offers real open times and books straight into your calendar or GoHighLevel, then texts the caller a confirmation.',
+        '<strong>4. Texts you a summary.</strong> You get the caller’s name, number and what they wanted within seconds. Urgent calls are passed to you right away.',
       ],
     },
     included: [
-      'Custom greeting, voice and call script',
-      'FAQ knowledge base from your website and policies',
-      'Calendar booking with SMS confirmations',
-      'Urgent-call routing and on-call escalation',
-      'Call summaries by SMS, email or Slack',
-      'Monthly call report and tuning',
+      'Greeting, voice and answers written for you',
+      'Answers built from your website, prices and policies',
+      'Calendar or GoHighLevel booking with text confirmations',
+      'Urgent calls passed to your phone',
+      'Call summaries by text or email',
+      'Missed-call text-back on every plan',
     ],
+    featuresTitle: 'Calls it handles <span class="text-gradient-teal">every day</span>',
+    featuresLead: 'Three common call types, handled start to finish. Watch the real build above, or book a free audit and we will play you a live demo call.',
     features: [
-      { icon: 'phone', title: 'Answers instantly', desc: 'No rings to voicemail, no hold queues, even when five people call at once.' },
-      { icon: 'question', title: 'Handles FAQs', desc: 'Hours, location, services, insurance accepted, pricing ranges, answered consistently.' },
-      { icon: 'calendar', title: 'Books appointments', desc: 'Offers real open slots and books them in Google, Outlook, Calendly, GHL or your practice software.' },
-      { icon: 'bolt', title: 'Routes urgent calls', desc: 'Recognizes emergencies and warm-transfers to the right person or on-call line.' },
-      { icon: 'mail', title: 'Takes perfect messages', desc: 'Name, number, reason and urgency captured and delivered in seconds.' },
-      { icon: 'globe', title: 'Speaks your callers’ language', desc: 'Bilingual reception (e.g. English and Spanish) without hiring bilingual staff.' },
+      { icon: 'heart', title: 'Clinic: new patient booking', desc: 'A new patient asks about availability, gives their details and is booked into an open slot, with a reminder sent automatically.' },
+      { icon: 'wrench', title: 'HVAC: no-heat emergency', desc: 'A homeowner calls at night with no heat. The AI checks the address, flags it urgent and passes it straight to the on-call tech.' },
+      { icon: 'home', title: 'Real estate: showing request', desc: 'A buyer asks about a listing, answers two qualifying questions and books a showing with the right agent.' },
     ],
+    stepsTitle: 'Live in <span class="text-gradient-warm">7 to 10 days</span>',
+    stepsLead: 'You spend about an hour with us. We do the rest.',
     steps: [
-      { title: 'Map your calls', desc: 'We review what callers ask and which calls must reach a human.' },
-      { title: 'Train & connect', desc: 'We load your knowledge, connect your calendar and set routing rules.' },
-      { title: 'Soft launch', desc: 'Start with after-hours and overflow calls while you review summaries.' },
-      { title: 'Go full-time', desc: 'Expand to all calls once you’re happy, with monthly tuning.' },
+      { title: 'Day 1: Map your calls', desc: 'On a short call we learn what callers ask, which calls must reach you, and how you like to book.' },
+      { title: 'Days 2–5: Build and connect', desc: 'We write the greeting and answers, connect your calendar or GoHighLevel and set up urgent-call hand-off.' },
+      { title: 'Days 6–8: Test on real calls', desc: 'We call it dozens of ways, fix wrong answers and switch it on for after-hours and missed calls first.' },
+      { title: 'Day 10 onward: Full time', desc: 'Once you’re happy, it answers every call. We read call summaries and keep improving the answers.' },
     ],
     compare: {
-      title: 'AI receptionist vs. answering service, <span class="text-gradient-warm">live receptionist and voicemail</span>',
-      lead: 'Most clients use a mix: the AI receptionist handles volume and after-hours calls; people handle the moments that need a human.',
-      head: ['', 'AI receptionist', 'Live receptionist', 'Answering service', 'Voicemail'],
+      title: 'Done-for-you AI receptionist vs <span class="text-gradient-warm">DIY software</span>',
+      lead: 'DIY AI receptionist apps can be cheaper on paper, but you do the setup, writing and fixing yourself. Here is the difference.',
+      head: ['', 'Done for you (Voxilai)', 'DIY software'],
       rows: [
-        ['Hours covered', '24/7/365', 'Business hours', '24/7', '24/7'],
-        ['Simultaneous calls', 'Many at once', 'One', 'Several', 'Unlimited, but nobody answers'],
-        ['Books into your calendar', 'Yes, automatically', 'Yes', 'Usually takes a message', 'No'],
-        ['Knows your business in depth', 'Yes, trained on your content', 'Yes', 'Follows a script', 'No'],
-        ['Caller gets an answer now', 'Yes', 'Yes, if free', 'Partly', 'No, waits for a call back'],
-        ['Cost model', 'Setup fee + per-minute usage', 'Salary and benefits', 'Per minute or per call', 'Free'],
-        ['Best at', 'Volume, consistency, after-hours', 'Empathy, complex judgment', 'Basic overflow', 'Nothing urgent'],
+        ['Setup time', 'Live in 7–10 days; about an hour of your time', 'Depends on how much time you put in'],
+        ['Who writes the greeting and answers', 'We do, from your website and a call with you', 'You do'],
+        ['Calendar and GoHighLevel booking', 'We connect and test it', 'You set it up, if the app supports your calendar'],
+        ['Monthly cost', 'From $97 per month plus one-time setup; voice answering $297 per month + $0.40 per minute', 'App subscription, plus your time'],
+        ['Fixing wrong answers', 'We read call summaries and update it', 'You check and fix it yourself'],
+        ['Support', 'A person you can message', 'Usually help articles or a ticket queue'],
       ],
     },
     deepDive: [
-      {
-        id: 'how-it-works',
-        eyebrow: 'How it works',
-        title: 'How an AI receptionist works, call by call',
-        paras: [
-          'An <strong>AI receptionist</strong> is a voice agent connected to your phone line. Calls are forwarded to it, all the time, after hours or only when your line is busy, so you keep your existing number.',
-        ],
-        html: `
-          <ol class="mt-6 list-decimal space-y-3 pl-5 text-tagline-1 text-secondary/80">
-            <li><strong>Answers on the first ring</strong> in your business’s name, with a natural voice.</li>
-            <li><strong>Understands what the caller wants</strong>, in their own words: a booking, a question, a quote, a complaint or an emergency.</li>
-            <li><strong>Answers from your own information</strong>: services, prices you approve, hours, service area and policies.</li>
-            <li><strong>Takes action</strong>: books or reschedules in your calendar, saves the caller’s details in your customer list, or sends a payment or intake link by text.</li>
-            <li><strong>Hands off when it should</strong>: emergencies and anything sensitive go straight to a person, with a summary.</li>
-            <li><strong>Reports back</strong>: you get a summary of every call by text, email or Slack.</li>
-          </ol>`,
-      },
-      {
-        id: 'outbound',
-        eyebrow: 'Inbound and outbound',
-        title: 'AI voice agents for outbound calls too',
-        paras: [
-          'The same AI that answers your phone can also make calls: calling new web leads back within a minute, confirming appointments, reminding no-shows, and getting back in touch with past customers. Every call outcome is saved to your customer list automatically.',
-          `Outbound calling has extra rules: consent, calling hours and clear AI disclosure. Read our ${a('/blog/tcpa-ai-calling-compliance/', 'TCPA guide for AI calling')} before calling leads, and see ${a('/blog/ai-voice-calling-lead-generation/', 'AI voice calling for lead generation')} for the playbook.`,
-        ],
-      },
-      {
-        id: 'small-business',
-        eyebrow: 'For small businesses',
-        title: 'AI receptionist for small business',
-        paras: [
-          'Small businesses feel missed calls the most. The owner is on a job, the front desk is with a customer, or it’s after five, and the caller simply rings the next business on Google. An AI receptionist for small business closes that gap without adding a salary.',
-          'It suits businesses that book by phone and lose money when calls go unanswered: clinics, law firms, home services, salons, med spas and agencies. Start with after-hours and overflow calls, keep your team on the phone during the day, and expand once you trust it.',
-          `Want to see what missed calls cost you today? Try the ${a('/resources/lead-loss-calculator/', 'missed call calculator')}.`,
-        ],
-      },
       {
         id: 'cost',
         eyebrow: 'Pricing',
         title: 'How much does an AI receptionist cost?',
         paras: [
-          'Our AI receptionist plans start at a $200 setup fee and $97 per month. Prices are in USD.',
+          'One setup fee and one monthly price, in USD. Missed-call text-back and booking links never use call minutes; you only pay per minute while the AI is talking to a caller on the voice plan.',
         ],
-        html: `${guideTable('AI receptionist plans in USD', ['Plan', 'Setup (one time)', 'Monthly', 'Voice calls'], [
-          ['Starter', '$200', '$97 per month', 'Not included'],
-          ['Never-Miss-A-Job (trades)', '$497', '$197 per month', 'Not included'],
-          ['Never-Miss-A-Job (dental clinics)', '$697', '$297 per month', 'Not included'],
-          ['AI Voice Receptionist', '$697', '$297 per month', '$0.40 per minute of calls the AI answers'],
+        html: `${guideTable('AI receptionist plans in USD', ['Plan', 'Setup (one time)', 'Monthly', 'Voice calls', 'What’s included'], [
+          ['Starter', '$200', '$97 per month', 'Not included', 'Missed-call text-back, booking link, appointment reminders'],
+          ['Never-Miss-A-Job (trades)', '$497', '$197 per month', 'Not included', 'Starter, plus quote follow-ups, review requests, Facebook and Instagram replies, weekly report'],
+          ['Never-Miss-A-Job (dental clinics)', '$697', '$297 per month', 'Not included', 'Same as trades, for dental clinics'],
+          ['AI Voice Receptionist', '$697', '$297 per month', '$0.40 per minute of calls the AI answers', 'Everything above, plus an AI that answers calls, qualifies and books'],
         ])}
-          <p class="mt-4 text-tagline-2 text-secondary/75">Missed-call texts and booking links do not use call minutes. See ${a('/pricing/', 'full AI receptionist pricing')}, including what each plan includes and our 30-day guarantee.</p>`,
-      },
-      {
-        id: 'free',
-        eyebrow: 'Free options',
-        title: 'Is there a free AI receptionist?',
-        paras: [
-          'Some phone apps include a free AI answering feature, and most voice platforms offer free trial credits. They are fine for testing, but they rarely book into your real calendar, follow your rules for urgent calls or sound like your business, and minutes run out quickly.',
-          'We don’t offer a free plan. What we do offer is a free 30-minute call to map your calls and tell you honestly whether an AI receptionist will pay for itself in your business.',
-        ],
+          <p class="mt-4 text-tagline-2 text-secondary/75">Example: 150 two-minute calls a month on the AI Voice Receptionist is 300 minutes, or $120, so that month costs $297 + $120 = $417. If we don’t capture extra leads in your first 30 days, you don’t pay for month two. See ${a('/pricing/', 'full AI receptionist pricing')}.</p>`,
       },
       {
         id: 'industries',
         eyebrow: 'By industry',
-        title: 'AI receptionist by industry',
+        title: 'AI receptionist for your industry',
         paras: [
-          `Every industry has different calls. A clinic needs ${a('/blog/ai-patient-intake/', 'patient intake')} and insurance questions handled; a ${a('/blog/ai-receptionist-for-law-firms/', 'law firm needs legal intake')} and conflict checks; a ${a('/blog/ai-receptionist-for-dental-offices/', 'dental office')} needs new-patient booking and recall; home services need emergency dispatch.`,
-          `See how it works for ${a('/industries/medical-clinics/', 'medical clinics')}, ${a('/industries/law-firms/', 'law firms')}, ${a('/industries/home-services/', 'home services')}, ${a('/industries/hvac/', 'HVAC')}, ${a('/industries/med-spas/', 'med spas')} and ${a('/industries/salons-beauty/', 'salons')}.`,
+          `<strong>Clinics and dental offices.</strong> New patient booking, appointment reminders and follow-up on enquiries. The system handles booking, reminders and enquiry follow-up only. See ${a('/industries/medical-clinics/', 'AI receptionist for medical clinics')} and ${a('/blog/ai-receptionist-for-dental-offices/', 'dental offices')}.`,
+          `<strong>Home services and HVAC.</strong> Calls come in while you’re on a job. The AI books routine work, gets the address and problem, and passes emergencies to the on-call tech. See ${a('/industries/home-services/', 'AI receptionist for home services')} and ${a('/industries/hvac/', 'HVAC')}.`,
+          `<strong>Real estate.</strong> Buyers and renters get an answer about a listing and a showing booked with the right agent, even at 9pm. See ${a('/industries/real-estate/', 'real estate')}.`,
+          `<strong>Law firms.</strong> The AI asks your intake questions, books consultations and passes urgent matters to you. See ${a('/industries/law-firms/', 'law firms')} and ${a('/blog/ai-receptionist-for-law-firms/', 'AI receptionist for law firms')}.`,
+          '<strong>Ecommerce.</strong> Answers common questions about orders, shipping and returns from your policies, and passes anything it can’t answer to your team with a summary.',
         ],
+      },
+      {
+        id: 'how-it-works',
+        eyebrow: 'How it works',
+        title: 'How an AI receptionist works, call by call',
+        paras: [
+          'Calls are forwarded to the AI all the time, after hours only, or when you don’t pick up, so you keep your existing number.',
+        ],
+        html: `
+          <ol class="mt-6 list-decimal space-y-3 pl-5 text-tagline-1 text-secondary/80">
+            <li><strong>Answers on the first ring</strong> in your business’s name, with a natural voice.</li>
+            <li><strong>Understands what the caller wants</strong>, in their own words: a booking, a question, a quote or an emergency.</li>
+            <li><strong>Answers from your own information</strong>: services, prices you approve, hours, service area and policies.</li>
+            <li><strong>Takes action</strong>: books or reschedules in your calendar, saves the caller’s details, or texts a payment or intake link.</li>
+            <li><strong>Hands off when it should</strong>: emergencies and anything sensitive go straight to a person, with a summary.</li>
+            <li><strong>Reports back</strong>: you get a summary of every call by text or email.</li>
+          </ol>
+          <p class="mt-6 text-tagline-1 text-secondary/80">It can also replace a “press 1 for sales” phone menu: callers just say what they need and are sent to the right person. And because it answers many calls at once, it covers busy periods the way a call center would.</p>`,
       },
       {
         id: 'worth-it',
         eyebrow: 'The decision',
         title: 'Is an AI receptionist worth it?',
         paras: [
-          'It is worth it when missed or slow-answered calls cost you real customers. If a single booked job or new patient is worth more than a month of usage, the maths usually works within weeks.',
-          'It is not worth it if most of your calls need judgement, negotiation or emotional support, or if you get only a handful of calls a week. In those cases a live receptionist or a simple answering service may be the better fit.',
-          `Still comparing options? Read ${a('/blog/ai-receptionist-vs-answering-service/', 'AI receptionist vs answering service')} and ${a('/blog/what-is-an-ai-receptionist/', 'what an AI receptionist is')}.`,
+          'It is worth it when missed or slow-answered calls cost you real customers. If one booked job or new patient is worth more than the monthly price, it usually pays for itself in the first month.',
+          'It is not worth it if most of your calls need careful judgement or emotional support, or if you only get a few calls a week. Then a live receptionist or answering service may fit better.',
+          `Still comparing? Read ${a('/blog/is-an-ai-receptionist-worth-it/', 'is an AI receptionist worth it?')}, ${a('/blog/ai-receptionist-vs-answering-service/', 'AI receptionist vs answering service')} and ${a('/blog/ai-receptionist-cost-2027/', 'AI receptionist cost')}, or estimate your return with the ${a('/resources/ai-roi-calculator/', 'ROI calculator')}.`,
         ],
       },
     ],
     fit: [
-      'Clinics, law firms and agencies that book by phone',
+      'Small businesses that book by phone and lose jobs to voicemail',
       'Home-service businesses that get calls while on job sites',
-      'Offices where the front desk is overwhelmed at peak times',
-      'Owners who want after-hours coverage without an answering service',
+      'Clinics, law firms and real estate teams with busy front desks',
+      'Owners who want every call answered without hiring',
     ],
-    industries: ['medical-clinics', 'law-firms', 'chiropractic', 'med-spas', 'hvac', 'salons-beauty'],
-    integrations: ['Google Calendar', 'Outlook', 'Calendly', 'Cal.com', 'GoHighLevel', 'Jobber', 'Housecall Pro', 'ServiceTitan', 'Clio', 'HubSpot', 'Twilio', 'Vapi', 'Retell AI', 'Slack'],
+    industries: ['medical-clinics', 'home-services', 'hvac', 'real-estate', 'law-firms', 'med-spas'],
+    integrations: ['Google Calendar', 'Outlook', 'Calendly', 'Cal.com', 'GoHighLevel', 'Jobber', 'Housecall Pro', 'ServiceTitan', 'Clio', 'HubSpot', 'Twilio', 'Vapi', 'Retell AI'],
     faqs: [
-      { q: 'How much does an AI receptionist cost?', a: 'There is a one-time setup fee for design, training and integrations, plus monthly usage based on call minutes. For most small businesses the monthly running cost is a small fraction of a part-time receptionist’s wage. We quote a fixed setup price after a short call.' },
-      { q: 'Will callers know it’s an AI?', a: 'The voice is natural enough that many won’t notice, but we recommend, and configure, honest disclosure if asked. Transparency builds trust, and in some jurisdictions disclosure is required.' },
-      { q: 'Can it book directly into my scheduling software?', a: 'Yes, if your software has an API or integration, Google Calendar, Outlook, Calendly, Cal.com, GoHighLevel, Jobber, Housecall Pro and many practice-management tools. If yours doesn’t, we can send booking requests for one-click approval.' },
-      { q: 'What if a caller has an emergency?', a: 'We define emergency keywords and scenarios with you. The receptionist transfers those calls immediately to a live number, or dispatches your on-call contact by SMS and call, and tells the caller what happens next.' },
-      { q: 'Can I keep my current number?', a: 'Yes. Most clients simply forward calls, all the time, after hours only, or when the line is busy, so nothing changes for callers.' },
-      { q: 'Is there a free AI receptionist?', a: 'Some phone apps and voice platforms offer free trials or limited free features, which are useful for testing. They rarely book into your real calendar or follow your escalation rules. We do not offer a free plan, but the first 30-minute strategy call is free.' },
-      { q: 'What does an AI receptionist cost per call?', a: 'Missed-call texts and booking links are included in the monthly price. With the AI Voice Receptionist, calls cost $0.40 per minute while the AI is on the call, so a two-minute call costs $0.80.' },
-      { q: 'Are there setup fees?', a: 'Yes, a one-time setup fee of $200, $497 or $697 depending on the plan. See the full plans on our pricing page.' },
-      { q: 'AI receptionist or answering service: which is better?', a: 'An AI receptionist answers instantly, books into your calendar and costs far less per call; an answering service uses people and handles unusual calls better. Many businesses use the AI for volume and after-hours, with a person as backup.' },
-      { q: 'Is an AI receptionist worth it for a small business?', a: 'Usually, if you lose customers to missed or slow-answered calls and one new booking is worth more than a month of usage. It is less worthwhile if you receive only a few calls a week.' },
+      { q: 'How much does an AI receptionist cost?', a: 'Plans start at a $200 setup fee and $97 per month. Never-Miss-A-Job is $497 setup and $197 per month for trades ($697 and $297 for dental clinics). The AI Voice Receptionist is $697 setup and $297 per month, plus $0.40 per minute of calls the AI answers. All prices are in USD.' },
+      { q: 'Is an AI receptionist worth it for a small business?', a: 'Usually yes, if you get calls every day and one job or patient is worth more than the monthly price. It is not a fit if you get only a few calls a week.' },
+      { q: 'AI receptionist vs answering service: which costs less?', a: 'For most small businesses the AI costs less: a flat monthly price plus only the minutes it is on a call, with no monthly minimum. It also books straight into your calendar instead of taking a message.' },
+      { q: 'What does done-for-you mean?', a: 'We write the greeting and answers, connect your phone and calendar, test it on real calls and keep improving it. You spend about an hour with us at the start and then read the call summaries.' },
+      { q: 'Can it take payments?', a: 'It can text the caller a secure payment or deposit link from the tool you already use. It does not read card numbers over the phone.' },
+      { q: 'Will callers know it’s an AI?', a: 'The voice sounds natural, but we set it up to say it is an AI assistant if asked. Being honest builds trust, and some places require it.' },
+      { q: 'Can I keep my current number?', a: 'Yes. You forward calls to the AI all the time, after hours only, or when you don’t answer, so nothing changes for callers.' },
+      { q: 'What happens with emergencies?', a: 'We agree with you what counts as urgent. Those calls go straight to your phone or on-call person, and the caller is told what happens next.' },
+      { q: 'Can it replace our phone menu or handle a lot of calls at once?', a: 'Yes. Callers say what they need instead of pressing numbers, and the AI answers many calls at the same time, so busy periods never go to voicemail.' },
+      { q: 'How long does setup take?', a: 'Seven days for the Starter and Never-Miss-A-Job plans, and ten days for the AI Voice Receptionist.' },
     ],
-    related: ['ai-phone-answering', 'ai-appointment-booking', 'ai-voice-agents', 'ai-customer-support'],
+    related: ['ai-appointment-booking', 'ai-follow-up-system', 'ai-voice-agents', 'multilingual-voice-agents'],
   },
 
   'ai-phone-answering': {
-    title: 'AI Phone Answering Service | 24/7 Answering | Voxil AI',
+    title: 'AI Phone Answering Service | 24/7 Answering | Voxilai',
     description:
       'AI phone answering that picks up every call in one ring, 24/7: captures leads, answers FAQs, books jobs and texts you a summary. No more voicemail.',
     h1: 'AI phone answering: <span class="text-gradient-warm">every call, first ring</span>',
@@ -377,7 +357,8 @@ export default {
   },
 
   'ai-appointment-booking': {
-    title: 'AI Appointment Booking Agent | Voice & Chat | Voxil AI',
+    title: 'AI Appointment Booking Agent | Voice & Chat | Voxilai',
+    heroVideo: { key: 'conversation-ai-booking' },
     description:
       'AI appointment booking by phone, SMS, WhatsApp and chat. Agents schedule, reschedule and confirm in your calendar and CRM to cut no-shows. Free call.',
     h1: 'AI appointment booking that <span class="text-gradient-warm">fills your calendar</span>',
@@ -439,7 +420,7 @@ export default {
   },
 
   'ai-sdr-system': {
-    title: 'AI SDR System | AI Sales Rep That Books Meetings | Voxil AI',
+    title: 'AI SDR System | AI Sales Rep That Books Meetings | Voxilai',
     description:
       'An AI SDR system that replies to inbound leads in seconds, qualifies them by voice, SMS and email, and books meetings for your closers. Free call.',
     h1: 'An AI SDR that <span class="text-gradient-warm">books meetings</span> while you sleep',
@@ -501,7 +482,7 @@ export default {
   },
 
   'vapi-ai-integration': {
-    title: 'Vapi AI Integration & Development Agency | Voxil AI',
+    title: 'Vapi AI Integration & Development Agency | Voxilai',
     description:
       'Vapi AI developers building production voice assistants: custom tools, squads, CRM and calendar integrations, telephony and monitoring. Fixed price.',
     h1: 'Vapi AI integration by <span class="text-gradient-warm">production voice engineers</span>',
@@ -563,13 +544,13 @@ export default {
   },
 
   'retell-ai-setup': {
-    title: 'Retell AI Setup & Integration Experts | Voxil AI',
+    title: 'Retell AI Setup Service: Steps & Timeline | Voxilai',
     description:
-      'Retell AI setup by specialists: agent design, conversation flows, knowledge bases, custom functions and CRM integrations. Launch voice agents fast.',
+      'Retell AI setup done for you: call design, conversation flows, knowledge base, booking functions, phone numbers and integrations, live in 1-3 weeks.',
     h1: 'Retell AI setup that’s <span class="text-gradient-warm">ready for real callers</span>',
-    lead: 'We configure Retell AI agents end-to-end, conversation flows, knowledge bases, custom functions, phone numbers and CRM integrations, and test them properly before your customers ever hear them.',
+    lead: 'Retell AI setup, done end to end: we configure the call flow, knowledge base, booking functions, phone numbers and integrations, and test everything properly before your customers ever hear it.',
     answer:
-      '<strong>Retell AI setup</strong> is the process of building a production voice agent on Retell AI: designing the prompt or conversation flow, connecting a knowledge base, adding custom functions for booking or data lookup, assigning phone numbers, configuring call transfer and post-call analysis, and integrating results with your CRM.',
+      '<strong>Retell AI setup</strong> means turning a Retell AI account into a phone agent that is ready for real callers: writing the prompt or step-by-step call flow, adding your business information, connecting your calendar and other tools, setting up phone numbers and transfers, and testing it with realistic calls. A focused agent usually takes one to three weeks. Our prices are on the <a href="/pricing/" class="text-primary-600 underline underline-offset-4">pricing page</a>; Retell AI bills its own call usage separately.',
     facts: [
       { label: 'Platform', value: 'Retell AI' },
       { label: 'Setup', value: '1-3 weeks' },
@@ -619,13 +600,49 @@ export default {
       { q: 'Single prompt or conversation flow, which should I use?', a: 'Use conversation flows when the path matters (intake, booking, verification) and single prompts when the call is open-ended (general FAQs). Many of our builds combine both.' },
       { q: 'Can Retell AI book appointments?', a: 'Yes. With custom functions or native integrations it can check availability and book into tools like Cal.com, Calendly, Google Calendar or GoHighLevel during the call.' },
       { q: 'How long does Retell AI setup take?', a: 'A focused agent can be live in one to three weeks, depending on integrations and how many call types you need.' },
+      { q: 'How much does Retell AI setup cost?', a: 'Our standard plans are listed on our pricing page, and the exact scope is confirmed on a call. Retell AI charges its own usage fees for calls, billed by Retell.' },
+      { q: 'Can I set up Retell AI myself?', a: 'Yes, Retell AI is built so teams can create agents themselves. Most businesses bring in help when they need reliable booking, integrations with other systems or a tested hand-off to staff.' },
+      { q: 'What do I need to prepare before Retell AI setup starts?', a: 'Your services, prices or price ranges, hours, the questions callers ask most, who calls should be transferred to, and access to your calendar and any system the agent should update.' },
+      { q: 'Do I keep access to my Retell AI account after setup?', a: 'Yes. The agent is built in an account you own or have full access to, and we hand over documentation of the flow, functions and settings.' },
       { q: 'Can you migrate my agent from Vapi or Bland to Retell?', a: 'Yes. We port prompts, tools and integrations, then re-test on the new platform so behavior matches or improves.' },
+    ],
+    deepDive: [
+      {
+        eyebrow: 'Setup steps',
+        title: 'Retell AI setup, step by step',
+        paras: [
+          'This is the order we work in for a typical Retell AI setup. Each step has a clear output, so you always know what has been done and what comes next.',
+        ],
+        html: `
+          <div class="prose-ink mt-6">
+            <ol>
+              <li><strong>Scope the calls.</strong> List the reasons people call, which ones the agent should handle, what information it must collect and when it should transfer to a person.</li>
+              <li><strong>Write the call script.</strong> Choose a single prompt for open-ended calls or a step-by-step conversation flow when the order matters, such as booking or intake.</li>
+              <li><strong>Add your business information.</strong> Build the knowledge base from your website and documents: services, prices or ranges, hours, service area and policies.</li>
+              <li><strong>Pick the voice and language.</strong> Choose a voice, speaking speed and greeting that suit your business, and any extra languages.</li>
+              <li><strong>Connect your tools.</strong> Set up functions so the agent can check availability, book appointments and send call details to your calendar, GoHighLevel, HubSpot or a spreadsheet.</li>
+              <li><strong>Set up phone numbers and transfers.</strong> Use a Retell number or your existing one, and configure warm transfers, voicemail and after-hours rules.</li>
+              <li><strong>Choose what to record after each call.</strong> Outcome, reason for calling, urgency and any custom details your team needs, sent to your tools automatically.</li>
+              <li><strong>Test with realistic calls.</strong> Easy bookings, interruptions, unclear answers, angry callers, off-topic questions and a failed booking, then fix and re-test.</li>
+              <li><strong>Pilot, then go live.</strong> Start with after-hours or overflow calls, review every call for the first weeks, then widen what the agent handles.</li>
+            </ol>
+          </div>`,
+      },
+      {
+        eyebrow: 'Timeline',
+        title: 'How long Retell AI setup takes',
+        paras: [
+          'A focused agent with one main job, such as answering and booking, is usually live in one to three weeks. The biggest factors are how many types of call it handles, how many systems it connects to, and how quickly we get access and answers from your side.',
+          '<strong>Week 1:</strong> scoping, call script and knowledge base, with a first test agent you can call yourself. <strong>Week 2:</strong> calendar and tool connections, phone numbers, transfers and structured test calls. <strong>Week 3 (if needed):</strong> extra call types or integrations, a pilot on live calls and the handover.',
+          'For prices, see our <a href="/pricing/">pricing page</a>. Retell AI’s own usage charges are billed by Retell and are separate from our fees.',
+        ],
+      },
     ],
     related: ['vapi-ai-integration', 'ai-voice-agents', 'ai-receptionist', 'gohighlevel-ai'],
   },
 
   'ai-customer-support': {
-    title: 'AI Customer Support Automation | Voice & Chat | Voxil AI',
+    title: 'AI Customer Support Automation | Voice & Chat | Voxilai',
     description:
       'AI customer support agents resolve routine tickets over chat, email and phone, integrate with Zendesk or Intercom, and escalate to humans with context.',
     h1: 'AI customer support that <span class="text-gradient-warm">resolves, not deflects</span>',

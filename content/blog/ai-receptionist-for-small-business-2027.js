@@ -3,12 +3,13 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-receptionist-for-small-business-2027',
   title: 'AI Receptionist for Small Business: The 2027 Buyer’s Guide',
-  metaTitle: 'AI Receptionist for Small Business: 2027 Guide | Voxil AI',
+  metaTitle: 'AI Receptionist for Small Business: 2027 Guide | Voxilai',
   description:
     'A plain-English 2027 guide to AI receptionists for small businesses: what they do, what they cost, which features matter, and how to pick one without wasting money.',
   category: 'Guides',
   tags: ['AI Calling Bots'],
   author: 'abdul-moeez',
+  updated: '2026-12-05',
   date: '2026-11-27',
   keywords: [
     'AI receptionist for small business',
@@ -29,7 +30,7 @@ export default {
   services: ['ai-receptionist', 'ai-appointment-booking', 'ai-follow-up-system'],
   related: ['ai-receptionist-cost-2027', 'is-an-ai-receptionist-worth-it', 'ai-receptionist-vs-answering-service'],
   body: `
-<p>If you run a small business, your phone is probably your best source of new work and your biggest source of stress. You can’t answer it on a roof, under a sink, with a patient or in a meeting. In 2027 an <strong>${link('/services/ai-receptionist/', 'AI receptionist')}</strong> is the simplest way to stop losing those callers, without hiring anyone.</p>
+<p>If you run a small business, your phone is probably your best source of new work and your biggest source of stress. You can’t answer it on a roof, under a sink, with a patient or in a meeting. In 2027 an <strong>${link('/services/ai-receptionist/', 'AI receptionist for small business')}</strong> is the simplest way to stop losing those callers, without hiring anyone.</p>
 
 <h2>What an AI receptionist does</h2>
 <ul>

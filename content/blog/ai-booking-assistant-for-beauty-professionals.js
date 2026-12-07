@@ -3,7 +3,7 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-booking-assistant-for-beauty-professionals',
   title: 'AI Booking Assistant for Beauty Professionals: Salons, Lashes, Nails and Makeup',
-  metaTitle: 'AI Booking Assistant for Beauty Professionals | Voxil AI',
+  metaTitle: 'AI Booking Assistant for Beauty Professionals | Voxilai',
   description: 'An AI booking assistant for salons, lash and nail techs and makeup artists: answers DMs, texts and calls, books appointments, takes deposits and cuts no-shows.',
   category: 'Industry Guides',
   date: '2026-11-08',

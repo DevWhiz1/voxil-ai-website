@@ -82,7 +82,7 @@ export const renderVoiceCostCalculator = () => {
     </section>`;
   return shell({
     slug,
-    title: 'AI Voice Agent Cost Calculator (Free) | Voxil AI',
+    title: 'AI Voice Agent Cost Calculator (Free) | Voxilai',
     description: 'Free AI voice agent cost calculator: monthly cost, cost per call and per minute from your volume and rates, compared with a human receptionist.',
     h1: 'AI Voice Agent <span class="text-gradient-teal">Cost Calculator</span>',
     lead: 'Estimate what an AI receptionist or calling agent costs to run each month, from your call volume and per-minute rates, and compare it with staffing the same hours.',
@@ -160,7 +160,7 @@ export const renderPromptGenerator = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Free AI Agent Prompt Generator (Voice & Chat) | Voxil AI',
+    title: 'Free AI Agent Prompt Generator (Voice & Chat) | Voxilai',
     description: 'Free AI agent prompt generator: enter your business details and get a structured system prompt for a voice agent or chatbot. Works with Vapi and GHL.',
     h1: 'AI Agent <span class="text-gradient-teal">Prompt Generator</span>',
     lead: 'Answer a few questions about your business and get a structured system prompt for an AI receptionist, voice agent or chatbot. Copy it into Vapi, Retell AI or GoHighLevel.',
@@ -247,7 +247,7 @@ export const renderSmsCounter = () => {
     </section>`;
   return shell({
     slug,
-    title: 'SMS Character Counter & Segment Calculator | Voxil AI',
+    title: 'SMS Character Counter & Segment Calculator | Voxilai',
     description: 'Free SMS character counter: see characters, GSM-7 or UCS-2 encoding, segments and campaign cost, and spot the characters that make texts cost more.',
     h1: 'SMS Character <span class="text-gradient-teal">&amp; Segment Counter</span>',
     lead: 'Paste a text message to see its length, encoding and number of billed segments, plus an estimated campaign cost. Spot the hidden characters that double your SMS bill.',
@@ -329,7 +329,7 @@ export const renderPlatformPicker = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Voice AI Platform Picker: Vapi, Retell or GHL? | Voxil AI',
+    title: 'Voice AI Platform Picker: Vapi, Retell or GHL? | Voxilai',
     description: 'Free voice AI platform picker: six questions to see whether Vapi, Retell AI, GoHighLevel Voice AI or a custom build fits your voice agent best.',
     h1: 'Voice AI <span class="text-gradient-teal">Platform Picker</span>',
     lead: 'Vapi, Retell AI, GoHighLevel Voice AI or a custom build? Answer six quick questions and get an honest recommendation, with the reasons behind it.',
@@ -413,7 +413,7 @@ export const renderSavingsCalculator = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Automation Time Savings Calculator (Free) | Voxil AI',
+    title: 'Automation Time Savings Calculator (Free) | Voxilai',
     description: 'Free automation savings calculator: see how many hours and dollars you could save each year by automating follow-up, scheduling and data entry.',
     h1: 'Automation <span class="text-gradient-teal">Savings Calculator</span>',
     lead: 'List your repetitive tasks and see how many hours and dollars automation could give back each year, and which tasks to automate first.',
@@ -487,7 +487,7 @@ export const renderChatbotCostCalculator = () => {
     </section>`;
   return shell({
     slug,
-    title: 'AI Chatbot Cost Calculator: Token Costs | Voxil AI',
+    title: 'AI Chatbot Cost Calculator: Token Costs | Voxilai',
     description: 'Free AI chatbot cost calculator: estimate monthly model costs from conversations, tokens and per-token prices, including caching and platform fees.',
     h1: 'AI Chatbot <span class="text-gradient-teal">Cost Calculator</span>',
     lead: 'Estimate what an AI chatbot costs to run each month from your conversation volume, token usage and model prices, and see how caching and smaller models change the bill.',
@@ -570,7 +570,7 @@ export const renderAutomationPicker = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Automation Platform Picker: Zapier, Make or n8n? | Voxil AI',
+    title: 'Automation Platform Picker: Zapier, Make or n8n? | Voxilai',
     description: 'Free automation platform picker: answer six questions to see whether Zapier, Make.com, n8n or GoHighLevel workflows fit your team and workflows.',
     h1: 'Automation <span class="text-gradient-teal">Platform Picker</span>',
     lead: 'Zapier, Make.com, n8n or GoHighLevel workflows? Answer six quick questions about your team and workflows and get an honest recommendation.',
@@ -650,7 +650,7 @@ export const renderSpeedScorecard = () => {
     </section>`;
   return shell({
     slug,
-    title: 'Speed-to-Lead Scorecard: Grade Your Response | Voxil AI',
+    title: 'Speed-to-Lead Scorecard: Grade Your Response | Voxilai',
     description: 'Free speed-to-lead scorecard: grade how fast and persistently you respond to new leads out of 100, with prioritized fixes for each gap.',
     h1: 'Speed-to-Lead <span class="text-gradient-warm">Scorecard</span>',
     lead: 'Five quick questions grade how fast and how persistently you respond to new leads, with a score out of 100 and the specific fixes that would raise it most.',

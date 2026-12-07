@@ -2,12 +2,12 @@
 <html lang="en">
   <head>
     <Component src="src/components/shared/head-links.htm" />
-    <title>Voice Agent Prompt Engineering: A Practical Guide | Voxil AI</title>
+    <title>Voice Agent Prompt Engineering Guide + Examples | Voxilai</title>
     <meta name="description" content="How to write prompts for AI voice agents: structure, speech-friendly tone, conversation flow, tool instructions, guardrails and hand-offs. With template." />
     <link rel="canonical" href="https://www.voxilai.tech/blog/voice-agent-prompt-engineering/" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://www.voxilai.tech/blog/voice-agent-prompt-engineering/#article","headline":"Voice Agent Prompt Engineering: How to Write Prompts for AI Phone Agents","description":"How to write prompts for AI voice agents: structure, speech-friendly tone, conversation flow, tool instructions, guardrails and hand-offs. With template.","image":"https://res.cloudinary.com/dxrr3gb42/image/upload/v1783155174/voxil_zwnian.png","datePublished":"2026-10-08","dateModified":"2026-10-08","author":{"@type":"Person","name":"Abdul Moeez","jobTitle":"AI Automation Expert","image":"https://www.voxilai.tech/abdulmoeez.jpeg","knowsAbout":["AI voice agents","AI chatbots","Vapi","Retell AI","Workflow automation","n8n","LLM integrations"],"worksFor":{"@id":"https://www.voxilai.tech/#organization"},"url":"https://www.voxilai.tech/about.html"},"publisher":{"@id":"https://www.voxilai.tech/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.voxilai.tech/blog/voice-agent-prompt-engineering/"},"articleSection":"AI Calling Bots","keywords":"voice agent prompt, AI phone agent prompt, Vapi prompt, Retell AI prompt, system prompt for voice AI","wordCount":882,"inLanguage":"en"}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.voxilai.tech/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.voxilai.tech/blog/"},{"@type":"ListItem","position":3,"name":"Voice Agent Prompt Engineering: How to Write Prompts for AI Phone Agents","item":"https://www.voxilai.tech/blog/voice-agent-prompt-engineering/"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long should a voice agent prompt be?","acceptedAnswer":{"@type":"Answer","text":"Long enough to cover role, flow, tools, hand-offs and rules, usually a few hundred to a thousand words. Move detailed facts into a knowledge base rather than the prompt."}},{"@type":"Question","name":"Should I write the prompt in first or second person?","acceptedAnswer":{"@type":"Answer","text":"Second person (“You are…”) is the most common and works well. Consistency matters more than the choice."}},{"@type":"Question","name":"How do I stop my voice agent from talking too much?","acceptedAnswer":{"@type":"Answer","text":"Add explicit rules: maximum two sentences per turn, one question at a time, no lists or URLs read aloud, and end each turn with a question or confirmation."}},{"@type":"Question","name":"Can I use the same prompt for chat and voice?","acceptedAnswer":{"@type":"Answer","text":"Use the same knowledge and rules, but adapt the speech-style section. Voice needs shorter turns and different handling of numbers, links and lists."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://www.voxilai.tech/blog/voice-agent-prompt-engineering/#article","headline":"Voice Agent Prompt Engineering: A Practical Guide With 3 Before/After Examples","description":"How to write prompts for AI voice agents: structure, speech-friendly tone, conversation flow, tool instructions, guardrails and hand-offs. With template.","image":"https://res.cloudinary.com/dxrr3gb42/image/upload/v1783155174/voxil_zwnian.png","datePublished":"2026-10-08","dateModified":"2026-12-05","author":{"@type":"Person","name":"Abdul Moeez","jobTitle":"AI Automation Expert","image":"https://www.voxilai.tech/abdulmoeez.jpeg","knowsAbout":["AI voice agents","AI chatbots","Vapi","Retell AI","Workflow automation","n8n","LLM integrations"],"worksFor":{"@id":"https://www.voxilai.tech/#organization"},"url":"https://www.voxilai.tech/about.html"},"publisher":{"@id":"https://www.voxilai.tech/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.voxilai.tech/blog/voice-agent-prompt-engineering/"},"articleSection":"AI Calling Bots","keywords":"voice agent prompt engineering, voice agent prompt, AI phone agent prompt, Vapi prompt, Retell AI prompt, system prompt for voice AI","wordCount":1546,"inLanguage":"en"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.voxilai.tech/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.voxilai.tech/blog/"},{"@type":"ListItem","position":3,"name":"Voice Agent Prompt Engineering: A Practical Guide With 3 Before/After Examples","item":"https://www.voxilai.tech/blog/voice-agent-prompt-engineering/"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is voice agent prompt engineering?","acceptedAnswer":{"@type":"Answer","text":"It is the practice of writing and testing the instructions an AI phone agent follows: who it is, what it is trying to achieve, how it speaks, when it uses tools and when it hands the call to a person."}},{"@type":"Question","name":"How is prompt engineering for voice agents different from chatbots?","acceptedAnswer":{"@type":"Answer","text":"Callers cannot scroll back or skim, so voice prompts need shorter turns, one question at a time, numbers read slowly, and no lists, links or email addresses read aloud."}},{"@type":"Question","name":"How do I test a voice agent prompt before going live?","acceptedAnswer":{"@type":"Answer","text":"Run the same set of scripted test calls after every change: an easy booking, interruptions, unclear answers, an angry caller, an off-topic question and a tool failure. Change one section at a time so you know what made the difference."}},{"@type":"Question","name":"Should I use one big prompt or a conversation flow for my voice agent?","acceptedAnswer":{"@type":"Answer","text":"Use a single prompt for open-ended calls such as general questions, and a step-by-step conversation flow when the order matters, such as booking or intake. Many production agents combine both."}},{"@type":"Question","name":"How long should a voice agent prompt be?","acceptedAnswer":{"@type":"Answer","text":"Long enough to cover role, flow, tools, hand-offs and rules, usually a few hundred to a thousand words. Move detailed facts into a knowledge base rather than the prompt."}},{"@type":"Question","name":"Should I write the prompt in first or second person?","acceptedAnswer":{"@type":"Answer","text":"Second person (“You are…”) is the most common and works well. Consistency matters more than the choice."}},{"@type":"Question","name":"How do I stop my voice agent from talking too much?","acceptedAnswer":{"@type":"Answer","text":"Add explicit rules: maximum two sentences per turn, one question at a time, no lists or URLs read aloud, and end each turn with a question or confirmation."}},{"@type":"Question","name":"Can I use the same prompt for chat and voice?","acceptedAnswer":{"@type":"Answer","text":"Use the same knowledge and rules, but adapt the speech-style section. Voice needs shorter turns and different handling of numbers, links and lists."}}]}</script>
   </head>
   <body class="overflow-x-hidden bg-white">
     <!-- Generated by scripts/build-pages.js, edit the files in content/, not this file. -->
@@ -37,18 +37,18 @@
           <ol>
             <li><a href="/">Home</a></li>
             <li><a href="/blog/">Blog</a></li>
-            <li aria-current="page">Voice Agent Prompt Engineering: How to Write Prompts for AI Phone Agents</li>
+            <li aria-current="page">Voice Agent Prompt Engineering: A Practical Guide With 3 Before/After Examples</li>
           </ol>
         </nav>
         <div class="mt-8 max-w-4xl">
           <p data-reveal class="eyebrow-chip mb-5"><span class="pulse-dot" style="--dot: #1d8fe1"></span>AI Calling Bots</p>
-          <h1 data-reveal class="text-heading-4 sm:text-heading-3 lg:text-heading-2 font-semibold tracking-tight text-secondary">Voice Agent Prompt Engineering: How to Write Prompts for AI Phone Agents</h1>
+          <h1 data-reveal class="text-heading-4 sm:text-heading-3 lg:text-heading-2 font-semibold tracking-tight text-secondary">Voice Agent Prompt Engineering: A Practical Guide With 3 Before/After Examples</h1>
           <p data-reveal class="text-tagline-1 mt-5 max-w-3xl text-secondary/65 md:text-lg">Prompts for phone agents are different from chatbot prompts. Callers can’t scroll back, interrupt mid-sentence and expect short answers. Here’s how to write prompts that work out loud.</p>
           <div data-reveal class="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-tagline-3 text-secondary/60">
             <span class="inline-flex items-center gap-2.5"><img src="/images/team/abdulmoeez-160.webp" alt="Abdul Moeez" width="28" height="28" class="size-7 rounded-full object-cover object-top ring-2 ring-white" /><span><span class="font-semibold text-secondary">Abdul Moeez</span> · AI Automation Expert</span></span>
             <span>Published <time datetime="2026-10-08">October 8, 2026</time></span>
-            
-            <span>4 min read</span>
+            <span>Updated <time datetime="2026-12-05">December 5, 2026</time></span>
+            <span>7 min read</span>
           </div>
         </div>
       </div>
@@ -69,6 +69,7 @@
               <a href="#5-tool-instructions" class="toc-link" data-toc-link>5. Tool instructions</a>
               <a href="#6-hand-off-rules" class="toc-link" data-toc-link>6. Hand-off rules</a>
               <a href="#7-guardrails" class="toc-link" data-toc-link>7. Guardrails</a>
+              <a href="#three-before-and-after-prompt-examples" class="toc-link" data-toc-link>Three before-and-after prompt examples</a>
               <a href="#common-prompt-mistakes" class="toc-link" data-toc-link>Common prompt mistakes</a>
               <a href="#testing-your-prompt" class="toc-link" data-toc-link>Testing your prompt</a>
               <a href="#platform-notes" class="toc-link" data-toc-link>Platform notes</a>
@@ -81,9 +82,14 @@
               <ul class="check-list mt-3" style="--accent: #1d8fe1"><li class="text-tagline-2">Structure every prompt the same way: role, goal, tone, knowledge, flow, tools, hand-offs and rules.</li><li class="text-tagline-2">Write for the ear: one or two short sentences per turn, no lists, no URLs, no long numbers read in one go.</li><li class="text-tagline-2">Tell the agent exactly when and how to use each tool, and what to do when a tool fails.</li><li class="text-tagline-2">Guardrails and hand-off rules are as important as the happy path.</li><li class="text-tagline-2">Test with realistic, messy calls and change one thing at a time.</li></ul>
             </div>
 
+            
+
             <div class="prose-ink" data-article>
 
-<p>The system prompt is the instruction manual for your AI voice agent. It decides how the agent greets callers, what it asks, what it knows, when it books and when it hands off. Most voice agents that sound robotic, ramble or make things up have a prompt problem, not a technology problem. This guide covers how to write prompts that work on real phone calls.</p>
+<p>Voice agent prompt engineering is the work of writing the instructions an AI phone agent follows on every call, so it sounds natural, stays accurate and knows when to pass the caller to a person. The system prompt is the instruction manual for your AI voice agent. It decides how the agent greets callers, what it asks, what it knows, when it books and when it hands off. Most voice agents that sound robotic, ramble or make things up have a prompt problem, not a technology problem. This guide covers how to write prompts that work on real phone calls, with three before-and-after examples.</p>
+
+<div class="callout" style="--accent: #1d8fe1"><div class="callout-title">Quick answer</div><div class="text-tagline-2 text-secondary/75">Good voice agent prompt engineering means writing for the ear: short turns, one question at a time, no lists or links read aloud. Structure the prompt into clear sections (role, goal, tone, knowledge, call flow, tools, hand-offs and rules), say exactly when each tool is used and what to do if it fails, and test with messy, realistic calls, changing one thing at a time.</div></div>
+
 
 <h2 id="why-voice-prompts-are-different-from-chat-prompts">Why voice prompts are different from chat prompts</h2>
 
@@ -158,6 +164,61 @@
   <li>Stay on topic; politely redirect unrelated requests.</li>
 </ul>
 
+<h2 id="three-before-and-after-prompt-examples">Three before-and-after prompt examples</h2>
+<p>The prompts below are illustrative examples we wrote for this guide, not copies of client prompts. Each “before” shows a common weak pattern; each “after” applies the rules above. Recordings of each version will be added below them.</p>
+
+<h3>Example 1: Greeting and speaking style (plumbing company)</h3>
+<p><strong>Before</strong></p>
+<pre><code>You are a helpful AI assistant for a plumbing company. Greet the caller
+warmly, introduce the company and all of our services, and help them
+with whatever they need. Be professional and thorough.</code></pre>
+<p><strong>After</strong></p>
+<pre><code>You are Ava, the phone receptionist for BrightSpark Plumbing in Austin.
+Greeting: "BrightSpark Plumbing, this is Ava. How can I help?"
+Speak in one or two short sentences, then stop and listen.
+Ask one question at a time.
+Never list more than two options in one turn.
+If the caller interrupts, stop talking and answer what they said.</code></pre>
+<p><strong>Why it is better:</strong> “thorough” and “introduce all of our services” push the agent into a long opening that callers talk over. The new version gives an exact greeting under ten words and concrete speaking rules.</p>
+
+<h3>Example 2: Booking with a calendar tool (clinic front desk)</h3>
+<p><strong>Before</strong></p>
+<pre><code>Use the calendar tool to book appointments for callers.</code></pre>
+<p><strong>After</strong></p>
+<pre><code>Booking:
+1. First confirm the visit type (new patient, check-up or follow-up)
+   and the caller's preferred day.
+2. Say "Let me check what we have," then call check_availability.
+3. Offer the two earliest times returned. Say times as words:
+   "Tuesday at two thirty," never "14:30".
+4. When the caller picks one, call book_appointment, then repeat the
+   day, time and their name back to confirm.
+5. If check_availability fails or returns nothing, say "I can't see
+   the diary right now. Can I take your number so the team can call
+   you back today?" and collect name and number.
+You only handle booking, rescheduling and general questions about
+opening hours and location. For anything about symptoms or treatment,
+offer to pass a message to the clinic team.</code></pre>
+<p><strong>Why it is better:</strong> the short version leaves the agent to guess when to check the calendar, so it often calls the tool before it knows what to book, reads out every slot, or goes silent when the tool fails. The new version sets the order, the words to say while waiting and a fallback.</p>
+
+<h3>Example 3: Emergencies and hand-off (HVAC company, after hours)</h3>
+<p><strong>Before</strong></p>
+<pre><code>Transfer the call to a human if needed.</code></pre>
+<p><strong>After</strong></p>
+<pre><code>Transfer straight away, without asking more questions, if the caller
+mentions: a gas smell, carbon monoxide alarm, smoke, sparks, or no heat
+with elderly people or babies in the home.
+Before transferring, say: "That sounds urgent. I'm connecting you to our
+on-call technician now." Then transfer to the on-call number.
+If there is a gas smell, first tell the caller to leave the building
+and call the gas company's emergency line from outside.
+If the transfer is not answered, say: "I couldn't reach them, but I've
+sent your details as urgent. They will call you back." Then send the
+urgent message with name, address, phone and the problem.
+Also transfer during business hours if the caller asks for a person
+twice, or is upset.</code></pre>
+<p><strong>Why it is better:</strong> “if needed” forces the agent to decide what counts as urgent, mid-call. The new version names the triggers, the words to say, the safety step and what happens if nobody picks up.</p>
+
 <h2 id="common-prompt-mistakes">Common prompt mistakes</h2>
 
           <div data-reveal class="data-table-wrap">
@@ -189,7 +250,7 @@
               <img src="/images/team/abdulmoeez-160.webp" alt="Abdul Moeez" width="64" height="64" class="size-16 shrink-0 rounded-2xl object-cover object-top" />
               <div class="flex-1">
                 <p class="text-tagline-2 font-semibold text-secondary">Written by Abdul Moeez, AI Automation Expert</p>
-                <p class="text-tagline-3 mt-1 text-secondary/60">Abdul designs and builds the AI voice agents, chatbots and automation systems Voxil AI ships: from conversation design and integrations to testing on real calls.</p>
+                <p class="text-tagline-3 mt-1 text-secondary/60">Abdul designs and builds the AI voice agents, chatbots and automation systems Voxilai ships: from conversation design and integrations to testing on real calls.</p>
               </div>
               <a href="/book-meeting.html" class="cta cta-md cta-coral shrink-0">Book a free call<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" /></svg></a>
             </div>
@@ -224,6 +285,42 @@
             <div class="faq-item is-open">
               <h3 class="text-tagline-1 font-medium">
                 <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>What is voice agent prompt engineering?</span>
+                  <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-3.5"><path d="M10 3.5a.75.75 0 0 1 .75.75v5h5a.75.75 0 0 1 0 1.5h-5v5a.75.75 0 0 1-1.5 0v-5h-5a.75.75 0 0 1 0-1.5h5v-5A.75.75 0 0 1 10 3.5Z"/></svg></span>
+                </button>
+              </h3>
+              <div class="faq-panel"><div class="faq-panel-inner">It is the practice of writing and testing the instructions an AI phone agent follows: who it is, what it is trying to achieve, how it speaks, when it uses tools and when it hands the call to a person.</div></div>
+            </div>
+            <div class="faq-item">
+              <h3 class="text-tagline-1 font-medium">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How is prompt engineering for voice agents different from chatbots?</span>
+                  <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-3.5"><path d="M10 3.5a.75.75 0 0 1 .75.75v5h5a.75.75 0 0 1 0 1.5h-5v5a.75.75 0 0 1-1.5 0v-5h-5a.75.75 0 0 1 0-1.5h5v-5A.75.75 0 0 1 10 3.5Z"/></svg></span>
+                </button>
+              </h3>
+              <div class="faq-panel"><div class="faq-panel-inner">Callers cannot scroll back or skim, so voice prompts need shorter turns, one question at a time, numbers read slowly, and no lists, links or email addresses read aloud.</div></div>
+            </div>
+            <div class="faq-item">
+              <h3 class="text-tagline-1 font-medium">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How do I test a voice agent prompt before going live?</span>
+                  <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-3.5"><path d="M10 3.5a.75.75 0 0 1 .75.75v5h5a.75.75 0 0 1 0 1.5h-5v5a.75.75 0 0 1-1.5 0v-5h-5a.75.75 0 0 1 0-1.5h5v-5A.75.75 0 0 1 10 3.5Z"/></svg></span>
+                </button>
+              </h3>
+              <div class="faq-panel"><div class="faq-panel-inner">Run the same set of scripted test calls after every change: an easy booking, interruptions, unclear answers, an angry caller, an off-topic question and a tool failure. Change one section at a time so you know what made the difference.</div></div>
+            </div>
+            <div class="faq-item">
+              <h3 class="text-tagline-1 font-medium">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Should I use one big prompt or a conversation flow for my voice agent?</span>
+                  <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-3.5"><path d="M10 3.5a.75.75 0 0 1 .75.75v5h5a.75.75 0 0 1 0 1.5h-5v5a.75.75 0 0 1-1.5 0v-5h-5a.75.75 0 0 1 0-1.5h5v-5A.75.75 0 0 1 10 3.5Z"/></svg></span>
+                </button>
+              </h3>
+              <div class="faq-panel"><div class="faq-panel-inner">Use a single prompt for open-ended calls such as general questions, and a step-by-step conversation flow when the order matters, such as booking or intake. Many production agents combine both.</div></div>
+            </div>
+            <div class="faq-item">
+              <h3 class="text-tagline-1 font-medium">
+                <button type="button" class="faq-trigger" aria-expanded="false">
                   <span>How long should a voice agent prompt be?</span>
                   <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-3.5"><path d="M10 3.5a.75.75 0 0 1 .75.75v5h5a.75.75 0 0 1 0 1.5h-5v5a.75.75 0 0 1-1.5 0v-5h-5a.75.75 0 0 1 0-1.5h5v-5A.75.75 0 0 1 10 3.5Z"/></svg></span>
                 </button>
@@ -279,7 +376,7 @@
             <h3 class="text-heading-6 mt-5 font-semibold text-secondary">How to Build an AI Voice Agent for Your Business: A Step-by-Step Guide (2026)</h3>
             <p class="text-tagline-2 mt-2.5 flex-1 text-secondary/60">Most AI voice agents fail for the same reasons: vague goals, no real integrations and too little testing. Here’s the step-by-step process we use to build agents that work on real calls.</p>
             <div class="mt-5 flex items-center justify-between">
-              <span class="text-tagline-3 text-secondary/60"><time datetime="2026-10-08">October 8, 2026</time></span>
+              <span class="text-tagline-3 text-secondary/60"><time datetime="2026-12-05">December 5, 2026</time></span>
               <span class="link-arrow" style="color: color-mix(in srgb, #1d8fe1 75%, #0c1220)">Read<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" /></svg></span>
             </div>
           </a>
@@ -291,7 +388,7 @@
             <h3 class="text-heading-6 mt-5 font-semibold text-secondary">Vapi AI Review (2026): Setup, Pricing, Strengths and Honest Limitations</h3>
             <p class="text-tagline-2 mt-2.5 flex-1 text-secondary/60">Vapi is the developer’s choice for AI voice agents: flexible, powerful and occasionally demanding. Here’s what it does well, where it struggles and who should use it.</p>
             <div class="mt-5 flex items-center justify-between">
-              <span class="text-tagline-3 text-secondary/60"><time datetime="2026-10-06">October 6, 2026</time></span>
+              <span class="text-tagline-3 text-secondary/60"><time datetime="2026-12-05">December 5, 2026</time></span>
               <span class="link-arrow" style="color: color-mix(in srgb, #1d8fe1 75%, #0c1220)">Read<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" /></svg></span>
             </div>
           </a>
@@ -303,7 +400,7 @@
             <h3 class="text-heading-6 mt-5 font-semibold text-secondary">Retell AI Review (2026): Setup, Pricing, Voice Quality and Use Cases</h3>
             <p class="text-tagline-2 mt-2.5 flex-1 text-secondary/60">Retell AI is built to get reliable phone agents live fast, with structured conversation flows and strong post-call analysis. Here’s where it fits and where it doesn’t.</p>
             <div class="mt-5 flex items-center justify-between">
-              <span class="text-tagline-3 text-secondary/60"><time datetime="2026-10-06">October 6, 2026</time></span>
+              <span class="text-tagline-3 text-secondary/60"><time datetime="2026-12-05">December 5, 2026</time></span>
               <span class="link-arrow" style="color: color-mix(in srgb, #1d8fe1 75%, #0c1220)">Read<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" /></svg></span>
             </div>
           </a></div>
@@ -312,14 +409,14 @@
           <ul class="mt-4 grid gap-x-8 gap-y-2.5 md:grid-cols-2">
             <li><a href="/blog/ai-receptionist-cost-2027/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Receptionist Cost in 2027: Setup, Monthly and Per-Minute Pricing</a></li>
             <li><a href="/blog/ai-receptionist-for-small-business-2027/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Receptionist for Small Business: The 2027 Buyer’s Guide</a></li>
-            <li><a href="/blog/is-an-ai-receptionist-worth-it/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">Is an AI Receptionist Worth It in 2027? A Simple Way to Decide</a></li>
-            <li><a href="/blog/ai-voice-agent-trends-2027/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Voice Agent Trends 2027: What Service Businesses Should Prepare For</a></li>
+            <li><a href="/blog/ai-receptionist-vs-answering-service/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Virtual Receptionist vs Live Answering Service: Cost, Coverage and Which to Choose</a></li>
+            <li><a href="/blog/ai-lead-qualification/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">How AI Lead Qualification Works, and Where It Beats Human Reps</a></li>
             <li><a href="/blog/how-much-does-an-ai-voice-agent-cost/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">How Much Does an AI Voice Agent Cost? Build Fees, Per-Minute Costs & ROI (2026)</a></li>
-            <li><a href="/blog/white-label-ai-voice-agents-guide/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">White Label AI Voice Agents: How Agencies Resell Voice AI (2026 Guide)</a></li>
-            <li><a href="/blog/ai-receptionist-vs-answering-service/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Receptionist vs Answering Service vs In-House Receptionist: Which Is Right for You?</a></li>
-            <li><a href="/blog/tcpa-ai-calling-compliance/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Calling and the TCPA: A Practical Compliance Guide for US Businesses (2026)</a></li>
-            <li><a href="/blog/ai-voice-calling-lead-generation/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Voice Calling for Lead Generation: The Complete Guide (2026)</a></li>
-            <li><a href="/blog/ai-booking-bots-appointment-rates/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">How AI Booking Bots Increase Appointment Rates and Cut No-Shows</a></li>
+            <li><a href="/blog/is-an-ai-receptionist-worth-it/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">Is an AI Receptionist Worth It in 2027? A Simple Way to Decide</a></li>
+            <li><a href="/blog/what-is-an-ai-receptionist/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">What Is an AI Receptionist? How It Works, Costs and When to Use One</a></li>
+            <li><a href="/blog/ai-voice-agent-trends-2027/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Voice Agent Trends 2027: What Service Businesses Should Prepare For</a></li>
+            <li><a href="/blog/ai-voice-agent-statistics/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">AI Voice Agent Statistics 2026: Adoption, Market Size, Costs & ROI</a></li>
+            <li><a href="/blog/missed-call-statistics/" class="link-arrow text-tagline-2 font-medium text-secondary/75 hover:text-primary-700">Missed Call Statistics: What Unanswered Calls Really Cost Small Businesses</a></li>
           </ul>
           <a href="/blog/#ai-calling-bots" class="link-arrow mt-5 text-tagline-2 text-primary-600">All AI Calling Bots articles<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" /></svg></a>
         </div>

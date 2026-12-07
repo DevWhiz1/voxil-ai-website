@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'white-label-ai-voice-agents-guide',
   title: 'White Label AI Voice Agents: How Agencies Resell Voice AI (2026 Guide)',
-  metaTitle: 'White Label AI Voice Agents for Agencies (2026) | Voxil AI',
+  metaTitle: 'White Label AI Voice Agents for Agencies (2026) | Voxilai',
   description: 'How white label AI voice agents work: platforms vs custom builds, Retell, Vapi and GoHighLevel options, per-minute costs, pricing and margins for agencies.',
   category: 'AI Calling Bots',
   date: '2026-10-30',

@@ -3,6 +3,14 @@
 // identical on every location page. Use cases describe typical setups for
 // businesses in that market; they are not client claims.
 export default {
+  'united-states': {
+    useCases: [
+      { icon: 'wrench', title: 'After-hours calls for home services', desc: 'An HVAC, plumbing or electrical company forwards calls after 5pm. The AI books routine jobs into open slots and passes true emergencies straight to the on-call tech.' },
+      { icon: 'heart', title: 'New patient booking for clinics', desc: 'A clinic or dental office lets the AI answer overflow calls, book appointments and send reminders. It handles booking, reminders and enquiry follow-up only.' },
+      { icon: 'home', title: 'Instant replies to property enquiries', desc: 'A real estate team gets a text back to every portal and phone enquiry within seconds, with a showing booked into the right agent’s calendar.' },
+    ],
+    faq: { q: 'Which US businesses get the most from an AI receptionist?', a: 'Businesses where one job is worth hundreds of dollars and calls come in while the team is busy: HVAC, plumbing, roofing, clinics, med spas, law firms and real estate teams.' },
+  },
   'new-york': {
     useCases: [
       { icon: 'home', title: 'Listing inquiries after 6pm', desc: 'Renters browsing StreetEasy at night get an instant text, answers on fees, pets and move-in dates, and a viewing slot booked into the right agent’s calendar.' },

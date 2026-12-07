@@ -3,9 +3,10 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-receptionist-for-law-firms',
   title: 'AI Receptionist for Law Firms: Legal Intake, Screening and Consultation Booking',
-  metaTitle: 'AI Receptionist for Law Firms: Legal Intake | Voxil AI',
+  metaTitle: 'AI Receptionist for Law Firms: Legal Intake | Voxilai',
   description: 'How an AI receptionist works for law firms: answering every call, screening potential clients by practice area, conflict-check data, consultation booking and ethics.',
   category: 'Industry Guides',
+  updated: '2026-12-05',
   date: '2026-11-08',
   keywords: ['AI receptionist for law firms', 'voice AI intake for law firms', 'legal AI virtual receptionist', 'legal consultation scheduling with AI', 'AI legal intake'],
   excerpt: 'Potential clients call once, often after hours and often in a hurry. Here’s how an AI receptionist answers, screens and books consultations for law firms, without giving legal advice.',
@@ -72,7 +73,7 @@ ${callout('Guardrails every firm should set', 'The AI must not give legal advice
   <li><strong>Launch after hours and on overflow</strong>, with intake staff reviewing every record.</li>
   <li><strong>Expand</strong> once screening and booking accuracy are proven.</li>
 </ol>
-<p>We build ${link('/services/ai-receptionist/', 'AI receptionists')} and intake agents for law firms. See our ${link('/industries/law-firms/', 'law firms page')} or ${link('/book-meeting.html', 'book a free call')}.</p>
+<p>We build a done-for-you ${link('/services/ai-receptionist/', 'AI receptionist for small business')} and intake agents for law firms. See our ${link('/industries/law-firms/', 'law firms page')} or ${link('/book-meeting.html', 'book a free call')}.</p>
 `,
   faqs: [
     { q: 'Can an AI receptionist handle legal intake?', a: 'Yes. It can answer calls, identify the matter type, screen against your criteria, collect conflict-check details and book a consultation, while routing anything sensitive or urgent to staff.' },

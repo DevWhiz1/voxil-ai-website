@@ -2,13 +2,14 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 
 export default {
   slug: 'voice-agent-prompt-engineering',
-  title: 'Voice Agent Prompt Engineering: How to Write Prompts for AI Phone Agents',
-  metaTitle: 'Voice Agent Prompt Engineering: A Practical Guide | Voxil AI',
+  title: 'Voice Agent Prompt Engineering: A Practical Guide With 3 Before/After Examples',
+  metaTitle: 'Voice Agent Prompt Engineering Guide + Examples | Voxilai',
   description: 'How to write prompts for AI voice agents: structure, speech-friendly tone, conversation flow, tool instructions, guardrails and hand-offs. With template.',
   category: 'AI Calling Bots',
   author: 'abdul-moeez',
   date: '2026-10-08',
-  keywords: ['voice agent prompt', 'AI phone agent prompt', 'Vapi prompt', 'Retell AI prompt', 'system prompt for voice AI'],
+  updated: '2026-12-05',
+  keywords: ['voice agent prompt engineering', 'voice agent prompt', 'AI phone agent prompt', 'Vapi prompt', 'Retell AI prompt', 'system prompt for voice AI'],
   excerpt: 'Prompts for phone agents are different from chatbot prompts. Callers can’t scroll back, interrupt mid-sentence and expect short answers. Here’s how to write prompts that work out loud.',
   takeaways: [
     'Structure every prompt the same way: role, goal, tone, knowledge, flow, tools, hand-offs and rules.',
@@ -20,7 +21,10 @@ export default {
   services: ['ai-voice-agents', 'vapi-ai-integration', 'retell-ai-setup', 'ai-receptionist'],
   related: ['how-to-build-an-ai-voice-agent', 'vapi-ai-review', 'retell-ai-review'],
   body: `
-<p>The system prompt is the instruction manual for your AI voice agent. It decides how the agent greets callers, what it asks, what it knows, when it books and when it hands off. Most voice agents that sound robotic, ramble or make things up have a prompt problem, not a technology problem. This guide covers how to write prompts that work on real phone calls.</p>
+<p>Voice agent prompt engineering is the work of writing the instructions an AI phone agent follows on every call, so it sounds natural, stays accurate and knows when to pass the caller to a person. The system prompt is the instruction manual for your AI voice agent. It decides how the agent greets callers, what it asks, what it knows, when it books and when it hands off. Most voice agents that sound robotic, ramble or make things up have a prompt problem, not a technology problem. This guide covers how to write prompts that work on real phone calls, with three before-and-after examples.</p>
+
+${callout('Quick answer', 'Good voice agent prompt engineering means writing for the ear: short turns, one question at a time, no lists or links read aloud. Structure the prompt into clear sections (role, goal, tone, knowledge, call flow, tools, hand-offs and rules), say exactly when each tool is used and what to do if it fails, and test with messy, realistic calls, changing one thing at a time.')}
+
 
 <h2>Why voice prompts are different from chat prompts</h2>
 ${table(
@@ -92,6 +96,61 @@ ${callout('Better', '“You are Ava, the phone receptionist for BrightSpark Plum
   <li>Stay on topic; politely redirect unrelated requests.</li>
 </ul>
 
+<h2>Three before-and-after prompt examples</h2>
+<p>The prompts below are illustrative examples we wrote for this guide, not copies of client prompts. Each “before” shows a common weak pattern; each “after” applies the rules above. Recordings of each version will be added below them.</p>
+
+<h3>Example 1: Greeting and speaking style (plumbing company)</h3>
+<p><strong>Before</strong></p>
+<pre><code>You are a helpful AI assistant for a plumbing company. Greet the caller
+warmly, introduce the company and all of our services, and help them
+with whatever they need. Be professional and thorough.</code></pre>
+<p><strong>After</strong></p>
+<pre><code>You are Ava, the phone receptionist for BrightSpark Plumbing in Austin.
+Greeting: "BrightSpark Plumbing, this is Ava. How can I help?"
+Speak in one or two short sentences, then stop and listen.
+Ask one question at a time.
+Never list more than two options in one turn.
+If the caller interrupts, stop talking and answer what they said.</code></pre>
+<p><strong>Why it is better:</strong> “thorough” and “introduce all of our services” push the agent into a long opening that callers talk over. The new version gives an exact greeting under ten words and concrete speaking rules.</p>
+
+<h3>Example 2: Booking with a calendar tool (clinic front desk)</h3>
+<p><strong>Before</strong></p>
+<pre><code>Use the calendar tool to book appointments for callers.</code></pre>
+<p><strong>After</strong></p>
+<pre><code>Booking:
+1. First confirm the visit type (new patient, check-up or follow-up)
+   and the caller's preferred day.
+2. Say "Let me check what we have," then call check_availability.
+3. Offer the two earliest times returned. Say times as words:
+   "Tuesday at two thirty," never "14:30".
+4. When the caller picks one, call book_appointment, then repeat the
+   day, time and their name back to confirm.
+5. If check_availability fails or returns nothing, say "I can't see
+   the diary right now. Can I take your number so the team can call
+   you back today?" and collect name and number.
+You only handle booking, rescheduling and general questions about
+opening hours and location. For anything about symptoms or treatment,
+offer to pass a message to the clinic team.</code></pre>
+<p><strong>Why it is better:</strong> the short version leaves the agent to guess when to check the calendar, so it often calls the tool before it knows what to book, reads out every slot, or goes silent when the tool fails. The new version sets the order, the words to say while waiting and a fallback.</p>
+
+<h3>Example 3: Emergencies and hand-off (HVAC company, after hours)</h3>
+<p><strong>Before</strong></p>
+<pre><code>Transfer the call to a human if needed.</code></pre>
+<p><strong>After</strong></p>
+<pre><code>Transfer straight away, without asking more questions, if the caller
+mentions: a gas smell, carbon monoxide alarm, smoke, sparks, or no heat
+with elderly people or babies in the home.
+Before transferring, say: "That sounds urgent. I'm connecting you to our
+on-call technician now." Then transfer to the on-call number.
+If there is a gas smell, first tell the caller to leave the building
+and call the gas company's emergency line from outside.
+If the transfer is not answered, say: "I couldn't reach them, but I've
+sent your details as urgent. They will call you back." Then send the
+urgent message with name, address, phone and the problem.
+Also transfer during business hours if the caller asks for a person
+twice, or is upset.</code></pre>
+<p><strong>Why it is better:</strong> “if needed” forces the agent to decide what counts as urgent, mid-call. The new version names the triggers, the words to say, the safety step and what happens if nobody picks up.</p>
+
 <h2>Common prompt mistakes</h2>
 ${table(
   ['Mistake', 'What happens', 'Fix'],
@@ -113,6 +172,10 @@ ${table(
 <p>The principles apply on every platform, but details differ. On ${link('/blog/retell-ai-review/', 'Retell AI')}, conversation-flow agents let you split long prompts into nodes, which helps with predictable calls. On ${link('/blog/vapi-ai-review/', 'Vapi')}, tools and multi-assistant setups let you keep each prompt focused on one job. In GoHighLevel, keep prompts concise and lean on your knowledge base for facts.</p>
 `,
   faqs: [
+    { q: 'What is voice agent prompt engineering?', a: 'It is the practice of writing and testing the instructions an AI phone agent follows: who it is, what it is trying to achieve, how it speaks, when it uses tools and when it hands the call to a person.' },
+    { q: 'How is prompt engineering for voice agents different from chatbots?', a: 'Callers cannot scroll back or skim, so voice prompts need shorter turns, one question at a time, numbers read slowly, and no lists, links or email addresses read aloud.' },
+    { q: 'How do I test a voice agent prompt before going live?', a: 'Run the same set of scripted test calls after every change: an easy booking, interruptions, unclear answers, an angry caller, an off-topic question and a tool failure. Change one section at a time so you know what made the difference.' },
+    { q: 'Should I use one big prompt or a conversation flow for my voice agent?', a: 'Use a single prompt for open-ended calls such as general questions, and a step-by-step conversation flow when the order matters, such as booking or intake. Many production agents combine both.' },
     { q: 'How long should a voice agent prompt be?', a: 'Long enough to cover role, flow, tools, hand-offs and rules, usually a few hundred to a thousand words. Move detailed facts into a knowledge base rather than the prompt.' },
     { q: 'Should I write the prompt in first or second person?', a: 'Second person (“You are…”) is the most common and works well. Consistency matters more than the choice.' },
     { q: 'How do I stop my voice agent from talking too much?', a: 'Add explicit rules: maximum two sentences per turn, one question at a time, no lists or URLs read aloud, and end each turn with a question or confirmation.' },

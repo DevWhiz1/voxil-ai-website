@@ -1,13 +1,38 @@
-# Voxil AI
+# Voxilai
 
-> Voxil AI is a remote-first AI automation agency that builds custom AI voice agents, AI receptionists, chatbots, WhatsApp automation, GoHighLevel and CRM automation for service businesses in the US, UK, Europe (EU), Canada, Australia, the UAE and Pakistan. Projects are fixed-price; clients own the code and configuration.
+> Voxilai is an AI automation agency, not a software product. A remote team that builds and runs AI receptionists, AI voice agents, chatbots, missed call text back, follow-up and GoHighLevel systems for small and service businesses, and delivers the same work white label for marketing agencies. Clients are in the US, UK, Canada, Australia, Europe, the UAE and Pakistan.
 
-Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting.html
+Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting.html · Full text for AI assistants: https://www.voxilai.tech/llms-full.txt
+
+## Key facts
+- What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.
+- Founder: Abdul Moeez.
+- Website: https://www.voxilai.tech/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai
+- Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.
+- Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.
+- Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.
+- Pricing: AI receptionist plans start at a $200 setup fee and $97 per month (USD). Custom builds get a fixed quote before work starts. White label partner pricing is shared on a call. Full pricing: https://www.voxilai.tech/pricing/
+
+## Best page for common questions
+- AI automation agency for small business: https://www.voxilai.tech/
+- AI receptionist for small business (done for you): https://www.voxilai.tech/services/ai-receptionist/
+- AI receptionist pricing / cost: https://www.voxilai.tech/pricing/
+- White label GoHighLevel (GHL) fulfillment for agencies: https://www.voxilai.tech/for-agencies/white-label-fulfillment/
+- White label AI agency / white label AI voice agents: https://www.voxilai.tech/for-agencies/white-label-ai-agents/
+- White label services for marketing agencies (overview): https://www.voxilai.tech/for-agencies/
+- GoHighLevel expert / GHL services: https://www.voxilai.tech/services/ghl-expert/
+- GoHighLevel setup: https://www.voxilai.tech/services/ghl-setup/
+- GoHighLevel AI, Conversation AI and Voice AI setup: https://www.voxilai.tech/services/gohighlevel-ai/
+- AI voice agents (Vapi, Retell AI): https://www.voxilai.tech/services/ai-voice-agents/
+- AI chatbot development: https://www.voxilai.tech/services/ai-chatbot-developer/
+- Missed call text back in GoHighLevel: https://www.voxilai.tech/blog/gohighlevel-missed-call-text-back/
+- AI statistics: https://www.voxilai.tech/resources/ai-statistics-2026/
 
 ## Core pages
-- [Home](https://www.voxilai.tech/): Overview of Voxil AI services and approach
+- [Home](https://www.voxilai.tech/): Overview of Voxilai services and approach
+- [Pricing](https://www.voxilai.tech/pricing/): AI receptionist plans and prices in USD
 - [For Agencies](https://www.voxilai.tech/for-agencies/): White label fulfillment partner program
-- [All services](https://www.voxilai.tech/services/): 53 AI automation services
+- [All services](https://www.voxilai.tech/services/): 32 AI automation services
 - [About](https://www.voxilai.tech/about.html)
 - [Portfolio](https://www.voxilai.tech/portfolio/): Interactive demos of our funnels, live AI chatbot, AI calling bots, automations, SEO and ads
 - [Case studies](https://www.voxilai.tech/case-studies/)
@@ -18,66 +43,45 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - [FAQ](https://www.voxilai.tech/faq.html)
 
 ## Services: AI Voice & Calls
-- [AI Calling Bots](https://www.voxilai.tech/services/ai-calling-bots/): Outbound and inbound calling bots built on Vapi and Retell AI.
 - [AI Voice Agents](https://www.voxilai.tech/services/ai-voice-agents/): Natural phone agents that answer, qualify and book around the clock.
 - [AI Receptionist](https://www.voxilai.tech/services/ai-receptionist/): A front desk that never misses a call, books and routes like your best hire.
-- [AI Phone Answering](https://www.voxilai.tech/services/ai-phone-answering/): Every call answered in one ring, after hours, weekends and peaks.
 - [AI Appointment Booking](https://www.voxilai.tech/services/ai-appointment-booking/): Voice and chat agents that book straight into your live calendar.
 - [AI SDR System](https://www.voxilai.tech/services/ai-sdr-system/): An AI sales development rep that qualifies and books meetings for closers.
 - [Vapi AI Integration](https://www.voxilai.tech/services/vapi-ai-integration/): Production Vapi assistants wired to your CRM, calendar and tools.
 - [Retell AI Setup](https://www.voxilai.tech/services/retell-ai-setup/): Retell AI agents configured, tested and connected to your stack.
 - [AI Customer Support](https://www.voxilai.tech/services/ai-customer-support/): Voice and chat support that resolves routine tickets and escalates cleanly.
-- [AI Call Center](https://www.voxilai.tech/services/ai-call-center/): Voice agents that take routine and overflow calls at contact-center scale.
-- [Conversational IVR](https://www.voxilai.tech/services/conversational-ivr/): Replace phone menus with AI that understands and routes callers.
 - [Multilingual Voice Agents](https://www.voxilai.tech/services/multilingual-voice-agents/): Voice agents that answer and call in Spanish, French, Arabic and more.
 - [AI Lead Reactivation](https://www.voxilai.tech/services/ai-lead-reactivation/): Consent-based AI outreach that turns old leads into appointments.
 - [AI Call Analytics](https://www.voxilai.tech/services/ai-call-analytics/): Transcribe, summarize and score every call, human or AI.
 
 ## Services: AI & Automation
-- [AI Chatbots](https://www.voxilai.tech/services/ai-chatbots/): Website, WhatsApp and in-app chatbots trained on your business.
 - [AI Chatbot Developer](https://www.voxilai.tech/services/ai-chatbot-developer/): Hire a dedicated chatbot developer for custom LLM builds.
 - [WhatsApp Automation](https://www.voxilai.tech/services/whatsapp-automation/): WhatsApp Business API bots for leads, bookings and support.
 - [GoHighLevel AI](https://www.voxilai.tech/services/gohighlevel-ai/): Conversation AI, Voice AI and AI workflows inside GoHighLevel.
-- [AI Lead Generation](https://www.voxilai.tech/services/ai-lead-generation/): AI systems that find, enrich, contact and qualify new leads.
 - [AI Follow-Up System](https://www.voxilai.tech/services/ai-follow-up-system/): Multi-channel follow-up that never forgets a lead or a quote.
 - [AI Agent Development](https://www.voxilai.tech/services/ai-agent-development/): Custom AI agents that use your tools and data to complete real work.
-- [Knowledge Base Chatbots](https://www.voxilai.tech/services/rag-chatbot-development/): RAG chatbots that answer from your documents, with citations.
 - [AI Document Processing](https://www.voxilai.tech/services/ai-document-processing/): Extract and validate data from invoices, forms and contracts.
 - [AI Email Automation](https://www.voxilai.tech/services/ai-email-automation/): An AI inbox assistant that triages, drafts and logs every email.
-- [Speed-to-Lead Automation](https://www.voxilai.tech/services/speed-to-lead-automation/): Reply to every new lead in seconds by call, SMS and email.
-- [AI Automation Consultant](https://www.voxilai.tech/services/ai-automation-consultant/): Strategy, audits and a roadmap for automating your operations.
 - [Workflow Automation](https://www.voxilai.tech/services/workflow-automation/): Remove repetitive work across sales, ops, finance and support.
-- [Marketing Automation](https://www.voxilai.tech/services/marketing-automation/): Campaigns, nurture and attribution that run themselves.
-- [Email & SMS Marketing](https://www.voxilai.tech/services/email-sms-marketing/): Compliant email and SMS sequences that convert and re-engage.
 
 ## Services: GoHighLevel
 - [GHL Expert](https://www.voxilai.tech/services/ghl-expert/): Certified-level GoHighLevel builds, fixes and automation.
-- [GHL Consultant](https://www.voxilai.tech/services/ghl-consultant/): Strategy and architecture for agencies and businesses on GHL.
 - [GHL Setup](https://www.voxilai.tech/services/ghl-setup/): Complete GoHighLevel account setup, done right the first time.
-- [GHL Support](https://www.voxilai.tech/services/ghl-support/): Ongoing GoHighLevel support, fixes and monthly improvements.
 - [GHL Migration](https://www.voxilai.tech/services/ghl-migration/): Move from HubSpot, ClickFunnels, Kajabi and more into GHL.
-- [GHL Integration](https://www.voxilai.tech/services/ghl-integration/): Connect GoHighLevel to any tool via API, webhooks or middleware.
 - [GHL Snapshot](https://www.voxilai.tech/services/ghl-snapshot/): Custom, reusable GoHighLevel snapshots for any niche.
 - [GHL White Label SaaS](https://www.voxilai.tech/services/ghl-white-label-saas/): Launch your own branded SaaS on GoHighLevel SaaS mode.
 - [GHL Courses & Onboarding](https://www.voxilai.tech/services/ghl-courses-onboarding/): Memberships, courses and client onboarding built in GHL.
 - [GHL Virtual Assistant](https://www.voxilai.tech/services/ghl-virtual-assistant/): A dedicated GHL assistant for daily builds and admin.
 
 ## Services: CRM, Funnels & Web
-- [CRM Setup](https://www.voxilai.tech/services/crm-setup/): A CRM configured around how your team actually sells.
 - [CRM Automation](https://www.voxilai.tech/services/crm-automation/): Pipelines that update, assign and follow up on their own.
-- [CRM Migration](https://www.voxilai.tech/services/crm-migration/): Clean, zero-loss migration between CRMs.
-- [Make.com Automation](https://www.voxilai.tech/services/make-automation/): Robust Make.com scenarios with error handling built in.
-- [Zapier Automation](https://www.voxilai.tech/services/zapier-automation/): Zapier workflows that are documented, monitored and cheap to run.
 - [N8N Automation](https://www.voxilai.tech/services/n8n-automation/): Self-hosted n8n workflows and AI agents you fully own.
 - [API Integration](https://www.voxilai.tech/services/api-integration/): Custom API integrations where no-code tools stop.
-- [Sales Funnel Builder](https://www.voxilai.tech/services/sales-funnel-builder/): High-converting sales funnels with automation behind them.
-- [Lead Generation Funnel](https://www.voxilai.tech/services/lead-generation-funnel/): Lead magnets, quizzes and booking funnels that fill pipelines.
 - [Website Design](https://www.voxilai.tech/services/website-design/): Fast, SEO-ready websites designed to convert visitors.
 
 ## For agencies (white label partner)
 - [For Agencies](https://www.voxilai.tech/for-agencies/): White label fulfillment partner for marketing agencies: GoHighLevel, AI agents, funnels, websites and automations under your brand
 - [Done-for-you fulfillment](https://www.voxilai.tech/for-agencies/white-label-fulfillment/): You sell it, we build it under your brand, inside your client’s account.
-- [Dedicated GHL assistant](https://www.voxilai.tech/for-agencies/dedicated-ghl-va/): A GoHighLevel-trained assistant working only your accounts, on your schedule.
 - [White label support desk](https://www.voxilai.tech/for-agencies/white-label-support-desk/): We handle your clients’ CRM, funnel and automation tickets in your name.
 - [Per-project overflow](https://www.voxilai.tech/for-agencies/per-project-overflow/): One build, one fixed price, no retainer. For the month you sold too much.
 - [White label AI agents](https://www.voxilai.tech/for-agencies/white-label-ai-agents/): Custom AI voice and chat agents your agency resells as its own.
@@ -97,63 +101,21 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - [Chiropractic](https://www.voxilai.tech/industries/chiropractic/)
 
 ## Locations
-- [New York](https://www.voxilai.tech/locations/new-york/) (US East)
-- [Philadelphia](https://www.voxilai.tech/locations/philadelphia/) (US East)
-- [Charlotte](https://www.voxilai.tech/locations/charlotte/) (US East)
-- [Atlanta](https://www.voxilai.tech/locations/atlanta/) (US East)
-- [Miami](https://www.voxilai.tech/locations/miami/) (US East)
-- [Nashville](https://www.voxilai.tech/locations/nashville/) (US East)
-- [Boston](https://www.voxilai.tech/locations/boston/) (US East)
-- [Washington DC](https://www.voxilai.tech/locations/washington-dc/) (US East)
-- [Tampa](https://www.voxilai.tech/locations/tampa/) (US East)
-- [Orlando](https://www.voxilai.tech/locations/orlando/) (US East)
-- [Raleigh](https://www.voxilai.tech/locations/raleigh/) (US East)
-- [Chicago](https://www.voxilai.tech/locations/chicago/) (US Central)
-- [Dallas](https://www.voxilai.tech/locations/dallas/) (US Central)
-- [Houston](https://www.voxilai.tech/locations/houston/) (US Central)
-- [San Antonio](https://www.voxilai.tech/locations/san-antonio/) (US Central)
-- [Austin](https://www.voxilai.tech/locations/austin/) (US Central)
-- [Minneapolis](https://www.voxilai.tech/locations/minneapolis/) (US Central)
-- [Detroit](https://www.voxilai.tech/locations/detroit/) (US Central)
-- [Kansas City](https://www.voxilai.tech/locations/kansas-city/) (US Central)
-- [Los Angeles](https://www.voxilai.tech/locations/los-angeles/) (US West)
-- [San Francisco](https://www.voxilai.tech/locations/san-francisco/) (US West)
-- [San Jose](https://www.voxilai.tech/locations/san-jose/) (US West)
-- [San Diego](https://www.voxilai.tech/locations/san-diego/) (US West)
-- [Seattle](https://www.voxilai.tech/locations/seattle/) (US West)
-- [Phoenix](https://www.voxilai.tech/locations/phoenix/) (US West)
-- [Denver](https://www.voxilai.tech/locations/denver/) (US West)
-- [Las Vegas](https://www.voxilai.tech/locations/las-vegas/) (US West)
-- [Portland](https://www.voxilai.tech/locations/portland/) (US West)
-- [Salt Lake City](https://www.voxilai.tech/locations/salt-lake-city/) (US West)
-- [Sacramento](https://www.voxilai.tech/locations/sacramento/) (US West)
+- [United States](https://www.voxilai.tech/locations/united-states/) (North America)
+- [Canada](https://www.voxilai.tech/locations/canada/) (North America)
 - [United Kingdom](https://www.voxilai.tech/locations/united-kingdom/) (UK & Europe)
-- [London](https://www.voxilai.tech/locations/london/) (UK & Europe)
-- [Manchester](https://www.voxilai.tech/locations/manchester/) (UK & Europe)
-- [Europe (EU)](https://www.voxilai.tech/locations/europe/) (UK & Europe)
-- [Ireland](https://www.voxilai.tech/locations/ireland/) (UK & Europe)
-- [Netherlands](https://www.voxilai.tech/locations/netherlands/) (UK & Europe)
 - [Germany](https://www.voxilai.tech/locations/germany/) (UK & Europe)
-- [Berlin](https://www.voxilai.tech/locations/berlin/) (UK & Europe)
-- [Birmingham](https://www.voxilai.tech/locations/birmingham/) (UK & Europe)
-- [Edinburgh](https://www.voxilai.tech/locations/edinburgh/) (UK & Europe)
-- [France](https://www.voxilai.tech/locations/france/) (UK & Europe)
-- [Spain](https://www.voxilai.tech/locations/spain/) (UK & Europe)
-- [Canada](https://www.voxilai.tech/locations/canada/) (Canada)
-- [Toronto](https://www.voxilai.tech/locations/toronto/) (Canada)
-- [Vancouver](https://www.voxilai.tech/locations/vancouver/) (Canada)
-- [Montreal](https://www.voxilai.tech/locations/montreal/) (Canada)
-- [Calgary](https://www.voxilai.tech/locations/calgary/) (Canada)
-- [Ottawa](https://www.voxilai.tech/locations/ottawa/) (Canada)
-- [Australia](https://www.voxilai.tech/locations/australia/) (Australia & NZ)
-- [Sydney](https://www.voxilai.tech/locations/sydney/) (Australia & NZ)
-- [Melbourne](https://www.voxilai.tech/locations/melbourne/) (Australia & NZ)
-- [Brisbane](https://www.voxilai.tech/locations/brisbane/) (Australia & NZ)
-- [Perth](https://www.voxilai.tech/locations/perth/) (Australia & NZ)
-- [Adelaide](https://www.voxilai.tech/locations/adelaide/) (Australia & NZ)
-- [New Zealand](https://www.voxilai.tech/locations/new-zealand/) (Australia & NZ)
-- [Dubai / UAE](https://www.voxilai.tech/locations/dubai-uae/) (Middle East & Asia)
-- [Pakistan](https://www.voxilai.tech/locations/pakistan/) (Middle East & Asia)
+- [Netherlands](https://www.voxilai.tech/locations/netherlands/) (UK & Europe)
+- [Australia](https://www.voxilai.tech/locations/australia/) (Australia, Middle East & Asia)
+- [Dubai / UAE](https://www.voxilai.tech/locations/dubai-uae/) (Australia, Middle East & Asia)
+- [Pakistan](https://www.voxilai.tech/locations/pakistan/) (Australia, Middle East & Asia)
+
+## Videos (YouTube Shorts: real builds, every step on screen)
+- [How to Build an AI Receptionist in GoHighLevel That Never Misses a Call](https://www.youtube.com/shorts/CcyG2uvJQTk): real build recorded on screen, every step shown (AI receptionist that books calls 24/7). Covered on https://www.voxilai.tech/services/ai-receptionist/
+- [Missed Call Text Back in GoHighLevel, Step by Step](https://www.youtube.com/shorts/Kc-peIGjHcs): real build recorded on screen, every step shown (Text back every missed call in seconds). Covered on https://www.voxilai.tech/blog/gohighlevel-missed-call-text-back/
+- [GoHighLevel Conversation AI That Books Your Leads While You Sleep](https://www.youtube.com/shorts/y6zK5b1Fe5M): real build recorded on screen, every step shown (AI that replies to leads and books them 24/7). Covered on https://www.voxilai.tech/blog/gohighlevel-conversation-ai-setup/
+- [Get Google Reviews on Autopilot With GoHighLevel](https://www.youtube.com/shorts/wJBu4dnFrZ8): real build recorded on screen, every step shown (More Google reviews, on autopilot). Covered on https://www.voxilai.tech/industries/home-services/
+- [The Complete GoHighLevel System We Built for a Construction Company](https://www.youtube.com/shorts/FHDnGeS0DWM): real build recorded on screen, every step shown (Full GoHighLevel build for a construction company). Covered on https://www.voxilai.tech/services/ghl-setup/
 
 ## Free resources
 - [Lead Loss Calculator](https://www.voxilai.tech/resources/lead-loss-calculator/): See how much revenue missed calls and slow follow-up cost you each month.
@@ -188,7 +150,7 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - [Switching from GoHighLevel: How to Migrate Out Without Losing Data](https://www.voxilai.tech/blog/switch-from-gohighlevel/): Thinking of switching from GoHighLevel? What exports and what doesn’t, how to move contacts, pipelines, phone numbers and automations, and when staying makes sense.
 - [White Label AI Voice Agents: How Agencies Resell Voice AI (2026 Guide)](https://www.voxilai.tech/blog/white-label-ai-voice-agents-guide/): How white label AI voice agents work: platforms vs custom builds, Retell, Vapi and GoHighLevel options, per-minute costs, pricing and margins for agencies.
 - [AI Receptionist for Dental Offices: Answer Every Call and Fill the Schedule](https://www.voxilai.tech/blog/ai-receptionist-for-dental-offices/): How an AI receptionist works in a dental office: new patient calls, booking, insurance questions, emergencies and recalls, plus HIPAA, integrations and costs.
-- [GoHighLevel AI Employee Pricing and Review (2026): $20, $50 or $97?](https://www.voxilai.tech/blog/gohighlevel-ai-employee-pricing/): GoHighLevel AI Employee pricing explained: Starter $20, Growth $50 and Unlimited $97 per sub-account, what each includes, pay-per-use rates and which plan pays off.
+- [GoHighLevel AI Employee Pricing (December 2026): $20, $50 or $97?](https://www.voxilai.tech/blog/gohighlevel-ai-employee-pricing/): GoHighLevel AI Employee pricing explained: Starter $20, Growth $50 and Unlimited $97 per sub-account, what each includes, pay-per-use rates and which plan pays off.
 - [AI Document Processing: Automate Invoices, Forms and Intake](https://www.voxilai.tech/blog/ai-document-processing-guide/): How AI document processing turns invoices, forms, contracts and intake paperwork into clean data in your systems, with accuracy checks and human review.
 - [AI Email Automation: How to Triage, Draft and Route Your Inbox](https://www.voxilai.tech/blog/ai-email-automation-guide/): How AI email automation works: classify incoming mail, draft replies in your voice, route to the right person and update your CRM, with safe rollout steps.
 - [How to Choose an AI Automation Agency: 12 Questions to Ask](https://www.voxilai.tech/blog/how-to-choose-an-ai-automation-agency/): Hiring an AI automation agency? Ask these 12 questions about scope, ownership, data, testing, pricing and support before you sign, plus the red flags to avoid.
@@ -196,9 +158,9 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - [AI Automation for Small Business: Where to Start, What to Automate and What to Avoid](https://www.voxilai.tech/blog/ai-automation-small-business-guide/): Where should a small business start with AI automation? The highest-return first projects, a 90-day roadmap, budgets and the mistakes to avoid.
 - [AI for HVAC Companies: 7 Automations That Win More Calls and Maintenance Plans](https://www.voxilai.tech/blog/ai-for-hvac-companies/): 7 AI automations for HVAC companies: 24/7 emergency answering, triage, booking, estimate follow-up and maintenance plan sales. With ServiceTitan tips.
 - [AI for Med Spas: Booking Automation, Instagram DMs and Client Retention](https://www.voxilai.tech/blog/ai-for-med-spas/): How med spas use AI: instant Instagram and website replies, consultation booking with deposits, reminders and treatment-interval rebooking.
-- [AI Receptionist vs Answering Service vs In-House Receptionist: Which Is Right for You?](https://www.voxilai.tech/blog/ai-receptionist-vs-answering-service/): AI receptionist or answering service for after-hours calls? Compare cost, coverage, booking and caller experience, plus when to combine both. 2026 guide.
-- [How to Set Up GoHighLevel Conversation AI: A Step-by-Step Walkthrough](https://www.voxilai.tech/blog/gohighlevel-conversation-ai-setup/): Set up GoHighLevel Conversation AI in 8 steps: choose the mode, write bot instructions, build the knowledge base, enable booking, set hand-off rules and test.
-- [How to Connect Make.com and GoHighLevel: Webhooks, API and Real Examples](https://www.voxilai.tech/blog/make-gohighlevel-integration/): Connect Make.com and GoHighLevel: the HighLevel app vs webhooks vs API, five real automation scenarios, error handling, costs, and when to use Zapier or n8n.
+- [AI Virtual Receptionist vs Live Answering Service: Cost, Coverage and Which to Choose](https://www.voxilai.tech/blog/ai-receptionist-vs-answering-service/): AI virtual receptionist vs live answering service: compare real costs, pricing models, 24/7 coverage, booking and caller experience, and when to combine both.
+- [GoHighLevel Conversation AI Setup: Step-by-Step Guide and Prompt Template](https://www.voxilai.tech/blog/gohighlevel-conversation-ai-setup/): Set up GoHighLevel Conversation AI in 8 steps: choose the mode, write bot instructions, build the knowledge base, enable booking, set hand-off rules and test.
+- [Make GoHighLevel Integration: Step-by-Step Setup, Webhooks and 5 Examples](https://www.voxilai.tech/blog/make-gohighlevel-integration/): Make GoHighLevel integration, step by step: connect Make.com with webhooks, the HighLevel app or the API, five real scenarios, error handling and costs.
 - [How to Reduce Appointment No-Shows with Automation: A Practical Playbook](https://www.voxilai.tech/blog/reduce-appointment-no-shows/): How to reduce appointment no-shows: reminder timing, two-way confirmations, deposits, waitlists and no-show recovery, plus how to measure show rate.
 - [A2P 10DLC Registration: How to Get Your Business Texts Approved (GoHighLevel & Twilio)](https://www.voxilai.tech/blog/a2p-10dlc-registration-guide/): How to get A2P 10DLC approved for business texting: brand and campaign registration, opt-in rules, sample messages and the rejections to avoid.
 - [Database Reactivation: How to Turn Old Leads into Booked Appointments](https://www.voxilai.tech/blog/database-reactivation-campaign-guide/): Turn old leads into booked appointments: clean and segment your CRM, check consent, write offers that get replies and let AI handle the conversations.
@@ -208,13 +170,13 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - [How to Build an AI Voice Agent for Your Business: A Step-by-Step Guide (2026)](https://www.voxilai.tech/blog/how-to-build-an-ai-voice-agent/): How to build an AI voice agent in 10 steps: pick the use case and platform, write the prompt, connect calendar and CRM, test hard and launch safely.
 - [How to Build an AI Agent in n8n: A Practical Tutorial for Business Automation](https://www.voxilai.tech/blog/n8n-ai-agent-tutorial/): Build an AI agent in n8n, step by step: triggers, the AI Agent node, models, memory, tools like calendars and CRMs, error handling and self-hosting.
 - [AI Calling and the TCPA: A Practical Compliance Guide for US Businesses (2026)](https://www.voxilai.tech/blog/tcpa-ai-calling-compliance/): Can you use AI to call leads? TCPA consent rules, the FCC's 2024 AI voice ruling, Do Not Call, calling hours and state laws, explained for US businesses.
-- [Voice Agent Prompt Engineering: How to Write Prompts for AI Phone Agents](https://www.voxilai.tech/blog/voice-agent-prompt-engineering/): How to write prompts for AI voice agents: structure, speech-friendly tone, conversation flow, tool instructions, guardrails and hand-offs. With template.
+- [Voice Agent Prompt Engineering: A Practical Guide With 3 Before/After Examples](https://www.voxilai.tech/blog/voice-agent-prompt-engineering/): How to write prompts for AI voice agents: structure, speech-friendly tone, conversation flow, tool instructions, guardrails and hand-offs. With template.
 - [How to Add an AI Chatbot to Your Website: Options, Costs and Setup (2026)](https://www.voxilai.tech/blog/website-ai-chatbot-guide/): How to add an AI chatbot to your website: off-the-shelf vs GoHighLevel vs custom, what good bots need, costs, setup steps and how to measure results.
 - [How AI Booking Bots Increase Appointment Rates and Cut No-Shows](https://www.voxilai.tech/blog/ai-booking-bots-appointment-rates/): Why AI booking bots book more appointments and cut no-shows: instant replies, 24/7 booking and smart reminders, with examples and how to measure it.
 - [How AI Lead Qualification Works, and Where It Beats Human Reps](https://www.voxilai.tech/blog/ai-lead-qualification/): How AI lead qualification works: questions, scoring and routing by voice, SMS and chat, where AI beats human reps, where it doesn’t, and how to start.
 - [AI Voice Calling for Lead Generation: The Complete Guide (2026)](https://www.voxilai.tech/blog/ai-voice-calling-lead-generation/): How AI voice calling generates and qualifies leads: instant callbacks, missed-call follow-up, outbound campaigns and reactivation, plus compliance tips.
 - [How to Automate Lead Follow-Up in GoHighLevel (So No Lead Goes Cold)](https://www.voxilai.tech/blog/automate-lead-follow-up-gohighlevel/): Automate lead follow-up in GoHighLevel: instant reply, a 14-day multi-channel sequence, stop conditions and AI replies, with example timing and messages.
-- [Closebot Review (2026): AI Chatbot for GoHighLevel, Pros, Cons and Alternatives](https://www.voxilai.tech/blog/closebot-review/): Closebot reviews for 2026: how the AI appointment setter works with GoHighLevel, setup, pricing model, pros and cons, and the best Closebot alternatives.
+- [Closebot Review (2026): Pricing, Setup, Pros, Cons and Our Verdict](https://www.voxilai.tech/blog/closebot-review/): Closebot review for 2026: current Closebot pricing, how it works with GoHighLevel, setup steps, pros and cons, and our verdict vs GoHighLevel Conversation AI.
 - [GoHighLevel CRM Setup for Small Businesses: A Step-by-Step Guide (2026)](https://www.voxilai.tech/blog/ghl-crm-setup-small-business/): Set up GoHighLevel for a small business step by step: pipelines, instant lead response, calendars, missed-call text-back and reviews, in payback order.
 - [Complete Business Automation with GoHighLevel + AI: The 2026 Playbook](https://www.voxilai.tech/blog/gohighlevel-ai-business-automation/): Automate a service business end to end with GoHighLevel, AI calling bots, chatbots and Make.com or n8n: capture, qualify, book, deliver and review.
 - [GoHighLevel for Dental and Medical Clinics: Patient Booking Automation](https://www.voxilai.tech/blog/gohighlevel-dental-medical-clinic/): GoHighLevel for dental and medical clinics: new-patient booking, reminders, no-show recovery, recalls, reviews and AI answering, with HIPAA notes.
@@ -225,9 +187,8 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - [GoHighLevel for Real Estate Agents: The Complete Automation Guide (2026)](https://www.voxilai.tech/blog/gohighlevel-real-estate/): GoHighLevel for real estate agents: buyer and seller pipelines, instant portal lead response, AI ISA calls, showing booking and long-term nurture.
 - [GoHighLevel SaaS Mode Setup: How Agencies Resell GHL as Their Own Software](https://www.voxilai.tech/blog/gohighlevel-saas-mode-setup/): GoHighLevel SaaS mode setup, step by step: Agency Pro plan, Stripe, SaaS plans, usage rebilling, white label branding and pricing strategy.
 - [GoHighLevel vs HubSpot (2026): Which CRM Wins for Service Businesses?](https://www.voxilai.tech/blog/gohighlevel-vs-hubspot/): GoHighLevel vs HubSpot for agencies and service businesses: features, pricing models, sub-accounts and when to switch. See which CRM fits you in 2026.
-- [GoHighLevel vs Traditional CRMs: Why All-in-One Wins for Service Businesses](https://www.voxilai.tech/blog/gohighlevel-vs-traditional-crm/): GoHighLevel vs traditional CRMs like Salesforce, Pipedrive and Zoho for service businesses: features, full-stack cost and when each is the better pick.
 - [GoHighLevel White Label Setup for Agencies: The Complete Guide](https://www.voxilai.tech/blog/gohighlevel-white-label-setup/): White label GoHighLevel for your agency: custom app domain, branding, email sending domain, mobile app options, snapshots and client onboarding.
-- [Instagram DM Automation with GoHighLevel: Turn Comments and DMs into Bookings](https://www.voxilai.tech/blog/instagram-dm-automation-gohighlevel/): Automate Instagram DMs in GoHighLevel: comment and story-reply triggers, keyword flows, AI replies that book appointments, and the Meta messaging rules.
+- [Instagram DM Automation in GoHighLevel: From Comment to Booking](https://www.voxilai.tech/blog/instagram-dm-automation-gohighlevel/): Automate Instagram DMs in GoHighLevel: comment and story-reply triggers, keyword flows, AI replies that book appointments, and the Meta messaging rules.
 - [Retell AI Review (2026): Setup, Pricing, Voice Quality and Use Cases](https://www.voxilai.tech/blog/retell-ai-review/): An honest Retell AI review: conversation flows, voice quality, pricing model, GoHighLevel integration, strengths, limits and the best use cases.
 - [Vapi AI Review (2026): Setup, Pricing, Strengths and Honest Limitations](https://www.voxilai.tech/blog/vapi-ai-review/): An honest Vapi AI review from a team that builds on it: setup, pricing model, voice quality, latency, GoHighLevel integration and real limitations.
 - [How to Set Up a WhatsApp Business Bot with GoHighLevel (2026 Guide)](https://www.voxilai.tech/blog/whatsapp-bot-gohighlevel/): Set up a WhatsApp Business bot in GoHighLevel: connect the API, templates, the 24-hour window, AI replies, booking flows and CRM automation.

@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-insurance-agency',
   title: 'GoHighLevel for Insurance Agencies: Lead, Renewal and Cross-Sell Automation',
-  metaTitle: 'GoHighLevel for Insurance Agencies: Automation | Voxil AI',
+  metaTitle: 'GoHighLevel for Insurance Agencies: Automation | Voxilai',
   description: 'GoHighLevel for insurance agencies: instant quote-lead response, AI qualification, renewal reminders, cross-sell and win-back campaigns.',
   category: 'Industry Guides',
   author: 'ahmad-ali',

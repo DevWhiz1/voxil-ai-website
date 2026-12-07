@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-vs-hubspot',
   title: 'GoHighLevel vs HubSpot (2026): Which CRM Wins for Service Businesses?',
-  metaTitle: 'GoHighLevel vs HubSpot (2026): Which CRM Wins? | Voxil AI',
+  metaTitle: 'GoHighLevel vs HubSpot (2026): Which CRM Wins? | Voxilai',
   description: 'GoHighLevel vs HubSpot for agencies and service businesses: features, pricing models, sub-accounts and when to switch. See which CRM fits you in 2026.',
   category: 'GoHighLevel',
   author: 'ahmad-ali',

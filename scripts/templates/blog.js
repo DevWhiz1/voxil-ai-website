@@ -16,6 +16,7 @@ import {
   plain,
   sectionHead,
   updatedLine,
+  video,
 } from '../lib/ui.js';
 
 // Blog categories, in tab order. A post has one `category` and optional
@@ -82,6 +83,8 @@ export const renderPost = (post, allPosts) => {
   ];
   const { html, toc } = withToc(post.body);
   const sources = sourcesIn(post.body);
+  // Optional Voxilai Short (key from content/videos.js) shown above the article.
+  const postVideo = post.video ? video({ key: post.video }) : null;
   const extraSources = post.extraSources ?? [];
   const related = post.related.map((s) => allPosts.find((p) => p.slug === s)).filter(Boolean);
   // Every other post in the same topic (category or tag), newest first, so
@@ -130,6 +133,8 @@ export const renderPost = (post, allPosts) => {
               <div class="callout-title">Key takeaways</div>
               <ul class="check-list mt-3" style="--accent: ${style.accent}">${post.takeaways.map((t) => `<li class="text-tagline-2">${t}</li>`).join('')}</ul>
             </div>
+
+            ${postVideo ? `<div class="mb-10"><p class="text-tagline-2 font-semibold text-secondary">Watch the real build, every step on screen (about 1 minute)</p>${postVideo.html}</div>` : ''}
 
             <div class="prose-ink" data-article>
 ${html}
@@ -194,7 +199,7 @@ ${html}
       </div>
     </section>`;
 
-  const title = post.metaTitle ?? `${post.title} | Voxil AI`;
+  const title = post.metaTitle ?? `${post.title} | Voxilai`;
   const article = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -219,7 +224,7 @@ ${html}
     title,
     description: post.description,
     body,
-    schema: [article, breadcrumbSchema(crumbs), ...(post.faqs?.length ? [faqSchema(post.faqs)] : [])],
+    schema: [article, breadcrumbSchema(crumbs), ...(post.faqs?.length ? [faqSchema(post.faqs)] : []), ...(postVideo ? [postVideo.schema] : [])],
   });
 };
 
@@ -245,7 +250,7 @@ export const renderBlogHub = (posts) => {
       <div class="main-container relative z-10">
         ${crumbsNav(crumbs)}
         <div class="mx-auto mt-8 max-w-3xl text-center">
-          ${eyebrow('Voxil AI Blog')}
+          ${eyebrow('Voxilai Blog')}
           <h1 data-reveal class="text-heading-4 sm:text-heading-3 lg:text-heading-2 font-semibold tracking-tight text-secondary">GoHighLevel &amp; AI automation <span class="text-gradient-teal">guides</span></h1>
           <p data-reveal class="text-tagline-1 mx-auto mt-5 max-w-2xl text-secondary/60 md:text-lg">Practical guides on GoHighLevel, AI calling bots (Vapi and Retell AI), chatbots and business automation, written by the team that builds them, with every statistic sourced.</p>
           <div data-reveal class="mt-8 flex flex-wrap justify-center gap-3">
@@ -283,7 +288,7 @@ export const renderBlogHub = (posts) => {
       </div>
     </section>`;
 
-  const title = 'GoHighLevel & AI Automation Blog | Voxil AI';
+  const title = 'GoHighLevel & AI Automation Blog | Voxilai';
   const description = 'Free guides on GoHighLevel, AI calling bots (Vapi and Retell AI), chatbots, automation, industry playbooks and lead generation, with sourced statistics.';
   return page({
     path,
@@ -295,7 +300,7 @@ export const renderBlogHub = (posts) => {
         '@context': 'https://schema.org',
         '@type': 'Blog',
         '@id': `${SITE.url}${path}#blog`,
-        name: 'Voxil AI Blog',
+        name: 'Voxilai Blog',
         url: `${SITE.url}${path}`,
         description,
         publisher: { '@id': ORG_ID },

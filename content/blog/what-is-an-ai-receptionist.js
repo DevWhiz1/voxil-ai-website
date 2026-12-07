@@ -3,11 +3,12 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'what-is-an-ai-receptionist',
   title: 'What Is an AI Receptionist? How It Works, Costs and When to Use One',
-  metaTitle: 'What Is an AI Receptionist? Is It Worth It? | Voxil AI',
+  video: 'ai-receptionist-ghl',
+  metaTitle: 'What Is an AI Receptionist? Is It Worth It? | Voxilai',
   description: 'What an AI receptionist does, what it costs, where it works best and when it is not worth it. Plain-English guide with examples for clinics and trades.',
   category: 'AI Calling Bots',
   date: '2026-01-14',
-  updated: '2026-09-26',
+  updated: '2026-12-05',
   keywords: ['what is an AI receptionist', 'AI receptionist', 'virtual receptionist AI', 'AI answering service'],
   excerpt: 'A plain-English guide to AI receptionists: how they answer calls, what they can do, where they fall short, what they cost and how to launch one well.',
   takeaways: [
@@ -58,6 +59,7 @@ ${table(
   ],
   'AI receptionist vs alternatives'
 )}
+<p>For a detailed cost and coverage comparison, read ${link('/blog/ai-receptionist-vs-answering-service/', 'AI virtual receptionist vs live answering service')}.</p>
 
 <h2>Who benefits most</h2>
 ${statGrid(['locals-62'], '#1d8fe1')}
@@ -75,7 +77,7 @@ ${statGrid(['locals-62'], '#1d8fe1')}
   <li><strong>Start with after-hours and overflow</strong>, review summaries daily for two weeks.</li>
   <li><strong>Expand to all calls</strong> once you’re confident, and tune monthly.</li>
 </ol>
-<p>We build custom ${link('/services/ai-receptionist/', 'AI receptionists')} integrated with your tools, book a free call to scope yours.</p>
+<p>We build a done-for-you ${link('/services/ai-receptionist/', 'AI receptionist for small business')}, integrated with your tools, book a free call to scope yours.</p>
 `,
   faqs: [
     { q: 'What is an AI receptionist?', a: 'An AI receptionist is a virtual front-desk agent that answers business calls using conversational AI, answering questions, booking appointments, taking messages and transferring urgent calls, 24/7.' },

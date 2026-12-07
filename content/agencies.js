@@ -6,13 +6,13 @@
 const link = (href, text) => `<a href="${href}" class="font-semibold text-primary-700 underline underline-offset-4">${text}</a>`;
 
 export const hub = {
-  title: 'White Label AI Automation Agency | GHL Fulfillment',
+  title: 'White Label GHL Fulfillment & AI Automation | Voxilai',
   description:
-    'White label AI automation services for agencies: AI voice agents, chatbots and GoHighLevel fulfillment built in your accounts, under your brand. Month to month.',
-  h1: 'Your agency’s <span class="text-gradient-teal">white label AI automation partner</span>',
-  lead: 'You sold the work. We build it under your brand, inside your accounts, and your client never hears our name. GoHighLevel, AI voice and chat agents, funnels, websites and automations.',
+    'White label GHL fulfillment and AI automation for agencies: GoHighLevel builds, AI voice agents and chatbots delivered in your accounts, under your brand.',
+  h1: 'White label GHL fulfillment and <span class="text-gradient-teal">AI automation for agencies</span>',
+  lead: 'White label GHL fulfillment for agencies that sold the work and need it built. We build it under your brand, inside your accounts, and your client never hears our name: GoHighLevel, AI voice and chat agents, funnels, websites and automations.',
   answer:
-    '<strong>Voxil AI is a white label AI agency and fulfillment partner for marketing agencies.</strong> We build and run GoHighLevel systems, AI voice agents, chatbots, funnels, websites and automations under your brand and inside your accounts, through four partner models: done-for-you fulfillment, a dedicated GHL assistant, a white label support desk and per-project overflow.',
+    '<strong>White label GHL fulfillment</strong> means a partner builds the GoHighLevel work your agency sells, inside your client’s account and under your brand, while you stay the only name your client sees. Voxilai does this for GoHighLevel systems, AI voice agents, chatbots, funnels, websites and automations, through four partner models: done-for-you fulfillment, a dedicated GHL assistant, a white label support desk and per-project overflow. Partner pricing is shared on a call.',
   facts: [
     { label: 'Partner models', value: 'Four' },
     { label: 'Platform depth', value: 'GoHighLevel + AI' },
@@ -74,7 +74,7 @@ export const hub = {
   compare: {
     title: 'Partner vs. hiring vs. <span class="text-gradient-teal">freelancers</span>',
     lead: 'An honest comparison of the three ways agencies usually add delivery capacity.',
-    head: ['', 'Voxil AI partner', 'In-house hire', 'Freelance marketplace'],
+    head: ['', 'Voxilai partner', 'In-house hire', 'Freelance marketplace'],
     rows: [
       ['Time to capacity', 'Days', 'Weeks to months', 'Days, variable quality'],
       ['Cost structure', 'Fixed quotes or monthly plan', 'Salary, benefits, tools', 'Hourly, often open-ended'],
@@ -86,10 +86,14 @@ export const hub = {
   },
   faqs: [
     { q: 'What is white label fulfillment for agencies?', a: 'White label fulfillment means a partner delivers the work your agency sells, under your agency’s brand. Your client deals only with you; the partner builds inside your accounts, communicates through you and never contacts or bills your client.' },
-    { q: 'How does white label GoHighLevel fulfillment work with Voxil AI?', a: 'You send the scope and give us access to the relevant sub-account. We build the pipelines, workflows, funnels, calendars and automations, test them, and hand you a Loom walkthrough and written notes to present to your client as your team’s work.' },
+    { q: 'How does white label GoHighLevel fulfillment work with Voxilai?', a: 'You send the scope and give us access to the relevant sub-account. We build the pipelines, workflows, funnels, calendars and automations, test them, and hand you a Loom walkthrough and written notes to present to your client as your team’s work.' },
     { q: 'Will my clients know you exist?', a: 'No. We work under your brand, in your accounts and your communication channels. We never contact your clients unless you explicitly ask us to, and we’re happy to work under an NDA.' },
     { q: 'Can we resell AI voice agents and chatbots?', a: `Yes. We build custom AI voice agents on Vapi and Retell AI and chatbots for your clients, branded as yours, and connect them to their GoHighLevel accounts. See ${link('/for-agencies/white-label-ai-agents/', 'white label AI agents')}.` },
     { q: 'How do you price white label work?', a: 'Per-project work gets a fixed quote from the scope you send. Dedicated assistants and support desks run on month-to-month plans. There are no long-term contracts, and you set your own client pricing and margin.' },
+    { q: 'What is white label GHL fulfillment?', a: 'It is when a partner builds the GoHighLevel work your agency sells, such as sub-account setups, funnels, automations and calendars, inside your accounts and under your brand. Your client only ever deals with your agency.' },
+    { q: 'How much does white label GHL fulfillment cost?', a: 'Partner pricing is shared on a call, because it depends on the model you choose and the scope of work. Per-project work gets a fixed quote before anything starts.' },
+    { q: 'Can a white label GHL fulfillment partner work from our snapshots and SOPs?', a: 'Yes. We can build from your existing snapshots, follow your SOPs and naming rules, and create new snapshots that stay yours to reuse.' },
+    { q: 'How do I choose a white label GHL fulfillment partner?', a: 'Start with one real pilot project and judge the build quality, communication and handover. Check that the partner works only in your accounts, never contacts your clients and gives you a delivery date before starting.' },
     { q: 'How fast can you start?', a: 'Usually within a few days of the intro call. Most agencies start with one pilot project so they can judge the quality before committing to anything ongoing.' },
     { q: 'Which tools do you work in?', a: 'GoHighLevel first, plus WordPress, Shopify, Make, Zapier, n8n, Vapi, Retell AI, HubSpot and most tools with an API. We work inside your Slack, ClickUp, Asana or whatever your team already uses.' },
     { q: 'Who owns the work and the snapshots?', a: 'You do. Everything we build lives in your accounts, and any snapshots or templates we create for you are yours to reuse and resell.' },
@@ -98,11 +102,11 @@ export const hub = {
 
 export const models = {
   'white-label-fulfillment': {
-    title: 'Done-for-You White Label GHL & AI Fulfillment | Voxil AI',
-    description: 'White label fulfillment for agencies: we build GoHighLevel systems, funnels, AI agents and automations under your brand, with a handover you present.',
-    h1: 'Done-for-you <span class="text-gradient-teal">white label fulfillment</span>',
-    lead: 'You sell it, we build it. GoHighLevel systems, funnels, automations, websites and AI agents delivered under your brand, inside your client’s account.',
-    answer: '<strong>Done-for-you white label fulfillment</strong> means your agency sells the project and Voxil AI builds it inside your client’s account under your brand. We deliver the complete system, test it, and hand over a Loom walkthrough and notes so your team presents it as its own work.',
+    title: 'White Label GHL Fulfillment for Agencies | Voxilai',
+    description: 'White label GHL fulfillment, done for you: we build GoHighLevel systems, funnels, AI agents and automations under your brand, with a handover you present.',
+    h1: 'White label GHL fulfillment, <span class="text-gradient-teal">done for you</span>',
+    lead: 'White label GHL fulfillment that lets you sell it while we build it. GoHighLevel systems, funnels, automations, websites and AI agents delivered under your brand, inside your client’s account.',
+    answer: '<strong>White label GHL fulfillment</strong> means your agency sells the GoHighLevel project and Voxilai builds it inside your client’s account under your brand. You send the scope, get a fixed quote and delivery date, and we build, test and hand over a Loom walkthrough and notes so your team presents it as its own work. Partner pricing is shared on a call.',
     facts: [
       { label: 'Delivered in', value: 'Your accounts' },
       { label: 'Handover', value: 'Loom + notes' },
@@ -138,16 +142,51 @@ export const models = {
       { q: 'How long does a typical build take?', a: 'Most single-client GoHighLevel builds take one to two weeks depending on scope. You get a delivery date with the quote.' },
       { q: 'Can you build from our snapshot?', a: 'Yes. We can deploy and customize your existing snapshot, or build a new one you can reuse across clients.' },
       { q: 'What happens if the client wants changes?', a: 'A revision round is included. Larger changes are quoted separately so your margin stays predictable.' },
+      { q: 'How much does white label GHL fulfillment cost?', a: 'Partner pricing is shared on a call. Each project gets a fixed quote from your scope before work starts, so you can set your own client price and margin.' },
+      { q: 'Do you need logins to our agency account for white label GHL fulfillment?', a: 'We only need access to the sub-accounts we are building in, with the permissions the job requires. You can remove access as soon as the work is delivered.' },
+      { q: 'Will my client see Voxilai anywhere in the build?', a: 'No. Everything is named and branded as your agency, the walkthrough is recorded in your agency’s name, and we never contact your client unless you ask us to.' },
+      { q: 'What do you need from us to start a white label GHL fulfillment project?', a: 'The scope or package you sold, access to the sub-account, any snapshot or brand guidelines, and one person on your side who can answer questions.' },
+    ],
+    deepDive: [
+      {
+        eyebrow: 'Process',
+        title: 'How white label GHL fulfillment works, step by step',
+        paras: [
+          'Every project follows the same plain process, so you always know what is happening and when it will be ready.',
+        ],
+        html: `
+          <div class="prose-ink mt-6">
+            <ol>
+              <li><strong>Intro call.</strong> We learn what you sell, which tools you use and where delivery is getting stuck. Partner pricing is shared on this call.</li>
+              <li><strong>Send the scope.</strong> Share the package you sold, the client’s goals, access to the sub-account, and any snapshot, SOPs or brand guidelines.</li>
+              <li><strong>Fixed quote and delivery date.</strong> You get a price and a date before anything starts, so you can confirm timing with your client.</li>
+              <li><strong>Build in your account.</strong> We build the pipelines, workflows, funnels, calendars, forms and any AI agents inside the sub-account, with progress updates in your Slack or task board.</li>
+              <li><strong>Test everything.</strong> Every form, booking path, message and automation is tested end to end before you see it.</li>
+              <li><strong>Handover in your name.</strong> You get a Loom walkthrough recorded as your agency, plus written notes your team can use with the client.</li>
+              <li><strong>Revision round.</strong> One round of changes is included. Larger changes are quoted separately.</li>
+              <li><strong>Ongoing help if you want it.</strong> Keep going per project, or move to a dedicated assistant or support desk.</li>
+            </ol>
+          </div>`,
+      },
+      {
+        eyebrow: 'Proof',
+        title: 'What partners can expect',
+        paras: [
+          'Here is a real, complete GoHighLevel system we built for a construction company, recorded on screen step by step: the pipeline, instant replies to Facebook leads, AI follow-up, an AI receptionist that books site visits, reminders, review requests, a nurture email, a lead funnel and a website. This is the standard of build you hand to your clients under your brand.',
+          'The next best proof is a pilot: send one real scope and judge the build, the communication and the handover yourself.',
+        ],
+        video: 'construction-ghl-system',
+      },
     ],
     related: ['ghl-expert', 'gohighlevel-automation', 'ghl-snapshot', 'sales-funnel-builder'],
   },
 
   'dedicated-ghl-va': {
-    title: 'Dedicated GHL Virtual Assistant for Agencies | Voxil AI',
+    title: 'Dedicated GHL Virtual Assistant for Agencies | Voxilai',
     description: 'Hire a dedicated GoHighLevel VA for your agency: daily GHL builds, edits, imports and reporting in your accounts, reviewed by senior engineers. Monthly.',
     h1: 'A dedicated <span class="text-gradient-sky">GoHighLevel assistant</span> for your agency',
     lead: 'A GHL-trained assistant working only your accounts, in your tools and on your schedule, with senior engineers reviewing anything complex.',
-    answer: 'A <strong>dedicated GoHighLevel virtual assistant</strong> is a trained team member who works exclusively on your agency’s GHL accounts: building funnels and workflows, editing campaigns, importing contacts and preparing reports. With Voxil AI, complex work is reviewed by a senior engineer before it goes live.',
+    answer: 'A <strong>dedicated GoHighLevel virtual assistant</strong> is a trained team member who works exclusively on your agency’s GHL accounts: building funnels and workflows, editing campaigns, importing contacts and preparing reports. With Voxilai, complex work is reviewed by a senior engineer before it goes live.',
     facts: [
       { label: 'Works on', value: 'Your accounts only' },
       { label: 'Tools', value: 'Your Slack & board' },
@@ -181,11 +220,11 @@ export const models = {
   },
 
   'white-label-support-desk': {
-    title: 'GoHighLevel White Label Support Desk | Voxil AI',
+    title: 'GoHighLevel White Label Support Desk | Voxilai',
     description: 'GoHighLevel white label support for agencies: we resolve your clients’ GHL, funnel, calendar and automation tickets in your name and report back to you.',
     h1: 'GoHighLevel white label support <span class="text-gradient-warm">for your clients</span>',
     lead: 'We take the tickets your clients raise about their CRM, funnels, calendars and automations, so your team stops firefighting and gets back to billable work.',
-    answer: 'A <strong>white label support desk</strong> handles your clients’ technical support requests under your agency’s name. Voxil AI diagnoses and fixes GoHighLevel, funnel, calendar, phone and automation issues in your accounts and reports back through your channels, so clients only ever see your agency.',
+    answer: 'A <strong>white label support desk</strong> handles your clients’ technical support requests under your agency’s name. Voxilai diagnoses and fixes GoHighLevel, funnel, calendar, phone and automation issues in your accounts and reports back through your channels, so clients only ever see your agency.',
     facts: [
       { label: 'Tickets', value: 'In your name' },
       { label: 'Fixes', value: 'Root cause' },
@@ -228,11 +267,11 @@ export const models = {
   },
 
   'per-project-overflow': {
-    title: 'Overflow Fulfillment for Agencies | White Label | Voxil AI',
+    title: 'Overflow Fulfillment for Agencies | White Label | Voxilai',
     description: 'Overflow fulfillment for agencies: one white label build, one fixed price, no retainer. GoHighLevel, websites, CRM migrations and AI agents.',
     h1: 'Per-project <span class="text-gradient-teal">overflow fulfillment</span>',
     lead: 'One build, one fixed price, no retainer. For the month you sold more than you can staff, or a project outside your team’s usual stack.',
-    answer: '<strong>Per-project overflow fulfillment</strong> lets an agency hand off a single project to a white label partner at a fixed price, with no ongoing commitment. Voxil AI builds it in your accounts under your brand, which makes it the lowest-risk way to test a fulfillment partner on real work.',
+    answer: '<strong>Per-project overflow fulfillment</strong> lets an agency hand off a single project to a white label partner at a fixed price, with no ongoing commitment. Voxilai builds it in your accounts under your brand, which makes it the lowest-risk way to test a fulfillment partner on real work.',
     facts: [
       { label: 'Pricing', value: 'Fixed per project' },
       { label: 'Commitment', value: 'None' },
@@ -266,11 +305,11 @@ export const models = {
   },
 
   'white-label-ai-agents': {
-    title: 'White Label AI Voice Agents You Can Resell | Voxil AI',
+    title: 'White Label AI Voice Agents You Can Resell | Voxilai',
     description: 'White label AI voice agents and AI receptionists your agency resells as its own: custom voice AI on Vapi, Retell AI or GHL, connected to client CRMs.',
     h1: 'White label <span class="text-gradient-teal">AI voice agents & chatbots</span> for agencies',
     lead: 'Add AI receptionists, calling bots and chatbots to your offer without building a team. We build them custom, under your brand, connected to your clients’ GoHighLevel accounts.',
-    answer: '<strong>White label AI agents</strong> are AI voice agents and chatbots built by a partner and sold by your agency as its own. Voxil AI builds custom agents on Vapi, Retell AI and leading language models, connects them to your clients’ GoHighLevel or CRM, and supports them behind the scenes under your brand.',
+    answer: '<strong>White label AI agents</strong> are AI voice agents and chatbots built by a partner and sold by your agency as its own. Voxilai builds custom agents on Vapi, Retell AI and leading language models, connects them to your clients’ GoHighLevel or CRM, and supports them behind the scenes under your brand.',
     facts: [
       { label: 'Voice platforms', value: 'Vapi · Retell AI' },
       { label: 'Channels', value: 'Phone · Chat · WhatsApp' },

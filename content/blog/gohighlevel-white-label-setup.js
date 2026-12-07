@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-white-label-setup',
   title: 'GoHighLevel White Label Setup for Agencies: The Complete Guide',
-  metaTitle: 'GoHighLevel White Label Setup for Agencies | Voxil AI',
+  metaTitle: 'GoHighLevel White Label Setup for Agencies | Voxilai',
   description: 'White label GoHighLevel for your agency: custom app domain, branding, email sending domain, mobile app options, snapshots and client onboarding.',
   category: 'GoHighLevel',
   author: 'ahmad-ali',

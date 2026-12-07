@@ -3,11 +3,11 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-agents-vs-chatbots',
   title: 'AI Agents vs Chatbots: What’s the Difference and Which Do You Need?',
-  metaTitle: 'AI Agents vs Chatbots: Key Differences (2026) | Voxil AI',
+  metaTitle: 'AI Agents vs Chatbots: Key Differences (2026) | Voxilai',
   description: 'AI agents vs chatbots: how they differ in autonomy, tools and memory, with real business examples, costs and a simple way to decide which you need.',
   category: 'Chatbots & Automation',
   date: '2026-07-08',
-  updated: '2026-09-26',
+  updated: '2026-11-10',
   keywords: ['AI agents vs chatbots', 'what is an AI agent', 'agentic AI', 'chatbot vs AI agent'],
   excerpt: 'Chatbots answer. Agents act. Here’s a clear explanation of the difference, where each fits, and why most businesses should start somewhere in between.',
   takeaways: [

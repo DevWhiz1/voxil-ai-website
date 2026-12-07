@@ -3,11 +3,12 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'whatsapp-bot-gohighlevel',
   title: 'How to Set Up a WhatsApp Business Bot with GoHighLevel (2026 Guide)',
-  metaTitle: 'WhatsApp Business Bot with GoHighLevel (2026) | Voxil AI',
+  metaTitle: 'WhatsApp Business Bot with GoHighLevel (2026) | Voxilai',
   description: 'Set up a WhatsApp Business bot in GoHighLevel: connect the API, templates, the 24-hour window, AI replies, booking flows and CRM automation.',
   category: 'Chatbots & Automation',
   author: 'abdul-moeez',
   date: '2026-10-06',
+  updated: '2026-12-05',
   keywords: ['WhatsApp bot GoHighLevel', 'GoHighLevel WhatsApp', 'WhatsApp Business API', 'WhatsApp automation', 'WhatsApp chatbot for business'],
   excerpt: 'WhatsApp is where customers in the UK, Europe, the Middle East and much of the world prefer to talk. Here’s how to run a WhatsApp bot from GoHighLevel, from setup to AI replies.',
   takeaways: [
@@ -23,7 +24,7 @@ export default {
 <p>In many markets, WhatsApp isn’t just another channel; it’s how customers expect to reach a business. Running WhatsApp from GoHighLevel puts those conversations in the same inbox, pipeline and automation as your SMS, email and calls. This guide covers setup, the rules Meta enforces and how to add AI.</p>
 
 <h2>How WhatsApp works in GoHighLevel</h2>
-<p>GoHighLevel connects to the official <strong>WhatsApp Business API</strong> (not the free WhatsApp Business app). Messages appear in the conversations inbox alongside other channels, and workflows can send WhatsApp messages or react to incoming ones. Costs include GoHighLevel’s WhatsApp add-on subscription per sub-account and Meta’s conversation-based or per-message fees, which vary by country and message category.</p>
+<p>GoHighLevel connects to the official <strong>WhatsApp Business API</strong> (not the free WhatsApp Business app). Messages appear in the conversations inbox alongside other channels, and workflows can send WhatsApp messages or react to incoming ones. Instagram works the same way; see our guide to ${link('/blog/instagram-dm-automation-gohighlevel/', 'Instagram DM automation in GoHighLevel')}. Costs include GoHighLevel’s WhatsApp add-on subscription per sub-account and Meta’s conversation-based or per-message fees, which vary by country and message category.</p>
 
 <h2>Setup steps</h2>
 <ol>
@@ -57,7 +58,7 @@ ${callout('Design tip', 'Build your WhatsApp flows around conversations the cust
 </ul>
 
 <h2>Adding AI replies</h2>
-<p>GoHighLevel’s Conversation AI can reply on WhatsApp using your knowledge base and book appointments. For deeper integrations, such as checking order status or inventory, a custom AI agent connected through the API or Make.com handles more complex requests. Read ${link('/blog/gohighlevel-ai-guide/', 'our GoHighLevel AI guide')} for the trade-offs, or see a sample WhatsApp conversation in our ${link('/portfolio/', 'portfolio')}.</p>
+<p>GoHighLevel’s Conversation AI can reply on WhatsApp using your knowledge base and book appointments. For deeper integrations, such as checking order status or inventory, a custom AI agent connected through the API or Make.com handles more complex requests. If you mainly need sales qualification by text, our ${link('/blog/closebot-review/', 'Closebot review')} compares a popular add-on with Conversation AI. Read ${link('/blog/gohighlevel-ai-guide/', 'our GoHighLevel AI guide')} for the trade-offs, or see a sample WhatsApp conversation in our ${link('/portfolio/', 'portfolio')}.</p>
 
 <h2>Rules that protect your number</h2>
 <ul>

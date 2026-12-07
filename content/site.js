@@ -1,10 +1,34 @@
 // Site registry, the single source of truth for every generated URL.
 // Navigation, footer, hub pages, breadcrumbs, internal links and the sitemap
 // all read from here, so a page added here is linked everywhere at once.
+import fs from 'node:fs';
+
+// ---------------------------------------------------------------------------
+// Redirect map. vercel.json is the only place redirects are defined. A page
+// merged into another (e.g. /services/ghl-support → /services/ghl-expert/) is
+// read from there: the build skips the old page, folds its best FAQs into the
+// page that stays and rewrites every internal link to the new URL.
+// ---------------------------------------------------------------------------
+const VERCEL = JSON.parse(fs.readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
+export const REDIRECTS = Object.fromEntries(
+  VERCEL.redirects.filter((r) => !r.has && !r.source.includes(':')).map((r) => [r.source.replace(/\/$/, ''), r.destination])
+);
+const aliasesFor = (prefix) =>
+  Object.fromEntries(
+    Object.entries(REDIRECTS)
+      .filter(([src, dst]) => src.startsWith(prefix) && dst.startsWith(prefix) && dst.length > prefix.length)
+      .map(([src, dst]) => [src.slice(prefix.length), dst.slice(prefix.length).replace(/\/$/, '')])
+  );
+export const SERVICE_ALIASES = aliasesFor('/services/');
+export const LOCATION_ALIASES = aliasesFor('/locations/');
+export const POST_ALIASES = aliasesFor('/blog/');
+export const canonicalService = (slug) => SERVICE_ALIASES[slug] ?? slug;
+// Maps merged slugs to the page that replaced them, drops duplicates and self.
+export const uniqServices = (list = [], self) => [...new Set(list.map(canonicalService))].filter((x) => x !== self);
 
 export const SITE = {
   url: 'https://www.voxilai.tech',
-  name: 'Voxil AI',
+  name: 'Voxilai',
   email: 'info@voxilai.tech',
   logo: 'https://www.voxilai.tech/images/shared/main-logo.svg',
   ogImage: 'https://res.cloudinary.com/dxrr3gb42/image/upload/v1783155174/voxil_zwnian.png',
@@ -16,9 +40,13 @@ export const SITE = {
     'https://www.crunchbase.com/organization/voxil-ai',
     'https://www.youtube.com/@voxilai',
   ],
-  // Shown as "Last updated" on generated pages and used as dateModified.
-  updated: '2026-09-26',
+  // Fallback date for pages outside the build's per-page date tracking.
+  updated: '2026-12-05',
 };
+
+// Visible [ADD ...] boxes where real proof (screenshots, recordings, client
+// results, videos) belongs. Set to false to hide every unfilled placeholder.
+export const SHOW_PLACEHOLDERS = false;
 
 // ---------------------------------------------------------------------------
 // Team. Shown on the home and about pages and credited as blog authors.
@@ -29,7 +57,7 @@ export const TEAM = {
     role: 'AI Automation Expert',
     photo: '/abdulmoeez.jpeg',
     avatar: '/images/team/abdulmoeez-160.webp',
-    bio: 'Abdul designs and builds the AI voice agents, chatbots and automation systems Voxil AI ships: from conversation design and integrations to testing on real calls.',
+    bio: 'Abdul designs and builds the AI voice agents, chatbots and automation systems Voxilai ships: from conversation design and integrations to testing on real calls.',
     knowsAbout: ['AI voice agents', 'AI chatbots', 'Vapi', 'Retell AI', 'Workflow automation', 'n8n', 'LLM integrations'],
   },
   'ahmad-ali': {
@@ -53,17 +81,13 @@ export const SERVICE_GROUPS = [
     accent: '#1d8fe1',
     icon: 'phone',
     services: [
-      { slug: 'ai-calling-bots', name: 'AI Calling Bots', icon: 'signal', short: 'Outbound and inbound calling bots built on Vapi and Retell AI.' },
       { slug: 'ai-voice-agents', name: 'AI Voice Agents', icon: 'mic', short: 'Natural phone agents that answer, qualify and book around the clock.' },
       { slug: 'ai-receptionist', name: 'AI Receptionist', icon: 'user', short: 'A front desk that never misses a call, books and routes like your best hire.' },
-      { slug: 'ai-phone-answering', name: 'AI Phone Answering', icon: 'phone', short: 'Every call answered in one ring, after hours, weekends and peaks.' },
       { slug: 'ai-appointment-booking', name: 'AI Appointment Booking', icon: 'calendar', short: 'Voice and chat agents that book straight into your live calendar.' },
       { slug: 'ai-sdr-system', name: 'AI SDR System', icon: 'trending', short: 'An AI sales development rep that qualifies and books meetings for closers.' },
       { slug: 'vapi-ai-integration', name: 'Vapi AI Integration', icon: 'code', short: 'Production Vapi assistants wired to your CRM, calendar and tools.' },
       { slug: 'retell-ai-setup', name: 'Retell AI Setup', icon: 'sliders', short: 'Retell AI agents configured, tested and connected to your stack.' },
       { slug: 'ai-customer-support', name: 'AI Customer Support', icon: 'question', short: 'Voice and chat support that resolves routine tickets and escalates cleanly.' },
-      { slug: 'ai-call-center', name: 'AI Call Center', icon: 'users', short: 'Voice agents that take routine and overflow calls at contact-center scale.' },
-      { slug: 'conversational-ivr', name: 'Conversational IVR', icon: 'swap', short: 'Replace phone menus with AI that understands and routes callers.' },
       { slug: 'multilingual-voice-agents', name: 'Multilingual Voice Agents', icon: 'globe', short: 'Voice agents that answer and call in Spanish, French, Arabic and more.' },
       { slug: 'ai-lead-reactivation', name: 'AI Lead Reactivation', icon: 'refresh', short: 'Consent-based AI outreach that turns old leads into appointments.' },
       { slug: 'ai-call-analytics', name: 'AI Call Analytics', icon: 'chart', short: 'Transcribe, summarize and score every call, human or AI.' },
@@ -75,21 +99,14 @@ export const SERVICE_GROUPS = [
     accent: '#1d8fe1',
     icon: 'sparkles',
     services: [
-      { slug: 'ai-chatbots', name: 'AI Chatbots', icon: 'chat', short: 'Website, WhatsApp and in-app chatbots trained on your business.' },
       { slug: 'ai-chatbot-developer', name: 'AI Chatbot Developer', icon: 'code', short: 'Hire a dedicated chatbot developer for custom LLM builds.' },
       { slug: 'whatsapp-automation', name: 'WhatsApp Automation', icon: 'bubble', short: 'WhatsApp Business API bots for leads, bookings and support.' },
       { slug: 'gohighlevel-ai', name: 'GoHighLevel AI', icon: 'sparkles', short: 'Conversation AI, Voice AI and AI workflows inside GoHighLevel.' },
-      { slug: 'ai-lead-generation', name: 'AI Lead Generation', icon: 'funnel', short: 'AI systems that find, enrich, contact and qualify new leads.' },
       { slug: 'ai-follow-up-system', name: 'AI Follow-Up System', icon: 'refresh', short: 'Multi-channel follow-up that never forgets a lead or a quote.' },
       { slug: 'ai-agent-development', name: 'AI Agent Development', icon: 'puzzle', short: 'Custom AI agents that use your tools and data to complete real work.' },
-      { slug: 'rag-chatbot-development', name: 'Knowledge Base Chatbots', icon: 'document', short: 'RAG chatbots that answer from your documents, with citations.' },
       { slug: 'ai-document-processing', name: 'AI Document Processing', icon: 'clipboard', short: 'Extract and validate data from invoices, forms and contracts.' },
       { slug: 'ai-email-automation', name: 'AI Email Automation', icon: 'mail', short: 'An AI inbox assistant that triages, drafts and logs every email.' },
-      { slug: 'speed-to-lead-automation', name: 'Speed-to-Lead Automation', icon: 'bolt', short: 'Reply to every new lead in seconds by call, SMS and email.' },
-      { slug: 'ai-automation-consultant', name: 'AI Automation Consultant', icon: 'briefcase', short: 'Strategy, audits and a roadmap for automating your operations.' },
       { slug: 'workflow-automation', name: 'Workflow Automation', icon: 'sliders', short: 'Remove repetitive work across sales, ops, finance and support.' },
-      { slug: 'marketing-automation', name: 'Marketing Automation', icon: 'megaphone', short: 'Campaigns, nurture and attribution that run themselves.' },
-      { slug: 'email-sms-marketing', name: 'Email & SMS Marketing', icon: 'mail', short: 'Compliant email and SMS sequences that convert and re-engage.' },
     ],
   },
   {
@@ -99,11 +116,8 @@ export const SERVICE_GROUPS = [
     icon: 'layers',
     services: [
       { slug: 'ghl-expert', name: 'GHL Expert', icon: 'star', short: 'Certified-level GoHighLevel builds, fixes and automation.' },
-      { slug: 'ghl-consultant', name: 'GHL Consultant', icon: 'briefcase', short: 'Strategy and architecture for agencies and businesses on GHL.' },
       { slug: 'ghl-setup', name: 'GHL Setup', icon: 'rocket', short: 'Complete GoHighLevel account setup, done right the first time.' },
-      { slug: 'ghl-support', name: 'GHL Support', icon: 'question', short: 'Ongoing GoHighLevel support, fixes and monthly improvements.' },
       { slug: 'ghl-migration', name: 'GHL Migration', icon: 'swap', short: 'Move from HubSpot, ClickFunnels, Kajabi and more into GHL.' },
-      { slug: 'ghl-integration', name: 'GHL Integration', icon: 'link', short: 'Connect GoHighLevel to any tool via API, webhooks or middleware.' },
       { slug: 'ghl-snapshot', name: 'GHL Snapshot', icon: 'copy', short: 'Custom, reusable GoHighLevel snapshots for any niche.' },
       { slug: 'ghl-white-label-saas', name: 'GHL White Label SaaS', icon: 'tag', short: 'Launch your own branded SaaS on GoHighLevel SaaS mode.' },
       { slug: 'ghl-courses-onboarding', name: 'GHL Courses & Onboarding', icon: 'academic', short: 'Memberships, courses and client onboarding built in GHL.' },
@@ -116,15 +130,9 @@ export const SERVICE_GROUPS = [
     accent: '#6bb3ec',
     icon: 'database',
     services: [
-      { slug: 'crm-setup', name: 'CRM Setup', icon: 'database', short: 'A CRM configured around how your team actually sells.' },
       { slug: 'crm-automation', name: 'CRM Automation', icon: 'bolt', short: 'Pipelines that update, assign and follow up on their own.' },
-      { slug: 'crm-migration', name: 'CRM Migration', icon: 'swap', short: 'Clean, zero-loss migration between CRMs.' },
-      { slug: 'make-automation', name: 'Make.com Automation', icon: 'puzzle', short: 'Robust Make.com scenarios with error handling built in.' },
-      { slug: 'zapier-automation', name: 'Zapier Automation', icon: 'bolt', short: 'Zapier workflows that are documented, monitored and cheap to run.' },
       { slug: 'n8n-automation', name: 'N8N Automation', icon: 'server', short: 'Self-hosted n8n workflows and AI agents you fully own.' },
       { slug: 'api-integration', name: 'API Integration', icon: 'code', short: 'Custom API integrations where no-code tools stop.' },
-      { slug: 'sales-funnel-builder', name: 'Sales Funnel Builder', icon: 'funnel', short: 'High-converting sales funnels with automation behind them.' },
-      { slug: 'lead-generation-funnel', name: 'Lead Generation Funnel', icon: 'trending', short: 'Lead magnets, quizzes and booking funnels that fill pipelines.' },
       { slug: 'website-design', name: 'Website Design', icon: 'desktop', short: 'Fast, SEO-ready websites designed to convert visitors.' },
     ],
   },
@@ -132,7 +140,6 @@ export const SERVICE_GROUPS = [
 
 // Services that exist as pages but sit outside the four nav columns.
 export const EXTRA_SERVICES = [
-  { slug: 'gohighlevel-automation', name: 'GoHighLevel Automation', icon: 'layers', accent: '#38bdf8', group: 'ghl', short: 'End-to-end automation of your pipeline inside GoHighLevel.' },
   { slug: 'seo-paid-ads', name: 'SEO & Paid Ads', icon: 'search', accent: '#1d8fe1', group: 'automation', short: 'SEO, AEO and paid campaigns that feed your automated funnel.' },
   { slug: 'ai-saas-development', name: 'AI SaaS Development', icon: 'layers', accent: '#38bdf8', group: 'crm', short: 'Full AI product builds, UI, LLM, auth, billing and infra.' },
   { slug: 'lead-capture-system', name: 'Lead Capture Systems', icon: 'bolt', accent: '#6bb3ec', group: 'automation', short: 'Intake, scoring and routing so no inquiry slips through.' },
@@ -145,7 +152,7 @@ export const ALL_SERVICES = [
 
 export const serviceUrl = (slug) => `/services/${slug}/`;
 export const findService = (slug) => {
-  const s = ALL_SERVICES.find((x) => x.slug === slug);
+  const s = ALL_SERVICES.find((x) => x.slug === canonicalService(slug));
   if (!s) throw new Error(`Unknown service slug: ${slug}`);
   return s;
 };
@@ -155,51 +162,11 @@ export const findService = (slug) => {
 // ---------------------------------------------------------------------------
 export const LOCATION_GROUPS = [
   {
-    key: 'us-east',
-    title: 'US East',
+    key: 'north-america',
+    title: 'North America',
     locations: [
-      { slug: 'new-york', name: 'New York' },
-      { slug: 'philadelphia', name: 'Philadelphia' },
-      { slug: 'charlotte', name: 'Charlotte' },
-      { slug: 'atlanta', name: 'Atlanta' },
-      { slug: 'miami', name: 'Miami' },
-      { slug: 'nashville', name: 'Nashville' },
-      { slug: 'boston', name: 'Boston' },
-      { slug: 'washington-dc', name: 'Washington DC' },
-      { slug: 'tampa', name: 'Tampa' },
-      { slug: 'orlando', name: 'Orlando' },
-      { slug: 'raleigh', name: 'Raleigh' },
-    ],
-  },
-  {
-    key: 'us-central',
-    title: 'US Central',
-    locations: [
-      { slug: 'chicago', name: 'Chicago' },
-      { slug: 'dallas', name: 'Dallas' },
-      { slug: 'houston', name: 'Houston' },
-      { slug: 'san-antonio', name: 'San Antonio' },
-      { slug: 'austin', name: 'Austin' },
-      { slug: 'minneapolis', name: 'Minneapolis' },
-      { slug: 'detroit', name: 'Detroit' },
-      { slug: 'kansas-city', name: 'Kansas City' },
-    ],
-  },
-  {
-    key: 'us-west',
-    title: 'US West',
-    locations: [
-      { slug: 'los-angeles', name: 'Los Angeles' },
-      { slug: 'san-francisco', name: 'San Francisco' },
-      { slug: 'san-jose', name: 'San Jose' },
-      { slug: 'san-diego', name: 'San Diego' },
-      { slug: 'seattle', name: 'Seattle' },
-      { slug: 'phoenix', name: 'Phoenix' },
-      { slug: 'denver', name: 'Denver' },
-      { slug: 'las-vegas', name: 'Las Vegas' },
-      { slug: 'portland', name: 'Portland' },
-      { slug: 'salt-lake-city', name: 'Salt Lake City' },
-      { slug: 'sacramento', name: 'Sacramento' },
+      { slug: 'united-states', name: 'United States' },
+      { slug: 'canada', name: 'Canada' },
     ],
   },
   {
@@ -207,48 +174,15 @@ export const LOCATION_GROUPS = [
     title: 'UK & Europe',
     locations: [
       { slug: 'united-kingdom', name: 'United Kingdom' },
-      { slug: 'london', name: 'London' },
-      { slug: 'manchester', name: 'Manchester' },
-      { slug: 'europe', name: 'Europe (EU)' },
-      { slug: 'ireland', name: 'Ireland' },
-      { slug: 'netherlands', name: 'Netherlands' },
       { slug: 'germany', name: 'Germany' },
-      { slug: 'berlin', name: 'Berlin' },
-      { slug: 'birmingham', name: 'Birmingham' },
-      { slug: 'edinburgh', name: 'Edinburgh' },
-      { slug: 'france', name: 'France' },
-      { slug: 'spain', name: 'Spain' },
+      { slug: 'netherlands', name: 'Netherlands' },
     ],
   },
   {
-    key: 'canada',
-    title: 'Canada',
-    locations: [
-      { slug: 'canada', name: 'Canada' },
-      { slug: 'toronto', name: 'Toronto' },
-      { slug: 'vancouver', name: 'Vancouver' },
-      { slug: 'montreal', name: 'Montreal' },
-      { slug: 'calgary', name: 'Calgary' },
-      { slug: 'ottawa', name: 'Ottawa' },
-    ],
-  },
-  {
-    key: 'australia-nz',
-    title: 'Australia & NZ',
+    key: 'apac-me',
+    title: 'Australia, Middle East & Asia',
     locations: [
       { slug: 'australia', name: 'Australia' },
-      { slug: 'sydney', name: 'Sydney' },
-      { slug: 'melbourne', name: 'Melbourne' },
-      { slug: 'brisbane', name: 'Brisbane' },
-      { slug: 'perth', name: 'Perth' },
-      { slug: 'adelaide', name: 'Adelaide' },
-      { slug: 'new-zealand', name: 'New Zealand' },
-    ],
-  },
-  {
-    key: 'international',
-    title: 'Middle East & Asia',
-    locations: [
       { slug: 'dubai-uae', name: 'Dubai / UAE' },
       { slug: 'pakistan', name: 'Pakistan' },
     ],
@@ -308,6 +242,8 @@ export const resourceUrl = (slug) => `/resources/${slug}/`;
 // ---------------------------------------------------------------------------
 export const AGENCY_PAGES = [
   { slug: 'white-label-fulfillment', name: 'Done-for-you fulfillment', icon: 'rocket', accent: '#0769b4', short: 'You sell it, we build it under your brand, inside your client’s account.' },
+  // Merged into /services/ghl-virtual-assistant/ (vercel.json); kept here so
+  // agency cards still show the offer, with links rewritten to the service.
   { slug: 'dedicated-ghl-va', name: 'Dedicated GHL assistant', icon: 'user', accent: '#0284c7', short: 'A GoHighLevel-trained assistant working only your accounts, on your schedule.' },
   { slug: 'white-label-support-desk', name: 'White label support desk', icon: 'question', accent: '#0769b4', short: 'We handle your clients’ CRM, funnel and automation tickets in your name.' },
   { slug: 'per-project-overflow', name: 'Per-project overflow', icon: 'layers', accent: '#6bb3ec', short: 'One build, one fixed price, no retainer. For the month you sold too much.' },

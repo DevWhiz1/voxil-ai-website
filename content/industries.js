@@ -5,7 +5,7 @@ const link = (href, text) => `<a href="${href}" class="text-primary-600 underlin
 export default {
   'real-estate': {
     noun: 'real-estate teams',
-    title: 'AI for Real Estate | Voice Agents & Follow-Up | Voxil AI',
+    title: 'AI for Real Estate | Voice Agents & Follow-Up | Voxilai',
     description: 'AI automation for real estate: instant lead response, AI ISA calls, showing booking and long-term nurture for agents and brokerages. Free call.',
     h1: 'AI for real estate that <span class="text-gradient-teal">answers every lead</span>',
     lead: 'Instant response to portal and ad leads, AI ISA calls, showing booking and long-term nurture, so agents spend time with serious buyers and sellers, not chasing cold inquiries.',
@@ -54,7 +54,7 @@ export default {
 
   'fitness-gyms': {
     noun: 'gyms and studios',
-    title: 'AI for Gyms & Fitness Studios | Lead Follow-Up | Voxil AI',
+    title: 'AI for Gyms & Fitness Studios | Lead Follow-Up | Voxilai',
     description: 'AI automation for gyms and fitness studios: instant lead replies, trial and class booking, no-show recovery and membership retention. Free strategy call.',
     h1: 'AI for gyms that <span class="text-gradient-teal">turns inquiries into members</span>',
     lead: 'Reply to every trial inquiry instantly, book classes and consults automatically, rescue no-shows, and keep members engaged so they don’t quietly cancel.',
@@ -102,7 +102,7 @@ export default {
 
   insurance: {
     noun: 'insurance agencies',
-    title: 'AI for Insurance Agencies | Quote Follow-Up | Voxil AI',
+    title: 'AI for Insurance Agencies | Quote Follow-Up | Voxilai',
     description: 'AI automation for insurance agencies: instant quote-lead response, AI qualification calls, renewal and cross-sell reminders, synced to your AMS.',
     h1: 'AI for insurance agencies that <span class="text-gradient-teal">quotes faster</span>',
     lead: 'Respond to quote requests in seconds, collect the details underwriting needs, follow up relentlessly on open quotes and automate renewals, without adding producers.',
@@ -151,7 +151,7 @@ export default {
 
   'law-firms': {
     noun: 'law firms',
-    title: 'AI for Law Firms | Legal Intake & Receptionist | Voxil AI',
+    title: 'AI for Law Firms | Legal Intake & Receptionist | Voxilai',
     description: 'AI automation for law firms: 24/7 AI legal intake, conflict-check prep, consultation booking and client updates, integrated with Clio. Free call.',
     h1: 'AI for law firms that <span class="text-gradient-teal">never misses an intake</span>',
     lead: '24/7 AI intake and reception that captures case details, screens for fit, books consultations and keeps clients updated, while your attorneys practice law.',
@@ -199,7 +199,8 @@ export default {
 
   'home-services': {
     noun: 'home-service businesses',
-    title: 'AI for Home Service Businesses | Receptionist | Voxil AI',
+    title: 'AI for Home Service Businesses | Receptionist | Voxilai',
+    videos: ['construction-ghl-system', 'missed-call-text-back', 'google-reviews-autopilot', 'ai-receptionist-ghl'],
     description: 'AI automation for home services: 24/7 AI receptionist, job booking, missed-call text-back, quote follow-up and review requests for trades. Free call.',
     h1: 'AI for home services that <span class="text-gradient-teal">books jobs while you work</span>',
     lead: 'Answer every call while you’re on the tools, book jobs into your field-service software, chase every quote and collect five-star reviews, automatically.',
@@ -247,14 +248,14 @@ export default {
 
   'medical-clinics': {
     noun: 'medical practices',
-    title: 'AI Receptionist for Medical Offices & Clinics | Voxil AI',
-    description: 'AI automation for medical clinics: AI receptionist, patient scheduling, reminders, intake forms and recall campaigns, HIPAA-aware. Free call.',
+    title: 'AI Receptionist for Medical Offices & Clinics | Voxilai',
+    description: 'AI automation for medical clinics: AI receptionist, patient scheduling, reminders, intake forms and recall campaigns, booking-only. Free call.',
     h1: 'AI for medical clinics that <span class="text-gradient-teal">frees the front desk</span>',
-    lead: 'An AI receptionist that answers every patient call, books and reschedules, sends reminders and handles routine questions, with HIPAA-aware architecture and a clear path to staff.',
-    answer: '<strong>AI for medical clinics</strong> automates patient communication: AI receptionists answer calls 24/7, schedule and reschedule appointments, send reminders, collect intake information, answer routine questions about hours, insurance and preparation, and route clinical or urgent matters to staff, using HIPAA-aware vendors and data practices.',
+    lead: 'An AI receptionist that answers every patient call, books and reschedules, sends reminders and handles routine questions, with a clear path to staff for anything clinical.',
+    answer: '<strong>AI for medical clinics</strong> automates patient communication: AI receptionists answer calls 24/7, schedule and reschedule appointments, send reminders, collect intake information, answer routine questions about hours, insurance and preparation, and route clinical or urgent matters to staff. It handles booking, reminders and enquiry follow-up only, not clinical or health records.',
     facts: [
       { label: 'Phones', value: '24/7' },
-      { label: 'Architecture', value: 'HIPAA-aware' },
+      { label: 'Scope', value: 'Booking & reminders' },
       { label: 'Reminders', value: 'Automated' },
       { label: 'Go-live', value: '3-5 weeks' },
     ],
@@ -287,7 +288,7 @@ export default {
     caseStudy: { label: 'Patient intake automation with chat and voice agents for multi-location clinics.', href: '/case-studies/healthcare-patient-intake/' },
     services: ['ai-receptionist', 'ai-appointment-booking', 'ai-customer-support', 'ai-voice-agents'],
     faqs: [
-      { q: 'Is it HIPAA compliant?', a: 'HIPAA compliance depends on the whole system and your practices, not a single tool. We design HIPAA-aware architectures, use vendors willing to sign business associate agreements (BAAs), minimize stored PHI and document data flows for your compliance review.' },
+      { q: 'Is it HIPAA compliant?', a: 'We do not make HIPAA compliance claims and do not offer a HIPAA-compliant voice service. For clinics, the system handles booking, reminders and enquiry follow-up only, and keeps clinical details out of calls and messages. Talk to your compliance adviser about your own obligations.' },
       { q: 'Will the AI give medical advice?', a: 'No. It handles administrative tasks only and routes any clinical question or urgent symptom to staff or emergency guidance per your protocols.' },
       { q: 'Which practice-management systems do you integrate with?', a: 'It depends on API availability. We’ve integrated with scheduling tools and PM systems that expose APIs, and use staff-confirmation workflows where direct booking isn’t possible.' },
       { q: 'Can it handle multiple locations?', a: 'Yes, routing by location, provider and appointment type.' },
@@ -296,7 +297,7 @@ export default {
 
   'med-spas': {
     noun: 'med spas',
-    title: 'AI for Med Spas | Consult Booking & DM Replies | Voxil AI',
+    title: 'AI for Med Spas | Consult Booking & DM Replies | Voxilai',
     description: 'AI automation for med spas: instant replies to Instagram and ad leads, consultation booking with deposits, reminders and rebooking. Free strategy call.',
     h1: 'AI for med spas that <span class="text-gradient-teal">books consultations 24/7</span>',
     lead: 'Reply to Instagram DMs and ad leads instantly, book consultations with deposits, remind clients when treatments are due and fill your calendar, without adding front-desk staff.',
@@ -344,7 +345,8 @@ export default {
 
   roofing: {
     noun: 'roofing companies',
-    title: 'AI for Roofing Companies | Storm Lead Response | Voxil AI',
+    title: 'AI for Roofing Companies | Storm Lead Response | Voxilai',
+    videos: ['construction-ghl-system', 'missed-call-text-back', 'google-reviews-autopilot'],
     description: 'AI automation for roofing contractors: instant storm-lead response, AI qualification calls, inspection booking and estimate follow-up. Free call.',
     h1: 'AI for roofing companies that <span class="text-gradient-teal">wins the storm rush</span>',
     lead: 'When a storm hits, calls spike overnight. AI answers and calls back every lead in seconds, qualifies damage and insurance, books inspections and chases every estimate.',
@@ -392,7 +394,7 @@ export default {
 
   solar: {
     noun: 'solar companies',
-    title: 'AI for Solar Companies | Appointment Setting | Voxil AI',
+    title: 'AI for Solar Companies | Appointment Setting | Voxilai',
     description: 'AI automation for solar installers: instant lead response, AI qualification of homeownership and bill, consultation booking and long-cycle follow-up.',
     h1: 'AI for solar companies that <span class="text-gradient-teal">qualifies before you roll a truck</span>',
     lead: 'Respond to every solar lead instantly, qualify homeownership, roof and bill automatically, book consultations for serious homeowners and nurture the rest through a long buying cycle.',
@@ -440,7 +442,7 @@ export default {
 
   'salons-beauty': {
     noun: 'salons and beauty businesses',
-    title: 'AI for Salons & Beauty | Booking & Reminders | Voxil AI',
+    title: 'AI for Salons & Beauty | Booking & Reminders | Voxilai',
     description: 'AI automation for salons and beauty studios: AI booking by phone, text and Instagram, reminders, rebooking prompts and gap filling. Free call.',
     h1: 'AI for salons that <span class="text-gradient-teal">keeps every chair full</span>',
     lead: 'Book appointments by phone, text and Instagram while stylists work, cut no-shows, prompt rebooking at the right time and fill last-minute gaps automatically.',
@@ -488,7 +490,8 @@ export default {
 
   hvac: {
     noun: 'HVAC companies',
-    title: 'AI for HVAC Companies | Receptionist & Dispatch | Voxil AI',
+    title: 'AI for HVAC Companies | Receptionist & Dispatch | Voxilai',
+    videos: ['ai-receptionist-ghl', 'missed-call-text-back', 'google-reviews-autopilot'],
     description: 'AI automation for HVAC contractors: 24/7 AI receptionist with emergency triage, job booking, estimate follow-up and maintenance-plan renewals.',
     h1: 'AI for HVAC companies that <span class="text-gradient-teal">answers every no-heat call</span>',
     lead: 'A 24/7 AI receptionist that triages emergencies, books service calls into your dispatch board, follows up on replacement estimates and fills quiet weeks with maintenance campaigns.',
@@ -536,7 +539,7 @@ export default {
 
   chiropractic: {
     noun: 'chiropractic clinics',
-    title: 'AI for Chiropractors | Receptionist & Booking | Voxil AI',
+    title: 'AI for Chiropractors | Receptionist & Booking | Voxilai',
     description: 'AI automation for chiropractic clinics: AI receptionist, new-patient booking, reminders, care-plan follow-up, reactivation campaigns and review requests.',
     h1: 'AI for chiropractors that <span class="text-gradient-teal">keeps care plans on track</span>',
     lead: 'Answer every call, book new patients, reduce missed visits, follow up on care plans and reactivate inactive patients, without adding front-desk hours.',
@@ -578,7 +581,7 @@ export default {
       { q: 'Does it integrate with ChiroTouch or Jane App?', a: 'We integrate with practice systems that offer APIs or integrations, and use staff-confirmation workflows where direct booking isn’t available.' },
       { q: 'Will it answer clinical questions?', a: 'No, clinical questions are routed to your team. The AI handles scheduling and general information.' },
       { q: 'Can it run reactivation campaigns?', a: 'Yes, targeted campaigns to patients who haven’t visited recently, with easy booking.' },
-      { q: 'Is patient data protected?', a: 'We design HIPAA-aware systems using vendors that sign BAAs and minimize stored health data.' },
+      { q: 'Is patient data protected?', a: 'The system handles booking, reminders and enquiry follow-up only, so it keeps health details out of calls and messages. We do not make HIPAA compliance claims.' },
     ],
   },
 };

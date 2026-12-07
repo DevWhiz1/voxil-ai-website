@@ -3,11 +3,12 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'retell-ai-review',
   title: 'Retell AI Review (2026): Setup, Pricing, Voice Quality and Use Cases',
-  metaTitle: 'Retell AI Review 2026: Pricing, Voice & Setup | Voxil AI',
+  metaTitle: 'Retell AI Review 2026: Pricing, Voice & Setup | Voxilai',
   description: 'An honest Retell AI review: conversation flows, voice quality, pricing model, GoHighLevel integration, strengths, limits and the best use cases.',
   category: 'AI Calling Bots',
   author: 'abdul-moeez',
   date: '2026-10-06',
+  updated: '2026-12-05',
   keywords: ['Retell AI review', 'Retell AI pricing', 'Retell AI GoHighLevel', 'Retell AI setup', 'Retell voice agent'],
   excerpt: 'Retell AI is built to get reliable phone agents live fast, with structured conversation flows and strong post-call analysis. Here’s where it fits and where it doesn’t.',
   takeaways: [
@@ -39,7 +40,7 @@ ${table(
 
 <h2>Setup steps</h2>
 <ol>
-  <li>Choose an agent type and write the prompt or build the flow.</li>
+  <li>Choose an agent type and write the prompt or build the flow (our guide to ${link('/blog/voice-agent-prompt-engineering/', 'voice agent prompt engineering')} helps here).</li>
   <li>Select a voice and model, and add a knowledge base with your FAQs and policies.</li>
   <li>Add custom functions for actions like checking availability and booking.</li>
   <li>Buy a number or connect Twilio, Telnyx or SIP.</li>

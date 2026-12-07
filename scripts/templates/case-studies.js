@@ -79,13 +79,13 @@ export const renderCaseStudy = (cs, all) => {
       </div>
     </section>`,
 
-    // Delivery process: describes how every Voxil AI project runs, so it stays
+    // Delivery process: describes how every Voxilai project runs, so it stays
     // accurate without claiming client-specific details we can't publish.
     `
     <section class="section-base section-pad section-seam">
       <span class="grid-field" aria-hidden="true"></span>
       <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'How we delivered it', dot: accent, title: 'From first call to <span class="text-gradient-warm">live system</span>', lead: `The ${cs.industryLabel.toLowerCase()} project followed the same four stages as every Voxil AI build, so the team could see progress every week and nothing went live untested.`, center: true })}
+        ${sectionHead({ eyebrowText: 'How we delivered it', dot: accent, title: 'From first call to <span class="text-gradient-warm">live system</span>', lead: `The ${cs.industryLabel.toLowerCase()} project followed the same four stages as every Voxilai build, so the team could see progress every week and nothing went live untested.`, center: true })}
         ${stepsBlock({
           accent,
           steps: cs.process,
@@ -116,7 +116,7 @@ export const renderCaseStudy = (cs, all) => {
     </section>`,
   ].join('\n');
 
-  const title = cs.seoTitle ?? `${cs.title} | Voxil AI`;
+  const title = cs.seoTitle ?? `${cs.title} | Voxilai`;
   const description = cs.metaDescription ?? `${cs.summary} ${cs.outcome}`.slice(0, 300);
   const article = {
     '@context': 'https://schema.org',
@@ -143,8 +143,8 @@ export const renderCaseStudiesHub = (all) => {
     { name: 'Home', url: '/' },
     { name: 'Case Studies', url: path },
   ];
-  const title = 'AI Automation Case Studies | Voxil AI';
-  const description = 'Case studies of AI voice agents, chatbots, lead qualification and CRM automation Voxil AI has built for clinics, ecommerce, finance and real-estate teams.';
+  const title = 'AI Automation Case Studies | Voxilai';
+  const description = 'Case studies of AI voice agents, chatbots, lead qualification and CRM automation Voxilai has built for clinics, ecommerce, finance and real-estate teams.';
   const body = `
     <section class="page-hero">
       <span class="grid-field" aria-hidden="true"></span>
@@ -183,7 +183,7 @@ export const renderCaseStudiesHub = (all) => {
     body,
     schema: [
       webPageSchema({ path, title, description }),
-      { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Voxil AI case studies', itemListElement: all.map((c, n) => ({ '@type': 'ListItem', position: n + 1, name: c.title, url: `${SITE.url}${caseStudyUrl(c.slug)}` })) },
+      { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Voxilai case studies', itemListElement: all.map((c, n) => ({ '@type': 'ListItem', position: n + 1, name: c.title, url: `${SITE.url}${caseStudyUrl(c.slug)}` })) },
       breadcrumbSchema(crumbs),
     ],
   });

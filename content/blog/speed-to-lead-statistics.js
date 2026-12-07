@@ -3,12 +3,12 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'speed-to-lead-statistics',
   title: 'Speed-to-Lead Statistics: Why the First 5 Minutes Decide the Deal',
-  metaTitle: 'Speed-to-Lead Statistics 2026 | Voxil AI',
+  metaTitle: 'Speed-to-Lead Statistics 2026 | Voxilai',
   description: 'Speed-to-lead statistics from Harvard Business Review and the Lead Response Management study, plus how to reply to every lead in under a minute.',
   category: 'Statistics',
   tags: ['Lead Generation'],
   date: '2026-01-28',
-  updated: '2026-09-26',
+  updated: '2026-11-10',
   keywords: ['speed to lead statistics', 'lead response time', 'lead response statistics', 'how fast to respond to leads'],
   excerpt: 'The research on lead response time is remarkably consistent: minutes matter. Here are the numbers, what they mean, and how to hit a sub-minute response without hiring.',
   takeaways: [

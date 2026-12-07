@@ -19,10 +19,11 @@ import {
   plain,
   sectionHead,
   stepsBlock,
+  videoGallery,
   webPageSchema,
 } from '../lib/ui.js';
 
-const FEATURED_LOCATIONS = ['new-york', 'los-angeles', 'chicago', 'houston', 'dallas', 'phoenix', 'miami', 'atlanta', 'united-kingdom', 'dubai-uae', 'canada', 'australia'];
+const FEATURED_LOCATIONS = ['united-states', 'canada', 'united-kingdom', 'australia', 'germany', 'netherlands', 'dubai-uae', 'pakistan'];
 
 // Compact revenue-at-risk estimate. Reuses src/js/common/lead-loss-calculator.js;
 // the opportunity and recovery shares are fixed, conservative assumptions.
@@ -70,6 +71,9 @@ export const renderIndustry = (slug, base, posts = []) => {
     { name: meta.name, url: path },
   ];
   const others = INDUSTRIES.filter((i) => i.slug !== slug);
+
+  // Voxilai Shorts for this industry (keys from content/videos.js).
+  const vids = c.videos?.length ? videoGallery(c.videos, { self: path }) : null;
 
   const body = [
     hero({
@@ -208,6 +212,17 @@ export const renderIndustry = (slug, base, posts = []) => {
     </section>`
       : '',
 
+    vids
+      ? `
+    <section class="section-base section-pad-sm section-seam">
+      <div class="main-container relative z-10">
+        ${sectionHead({ eyebrowText: 'Watch', dot: '#1d8fe1', title: `See what we build for ${c.noun}`, lead: 'Real builds from our YouTube channel, recorded on screen with every step shown, about a minute each.' })}
+        ${vids.html}
+      </div>
+    </section>`
+      : '',
+
+
     faqBlock({ faqs: c.faqs, title: `AI for ${c.noun}: <span class="text-gradient-teal">FAQ</span>` }),
 
     `
@@ -246,6 +261,6 @@ export const renderIndustry = (slug, base, posts = []) => {
     title: c.title,
     description: c.description,
     body,
-    schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema, breadcrumbSchema(crumbs), faqSchema(c.faqs)],
+    schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema, breadcrumbSchema(crumbs), faqSchema(c.faqs), ...(vids?.schemas ?? [])],
   });
 };

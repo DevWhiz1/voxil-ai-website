@@ -5,7 +5,7 @@ const CRM_STACK = ['HubSpot', 'Salesforce', 'GoHighLevel', 'Pipedrive', 'Zoho CR
 
 export default {
   'crm-setup': {
-    title: 'CRM Setup Services | HubSpot, Salesforce & GHL | Voxil AI',
+    title: 'CRM Setup Services | HubSpot, Salesforce & GHL | Voxilai',
     description:
       'CRM setup services built around how your team sells: pipelines, fields, lead routing, email sync, dashboards and training in HubSpot, GHL or Salesforce.',
     h1: 'CRM setup built around <span class="text-gradient-teal">how you actually sell</span>',
@@ -79,7 +79,7 @@ export default {
   },
 
   'crm-automation': {
-    title: 'CRM Automation Services | Automate Your Pipeline | Voxil AI',
+    title: 'CRM Automation Services | Automate Your Pipeline | Voxilai',
     description:
       'CRM automation in HubSpot, Salesforce, GoHighLevel or Pipedrive: auto-assign leads, create tasks, send follow-ups and update deal stages. Free call.',
     h1: 'CRM automation that <span class="text-gradient-teal">keeps deals moving</span>',
@@ -141,7 +141,7 @@ export default {
   },
 
   'crm-migration': {
-    title: 'CRM Migration Services | Zero Data Loss | Voxil AI',
+    title: 'CRM Migration Services | Zero Data Loss | Voxilai',
     description:
       'CRM migration between HubSpot, Salesforce, GoHighLevel, Pipedrive and Zoho: data mapping, cleanup, history and automations, with zero data loss.',
     h1: 'CRM migration with <span class="text-gradient-teal">zero data loss</span>',
@@ -203,7 +203,7 @@ export default {
   },
 
   'make-automation': {
-    title: 'Make.com Automation Experts | Scenario Builds | Voxil AI',
+    title: 'Make.com Automation Experts | Scenario Builds | Voxilai',
     description:
       'Make.com automation experts: robust multi-step scenarios with error handling, AI modules and custom API calls, documented and cost-efficient. Free call.',
     h1: 'Make.com automation that’s <span class="text-gradient-teal">built to last</span>',
@@ -265,7 +265,7 @@ export default {
   },
 
   'zapier-automation': {
-    title: 'Zapier Automation Experts | Zap Builder | Voxil AI',
+    title: 'Zapier Automation Experts | Zap Builder | Voxilai',
     description:
       'Zapier experts building reliable, documented multi-step Zaps with paths, filters and AI steps, plus audits that cut task usage and fix broken Zaps.',
     h1: 'Zapier automation that’s <span class="text-gradient-teal">reliable and lean</span>',
@@ -327,7 +327,7 @@ export default {
   },
 
   'n8n-automation': {
-    title: 'n8n Automation Experts | Self-Hosted Workflows | Voxil AI',
+    title: 'n8n Automation Experts | Self-Hosted Workflows | Voxilai',
     description:
       'n8n automation experts: self-hosted or cloud workflows, AI agents with tool calling, custom code and secure deployment. Automation you fully own.',
     h1: 'n8n automation and AI agents <span class="text-gradient-teal">you fully own</span>',
@@ -389,7 +389,7 @@ export default {
   },
 
   'api-integration': {
-    title: 'Custom API Integration Services | Voxil AI',
+    title: 'Custom API Integration Services | Voxilai',
     description:
       'Custom API integration services: connect your CRM, ERP, payments, scheduling and AI tools with secure, monitored integrations and webhooks. Free call.',
     h1: 'Custom API integrations for <span class="text-gradient-teal">when no-code stops</span>',
@@ -451,7 +451,7 @@ export default {
   },
 
   'sales-funnel-builder': {
-    title: 'Sales Funnel Builder Services | Voxil AI',
+    title: 'Sales Funnel Builder Services | Voxilai',
     description:
       'Done-for-you sales funnels: landing pages, offers, checkout, booking and automated follow-up, built in GoHighLevel or custom and tuned to convert.',
     h1: 'Sales funnels that <span class="text-gradient-teal">convert and follow up</span>',
@@ -522,7 +522,7 @@ export default {
   },
 
   'lead-generation-funnel': {
-    title: 'Lead Generation Funnel Services | Quiz Funnels | Voxil AI',
+    title: 'Lead Generation Funnel Services | Quiz Funnels | Voxilai',
     description:
       'Lead generation funnels that fill your pipeline: lead magnets, quizzes, calculators and booking funnels connected to instant AI follow-up and your CRM.',
     h1: 'Lead generation funnels that <span class="text-gradient-teal">fill the calendar</span>',
@@ -584,7 +584,7 @@ export default {
   },
 
   'website-design': {
-    title: 'Website Design for Service Businesses | Voxil AI',
+    title: 'Website Design for Service Businesses | Voxilai',
     description:
       'Fast, SEO-ready website design for service businesses: conversion-focused pages, AI chat, booking and schema, built to rank in Google and AI search.',
     h1: 'Websites designed to <span class="text-gradient-teal">rank, convert and automate</span>',
@@ -646,7 +646,7 @@ export default {
   },
 
   'ai-saas-development': {
-    title: 'AI SaaS Development Agency | Build AI Products | Voxil AI',
+    title: 'AI SaaS Development Agency | Build AI Products | Voxilai',
     description:
       'AI SaaS development from MVP to production: LLM features, RAG, auth, billing, multi-tenancy and cloud infrastructure, built by engineers, owned by you.',
     h1: 'AI SaaS development, <span class="text-gradient-sky">MVP to production</span>',

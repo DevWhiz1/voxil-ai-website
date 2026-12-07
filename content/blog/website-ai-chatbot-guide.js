@@ -3,12 +3,13 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'website-ai-chatbot-guide',
   title: 'How to Add an AI Chatbot to Your Website: Options, Costs and Setup (2026)',
-  metaTitle: 'How to Add an AI Chatbot to Your Website (2026) | Voxil AI',
+  metaTitle: 'How to Add an AI Chatbot to Your Website (2026) | Voxilai',
   description: 'How to add an AI chatbot to your website: off-the-shelf vs GoHighLevel vs custom, what good bots need, costs, setup steps and how to measure results.',
   category: 'Chatbots & Automation',
   tags: ['Lead Generation'],
   author: 'abdul-moeez',
   date: '2026-10-08',
+  updated: '2026-12-05',
   keywords: ['AI chatbot for website', 'website chatbot', 'add chatbot to website', 'AI chatbot cost', 'best chatbot for small business'],
   excerpt: 'A good website chatbot answers accurately, captures leads and books appointments. A bad one frustrates visitors. Here’s how to choose, set up and measure one that helps.',
   takeaways: [
@@ -56,7 +57,7 @@ ${table(
   ],
   'Website chatbot options compared'
 )}
-<p>If your answers must come from large document sets with citations, look at ${link('/services/rag-chatbot-development/', 'knowledge base (RAG) chatbots')}. If you want the bot to take multi-step actions across systems, see ${link('/blog/ai-agents-vs-chatbots/', 'AI agents vs chatbots')}.</p>
+<p>If your answers must come from large document sets with citations, look at ${link('/services/rag-chatbot-development/', 'knowledge base (RAG) chatbots')}. If you want the bot to take multi-step actions across systems, see ${link('/blog/ai-agents-vs-chatbots/', 'AI agents vs chatbots')}. Already on GoHighLevel? Follow our ${link('/blog/gohighlevel-conversation-ai-setup/', 'GoHighLevel Conversation AI setup')} guide.</p>
 
 <h2>Step 4: Prepare your content</h2>
 <p>The chatbot is only as good as what it knows. Before setup, gather and tidy:</p>

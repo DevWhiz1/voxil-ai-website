@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'a2p-10dlc-registration-guide',
   title: 'A2P 10DLC Registration: How to Get Your Business Texts Approved (GoHighLevel & Twilio)',
-  metaTitle: 'A2P 10DLC Registration Guide for GoHighLevel | Voxil AI',
+  metaTitle: 'A2P 10DLC Registration Guide for GoHighLevel | Voxilai',
   description: 'How to get A2P 10DLC approved for business texting: brand and campaign registration, opt-in rules, sample messages and the rejections to avoid.',
   category: 'GoHighLevel',
   tags: ['Lead Generation'],

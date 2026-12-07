@@ -5,7 +5,8 @@ const GHL_STACK = ['GoHighLevel', 'LeadConnector', 'Stripe', 'Twilio / LC Phone'
 
 export default {
   'ghl-expert': {
-    title: 'GoHighLevel Expert for Hire | GHL Builds & Fixes | Voxil AI',
+    title: 'GoHighLevel Expert for Hire | GHL Builds & Fixes | Voxilai',
+    heroVideo: { key: 'construction-ghl-system' },
     description:
       'Hire a GoHighLevel expert to build pipelines, workflows, funnels and AI automations, or fix a messy GHL account. Fast turnaround, full documentation.',
     h1: 'The GoHighLevel expert your account <span class="text-gradient-sky">has been waiting for</span>',
@@ -67,7 +68,7 @@ export default {
   },
 
   'ghl-consultant': {
-    title: 'GoHighLevel Consultant | GHL Strategy | Voxil AI',
+    title: 'GoHighLevel Consultant | GHL Strategy | Voxilai',
     description:
       'A GoHighLevel consultant for strategy and architecture: plan your GHL setup, agency offer, SaaS pricing, sub-accounts and automations before you build.',
     h1: 'A GoHighLevel consultant for <span class="text-gradient-sky">decisions that matter</span>',
@@ -129,7 +130,8 @@ export default {
   },
 
   'ghl-setup': {
-    title: 'GHL Setup Services | Complete GoHighLevel Setup | Voxil AI',
+    title: 'GHL Setup Services | Complete GoHighLevel Setup | Voxilai',
+    heroVideo: { key: 'construction-ghl-system' },
     description:
       'GHL setup services, done for you: domains, phone, A2P, pipelines, calendars, workflows, funnels and AI, launched correctly the first time. Free call.',
     h1: 'GHL setup services, <span class="text-gradient-sky">done right the first time</span>',
@@ -191,7 +193,7 @@ export default {
   },
 
   'ghl-support': {
-    title: 'GoHighLevel Support & Maintenance | Voxil AI',
+    title: 'GoHighLevel Support & Maintenance | Voxilai',
     description:
       'Ongoing GoHighLevel support: fixes, new workflows, funnel edits, A2P and deliverability issues, plus monthly improvements from GHL specialists.',
     h1: 'GoHighLevel support that <span class="text-gradient-sky">actually fixes things</span>',
@@ -253,7 +255,7 @@ export default {
   },
 
   'ghl-migration': {
-    title: 'GoHighLevel Migration Service | Move to GHL | Voxil AI',
+    title: 'GoHighLevel Migration Service | Move to GHL | Voxilai',
     description: 'Migrate to GoHighLevel from HubSpot, ClickFunnels, Kajabi, Keap or Pipedrive: contacts, pipelines, funnels and automations moved safely, with no data loss.',
     h1: 'Migrate to GoHighLevel <span class="text-gradient-sky">without losing a thing</span>',
     lead: 'Contacts, deals, tags, funnels, automations, courses and phone numbers moved into GHL with a tested cut-over plan, so your business never stops taking leads.',
@@ -327,7 +329,7 @@ export default {
   },
 
   'ghl-integration': {
-    title: 'GoHighLevel Integrations | Connect GHL via API | Voxil AI',
+    title: 'GoHighLevel Integrations | Connect GHL via API | Voxilai',
     description:
       'GoHighLevel integration services: connect GHL to accounting, scheduling, ecommerce, AI voice agents and custom apps via the API, webhooks, Make or n8n.',
     h1: 'GoHighLevel integrations that <span class="text-gradient-sky">keep data flowing</span>',
@@ -389,7 +391,7 @@ export default {
   },
 
   'ghl-snapshot': {
-    title: 'Custom GoHighLevel Snapshot Builder | Voxil AI',
+    title: 'Custom GoHighLevel Snapshot Builder | Voxilai',
     description:
       'Custom GoHighLevel snapshots for agencies and niches: pipelines, workflows, funnels, calendars and AI packaged for one-click deployment to new accounts.',
     h1: 'Custom GoHighLevel snapshots that <span class="text-gradient-sky">deploy in one click</span>',
@@ -451,7 +453,7 @@ export default {
   },
 
   'ghl-white-label-saas': {
-    title: 'GoHighLevel White Label SaaS Setup | Voxil AI',
+    title: 'GoHighLevel White Label SaaS Setup | Voxilai',
     description:
       'GoHighLevel white label SaaS setup: launch branded software on SaaS mode with your domain, plans, Stripe rebilling, snapshots and automated onboarding.',
     h1: 'Launch your own <span class="text-gradient-sky">GoHighLevel white label SaaS</span>',
@@ -523,7 +525,7 @@ export default {
   },
 
   'ghl-courses-onboarding': {
-    title: 'GoHighLevel Courses & Client Onboarding | Voxil AI',
+    title: 'GoHighLevel Courses & Client Onboarding | Voxilai',
     description:
       'Courses, memberships and communities in GoHighLevel, plus automated client onboarding: payments, contracts, forms and welcome sequences. Free call.',
     h1: 'GoHighLevel courses and onboarding that <span class="text-gradient-sky">get people started</span>',
@@ -585,7 +587,7 @@ export default {
   },
 
   'ghl-virtual-assistant': {
-    title: 'GHL Virtual Assistant | GoHighLevel VA Services | Voxil AI',
+    title: 'GHL Virtual Assistant | GoHighLevel VA Services | Voxilai',
     description:
       'Hire a GHL virtual assistant: trained GoHighLevel VA services for builds, funnel edits, workflows, campaigns and reporting, backed by GHL experts.',
     h1: 'A GHL virtual assistant, <span class="text-gradient-sky">backed by GoHighLevel experts</span>',
@@ -657,7 +659,7 @@ export default {
   },
 
   'gohighlevel-automation': {
-    title: 'GoHighLevel Automation Services | GHL Workflows | Voxil AI',
+    title: 'GoHighLevel Automation Services | GHL Workflows | Voxilai',
     description: 'GoHighLevel automation services: speed-to-lead, missed-call text-back, nurture, reminders, reviews and AI workflows, built and tested for you. Free audit.',
     h1: 'GoHighLevel automation that <span class="text-gradient-sky">runs your pipeline</span>',
     lead: 'The workflows that turn GoHighLevel from a CRM into a revenue machine, instant lead response, missed-call text-back, nurture, reminders, reviews and reactivation, all built and tested for you.',

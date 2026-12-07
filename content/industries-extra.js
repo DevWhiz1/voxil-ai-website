@@ -131,7 +131,7 @@ export default {
       ['Front desk workload', 'Repetitive questions all day', 'Routine questions handled automatically'],
     ],
     objections: [
-      { q: '“What about HIPAA?”', a: 'We use HIPAA-eligible configurations with BAAs where PHI is involved, keep clinical details out of messages and limit access. Your compliance officer stays in the loop.' },
+      { q: '“What about HIPAA?”', a: 'We do not make HIPAA compliance claims and do not offer a HIPAA-compliant voice service. For clinics, the system handles booking, reminders and enquiry follow-up only, and keeps clinical details out of calls and messages.' },
       { q: '“Patients won’t like talking to AI.”', a: 'Patients dislike waiting on hold more. The AI handles logistics quickly and transfers to staff for anything clinical or sensitive.' },
       { q: '“Our practice software is complicated.”', a: 'We integrate where APIs or integration partners exist, and otherwise book into a synced calendar your staff confirms.' },
     ],

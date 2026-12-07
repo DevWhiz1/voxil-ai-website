@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'switch-from-gohighlevel',
   title: 'Switching from GoHighLevel: How to Migrate Out Without Losing Data',
-  metaTitle: 'Switching from GoHighLevel: Migration Checklist | Voxil AI',
+  metaTitle: 'Switching from GoHighLevel: Migration Checklist | Voxilai',
   description: 'Thinking of switching from GoHighLevel? What exports and what doesn’t, how to move contacts, pipelines, phone numbers and automations, and when staying makes sense.',
   category: 'GoHighLevel',
   date: '2026-10-30',

@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'database-reactivation-campaign-guide',
   title: 'Database Reactivation: How to Turn Old Leads into Booked Appointments',
-  metaTitle: 'Database Reactivation Campaign Guide (2026) | Voxil AI',
+  metaTitle: 'Database Reactivation Campaign Guide (2026) | Voxilai',
   description: 'Turn old leads into booked appointments: clean and segment your CRM, check consent, write offers that get replies and let AI handle the conversations.',
   category: 'Lead Generation',
   tags: ['GoHighLevel'],

@@ -2,7 +2,7 @@
 // document processing, email automation and speed-to-lead systems.
 export default {
   'ai-agent-development': {
-    title: 'Custom AI Agent Development for Business | Voxil AI',
+    title: 'Custom AI Agent Development for Business | Voxilai',
     description: 'Custom AI agent development: agents that use your tools and data to research, update systems and route work, with guardrails and human approval. Free call.',
     h1: 'Custom AI agents that <span class="text-gradient-teal">get work done</span>',
     lead: 'Not just chat. AI agents that read your data, use your tools and complete multi-step tasks, with clear limits on what they may do alone and when a person must approve.',
@@ -75,7 +75,7 @@ export default {
   },
 
   'rag-chatbot-development': {
-    title: 'Knowledge Base AI Chatbot (RAG) Development | Voxil AI',
+    title: 'Knowledge Base AI Chatbot (RAG) Development | Voxilai',
     description: 'Knowledge base AI chatbots built with RAG: answers grounded in your documents and policies, with source citations and accuracy testing. Free call.',
     h1: 'An AI chatbot that answers from <span class="text-gradient-teal">your own documents</span>',
     lead: 'Policies, manuals, help articles and product specs become a chatbot that answers accurately, cites its sources and says “I don’t know” instead of guessing.',
@@ -137,7 +137,7 @@ export default {
   },
 
   'ai-document-processing': {
-    title: 'AI Document Processing & Data Extraction | Voxil AI',
+    title: 'AI Document Processing & Data Extraction | Voxilai',
     description: 'AI document processing: extract and validate data from invoices, forms and contracts, then push it into your CRM or accounting, with human review.',
     h1: 'Stop retyping data from <span class="text-gradient-teal">documents</span>',
     lead: 'Invoices, applications, intake forms, contracts and emailed PDFs are read by AI, checked against your rules and entered into your systems, with people reviewing only the exceptions.',
@@ -199,7 +199,7 @@ export default {
   },
 
   'ai-email-automation': {
-    title: 'AI Email Automation & Inbox Assistant | Voxil AI',
+    title: 'AI Email Automation & Inbox Assistant | Voxilai',
     description: 'AI email automation for shared inboxes: triage, routing, accurate draft replies and CRM logging, with your approval before anything sends. Free call.',
     h1: 'An AI assistant for your <span class="text-gradient-teal">busiest inbox</span>',
     lead: 'Sales, support and booking inboxes are triaged, answered and logged automatically. Your team approves replies in one click, or lets routine ones send on their own.',
@@ -261,7 +261,7 @@ export default {
   },
 
   'speed-to-lead-automation': {
-    title: 'Speed-to-Lead Automation: Reply in Seconds | Voxil AI',
+    title: 'Speed-to-Lead Automation: Reply in Seconds | Voxilai',
     description: 'Speed-to-lead automation: reply to every new lead within seconds by call, SMS and email, 24/7, then qualify and book them before competitors call.',
     h1: 'Reply to every lead <span class="text-gradient-teal">in seconds, not hours</span>',
     lead: 'The first business to respond usually wins the conversation. Speed-to-lead automation contacts every new inquiry within seconds, around the clock, and books the ready ones.',

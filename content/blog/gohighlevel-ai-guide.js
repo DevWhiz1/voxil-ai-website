@@ -3,13 +3,13 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-ai-guide',
   title: 'GoHighLevel AI Guide (2026): Conversation AI, Voice AI & AI Workflows Explained',
-  metaTitle: 'GoHighLevel AI Guide 2026: Conversation AI | Voxil AI',
+  metaTitle: 'GoHighLevel AI Guide 2026: Conversation AI | Voxilai',
   description: 'GoHighLevel AI explained: Conversation AI, Voice AI and AI workflows, when to add Vapi or Retell voice agents, and setup tips that actually get bookings.',
   category: 'GoHighLevel',
   tags: ['Chatbots & Automation'],
   author: 'ahmad-ali',
   date: '2026-06-16',
-  updated: '2026-10-29',
+  updated: '2026-12-05',
   keywords: ['GoHighLevel AI', 'GHL Conversation AI', 'GoHighLevel Voice AI', 'GHL AI setup'],
   excerpt: 'What GoHighLevel’s AI features actually do, how to configure them so they book appointments, and when to extend GHL with external voice agents.',
   takeaways: [
@@ -48,6 +48,7 @@ ${table(
 </ol>
 
 ${callout('The most common mistake', 'Leaving the bot’s instructions generic ("You are a helpful assistant for our business"). The best-performing bots have specific instructions, a clear booking goal, and examples of how to handle the five objections your team hears most.', '#1d8fe1')}
+<p>For the click-by-click process and a copyable prompt, follow our ${link('/blog/gohighlevel-conversation-ai-setup/', 'GoHighLevel Conversation AI setup')} guide. Weighing native Conversation AI against a dedicated texting bot? Our ${link('/blog/closebot-review/', 'Closebot review')} covers pricing, setup and when each makes sense.</p>
 
 <h2>Voice AI in GHL</h2>
 <p>GHL’s Voice AI can answer inbound calls, capture details and book appointments into GHL calendars. It’s an excellent fit for after-hours and overflow answering inside a GHL-based business. Configure the greeting, knowledge, booking calendar and transfer rules, then review call summaries daily at first.</p>
@@ -73,7 +74,7 @@ ${callout('The most common mistake', 'Leaving the bot’s instructions generic (
 <p>See ${link('/services/gohighlevel-automation/', 'GoHighLevel automation')} for the core workflows every account should have, and our free ${link('/resources/ghl-setup-checklist/', 'GHL setup checklist')}.</p>
 
 <h2>Costs to plan for</h2>
-<p>GoHighLevel sells AI as "AI Employee" plans per sub-account (Starter $20, Growth $50 or Unlimited $97 a month, as of October 2026) or on pay-per-use, and agencies on the $497 plan can rebill usage to clients. Model expected message and call volumes before enabling AI across many sub-accounts. Our ${link('/blog/gohighlevel-ai-employee-pricing/', 'AI Employee pricing breakdown')} shows the break-even maths for each plan.</p>
+<p>GoHighLevel sells AI as "AI Employee" plans per sub-account (Starter $20, Growth $50 or Unlimited $97 a month, as of December 2026) or on pay-per-use, and agencies on the $497 plan can rebill usage to clients. Model expected message and call volumes before enabling AI across many sub-accounts. Our ${link('/blog/gohighlevel-ai-employee-pricing/', 'GoHighLevel AI Employee pricing')} breakdown shows the break-even maths for each plan.</p>
 `,
   faqs: [
     { q: 'What is GoHighLevel Conversation AI?', a: 'Conversation AI is GoHighLevel’s AI bot for text-based channels, SMS, web chat, Facebook, Instagram and WhatsApp, that can answer questions and book appointments into GHL calendars.' },

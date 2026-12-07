@@ -7,7 +7,7 @@ export default {
   description: 'AI voice agent pricing per minute in 2026: Retell, Vapi and GoHighLevel rates side by side, plus build fees and monthly totals by call volume. Free calculator.',
   category: 'AI Calling Bots',
   date: '2026-02-24',
-  updated: '2026-11-08',
+  updated: '2026-12-05',
   featured: true,
   keywords: ['AI voice agent cost', 'AI receptionist cost', 'voice AI pricing', 'cost per minute AI calls'],
   excerpt: 'A transparent breakdown of what AI voice agents cost, the one-time build, the per-minute usage stack, worked monthly examples and a simple ROI formula.',
@@ -54,7 +54,7 @@ ${table(
   ],
   'AI voice agent per-minute pricing by platform, from each vendor’s pricing page (November 2026)'
 )}
-<p>Add-ons change the picture: Retell charges extra for features such as knowledge bases, denoising and PII removal, Vapi charges $2,000 a month for HIPAA compliance, and every platform charges for extra concurrent calls beyond the included limit.</p>
+<p>Add-ons change the picture: Retell charges extra for features such as knowledge bases, denoising and PII removal, Vapi charges $2,000 a month for HIPAA compliance, and every platform charges for extra concurrent calls beyond the included limit. If you are on GoHighLevel, our ${link('/blog/gohighlevel-ai-employee-pricing/', 'GoHighLevel AI Employee pricing')} breakdown covers its Voice AI rates and plans.</p>
 
 <h2>Monthly running cost examples</h2>
 ${table(
@@ -80,7 +80,7 @@ ${table(
   ],
   'Voice agent build cost ranges'
 )}
-${callout('How we price', 'Every Voxil AI build is a fixed price agreed before work starts, with usage passed through at cost. You own the configuration, prompts and documentation, no per-seat license or lock-in.')}
+${callout('How we price', 'Every Voxilai build is a fixed price agreed before work starts, with usage passed through at cost. You own the configuration, prompts and documentation, no per-seat license or lock-in.')}
 
 <h2>Hidden costs to watch for</h2>
 <ul>

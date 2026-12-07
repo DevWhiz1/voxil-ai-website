@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'ai-automation-small-business-guide',
   title: 'AI Automation for Small Business: Where to Start, What to Automate and What to Avoid',
-  metaTitle: 'AI Automation for Small Business: Where to Start | Voxil AI',
+  metaTitle: 'AI Automation for Small Business: Where to Start | Voxilai',
   description: 'Where should a small business start with AI automation? The highest-return first projects, a 90-day roadmap, budgets and the mistakes to avoid.',
   category: 'Guides',
   tags: ['Chatbots & Automation'],

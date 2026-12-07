@@ -3,7 +3,7 @@ import { callout, cite, link, table } from '../../scripts/lib/content-helpers.js
 export default {
   slug: 'gohighlevel-dental-medical-clinic',
   title: 'GoHighLevel for Dental and Medical Clinics: Patient Booking Automation',
-  metaTitle: 'GoHighLevel for Dental & Medical Clinics | Voxil AI',
+  metaTitle: 'GoHighLevel for Dental & Medical Clinics | Voxilai',
   description: 'GoHighLevel for dental and medical clinics: new-patient booking, reminders, no-show recovery, recalls, reviews and AI answering, with HIPAA notes.',
   category: 'Industry Guides',
   author: 'ahmad-ali',

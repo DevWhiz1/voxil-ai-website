@@ -3,12 +3,12 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-automation-roi-small-business',
   title: 'How to Calculate AI Automation ROI for a Small Business (With Examples)',
-  metaTitle: 'How to Calculate AI Automation ROI | Voxil AI',
+  metaTitle: 'How to Calculate AI Automation ROI | Voxilai',
   description: 'How to calculate AI automation ROI for a small business: revenue recovered, hours saved, costs and payback period, with worked examples and a calculator.',
   category: 'Guides',
   tags: ['Lead Generation'],
   date: '2026-05-27',
-  updated: '2026-09-26',
+  updated: '2026-11-10',
   keywords: ['AI automation ROI', 'AI ROI small business', 'automation ROI calculator', 'AI payback period'],
   excerpt: 'A step-by-step method to estimate the return on AI automation, using your own numbers, plus worked examples for a clinic, a home-service company and a sales team.',
   takeaways: [

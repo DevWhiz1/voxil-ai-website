@@ -51,7 +51,7 @@ export const renderServicesHub = () => {
     { name: 'Home', url: '/' },
     { name: 'Services', url: path },
   ];
-  const title = 'AI Automation Services: Voice, Chat & GHL | Voxil AI';
+  const title = 'AI Automation Services: Voice, Chat & GHL | Voxilai';
   const description = `Compare ${ALL_SERVICES.length} AI automation services: AI voice agents, receptionists, chatbots, GoHighLevel automation, CRM and integrations. Fixed price, free call.`;
   const faqs = [
     { q: 'Which service should I start with?', a: 'Start where revenue leaks most. For most service businesses that’s answering calls (AI receptionist) or responding to leads instantly (AI follow-up or SDR). We’ll recommend one on a free 30-minute call.' },
@@ -103,32 +103,29 @@ export const renderLocationsHub = () => {
     { name: 'Locations', url: path },
   ];
   const all = LOCATION_GROUPS.flatMap((g) => g.locations);
-  const title = 'AI Automation Agency Locations: US, UK, EU & AU | Voxil AI';
-  const description = `Voxil AI serves ${all.length} markets across the US, UK, Europe, Canada, Australia, New Zealand, the UAE and Pakistan, with local languages and compliance built in.`;
+  const title = 'AI Automation Agency Locations: US, UK, EU & AU | Voxilai';
+  const description = 'Voxilai works remotely with service businesses in the US, UK, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan, plus Ireland, New Zealand and the EU.';
   const faqs = [
-    { q: 'Do you work with businesses outside these locations?', a: 'Yes. We’re remote-first and work with businesses anywhere. Primary market pages go deeper on local industries, languages and compliance; we still deliver the same way for clients outside that list.' },
-    { q: 'Do you have local offices?', a: 'No. Voxil AI is remote-first. We schedule working sessions in your time zone and deliver through video calls, shared workspaces and async updates.' },
+    { q: 'Do you work with businesses outside these locations?', a: 'Yes. We’re remote-first and work with businesses anywhere, including Ireland, New Zealand, France, Spain and the rest of the EU. The country pages go deeper on local time zones, languages and rules; we deliver the same way everywhere else.' },
+    { q: 'Do you work with businesses in Ireland, New Zealand, France or Spain?', a: 'Yes. Irish, French and Spanish clients get the same EU GDPR-aware setup as our UK and German clients, with agents that speak French or Spanish where needed. New Zealand clients are served on the same plans as Australia, with calls scheduled in NZ hours.' },
+    { q: 'Do you have local offices?', a: 'No. Voxilai is remote-first. We schedule working sessions in your time zone and deliver through video calls, shared workspaces and async updates.' },
     { q: 'Can your AI agents speak local languages?', a: 'Yes, including Spanish, French, Arabic, Urdu and many more, with local voices and spellings where relevant.' },
   ];
   const body = `
-    ${hubHero({ crumbs, eyebrowText: `Primary markets + regional coverage`, h1: 'AI automation for businesses <span class="text-gradient-teal">wherever you are</span>', lead: 'Remote-first, working in your time zone. We publish in-depth pages for our primary markets and keep regional pages for local context, languages and compliance.' })}
+    ${hubHero({ crumbs, eyebrowText: `8 countries + remote coverage`, h1: 'AI automation for businesses <span class="text-gradient-teal">wherever you are</span>', lead: 'Remote-first, working in your time zone. Each country page covers local time zones, languages, calling rules and pricing. We also work with clients in Ireland, New Zealand, France, Spain and across the EU.' })}
     <section class="section-soft section-pad-sm">
       <div class="main-container relative z-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         ${LOCATION_GROUPS.map(
           (g) => `
-        <div data-reveal class="glass-card glass-card-topline" style="--accent: ${!g.key.startsWith('us-') ? '#38bdf8' : '#1d8fe1'}">
+        <div data-reveal class="glass-card glass-card-topline" style="--accent: ${g.key !== 'north-america' ? '#38bdf8' : '#1d8fe1'}">
           <div class="flex items-center gap-3">
-            <span class="icon-tile" style="--accent: ${!g.key.startsWith('us-') ? '#38bdf8' : '#1d8fe1'}">${icon(!g.key.startsWith('us-') ? 'globe' : 'pin')}</span>
+            <span class="icon-tile" style="--accent: ${g.key !== 'north-america' ? '#38bdf8' : '#1d8fe1'}">${icon(g.key !== 'north-america' ? 'globe' : 'pin')}</span>
             <h2 class="text-heading-6 font-semibold text-secondary">${g.title}</h2>
           </div>
           <p class="text-tagline-2 mt-3 text-secondary/65">${{
-            'us-east': 'New York and Boston to Miami and Tampa: finance, healthcare, legal and real-estate teams in Eastern Time.',
-            'us-central': 'Chicago, the Twin Cities, Detroit, Kansas City and Texas: operations-heavy businesses and fast-growing metros.',
-            'us-west': 'California, the Pacific Northwest, Nevada, Utah and Colorado: tech, aesthetics, clinics and service businesses.',
-            'uk-europe': 'UK GDPR, PECR, the EU GDPR and the EU AI Act built in, with agents in English, German, French, Spanish, Dutch and more.',
-            canada: 'English and French service across Canada, designed around PIPEDA, provincial privacy laws, Quebec’s Law 25 and CASL.',
-            'australia-nz': 'Australian and Kiwi voices, with the Privacy Act, Spam Act, Do Not Call Register and New Zealand’s Privacy Act 2020.',
-            international: 'The Gulf and Pakistan, with WhatsApp-first agents in Arabic, Urdu, Hindi and English.',
+            'north-america': 'Every US state and Canada, in English, Spanish and French, with US calling rules (TCPA) and Canadian rules (CASL) built in.',
+            'uk-europe': 'The UK, Germany, the Netherlands and the wider EU, with UK GDPR, PECR and EU GDPR built in, plus Ireland, France and Spain.',
+            'apac-me': 'Australia and New Zealand, the Gulf and Pakistan, with WhatsApp-first agents in English, Arabic and Urdu.',
           }[g.key] ?? ''}</p>
           <ul class="mt-5 grid grid-cols-2 gap-2">
             ${g.locations.map((l) => `<li><a href="${locationUrl(l.slug)}" class="group block rounded-xl border border-secondary/[0.07] bg-secondary/[0.03] px-4 py-3 transition hover:border-secondary/20 hover:bg-secondary/[0.07]"><span class="block text-tagline-2 font-medium text-secondary/85 group-hover:text-secondary">${l.name}</span><span class="block text-tagline-3 text-secondary/60">${locationContent[l.slug].tzShort} · ${locationContent[l.slug].languages}</span></a></li>`).join('')}
@@ -138,7 +135,7 @@ export const renderLocationsHub = () => {
       </div>
     </section>
     ${hubIntro('One remote team, <span class="text-gradient-teal">local knowledge for every market</span>', [
-      'Voxil AI is a remote-first agency, so we can serve businesses in the United States, the United Kingdom, Europe, Canada, Australia, the UAE and Pakistan with the same senior team. Each location page explains the local market, the industries we work with most there, the languages our AI agents speak for that audience, and the privacy and calling rules that shape how we build.',
+      'Voxilai is a remote-first agency, so we can serve businesses in the United States, the United Kingdom, Europe, Canada, Australia, the UAE and Pakistan with the same senior team. Each location page explains the local market, the industries we work with most there, the languages our AI agents speak for that audience, and the privacy and calling rules that shape how we build.',
       'Compliance differs by region. US outbound calling follows the TCPA, the UK uses UK GDPR and PECR, the EU adds GDPR and the AI Act, Canada has PIPEDA and CASL, and Australia has the Privacy Act and Spam Act. We design consent, disclosures and data handling for your market before anything goes live.',
     ], ['Working sessions scheduled in your time zone', 'Voice agents in English, Spanish, French, German, Dutch, Arabic, Urdu and more', 'Consent and disclosure rules built in per region', 'Live in two to four weeks for most builds'])}
     ${faqBlock({ faqs, title: 'Locations <span class="text-gradient-teal">FAQ</span>' })}`;
@@ -158,7 +155,7 @@ export const renderIndustriesHub = () => {
     { name: 'Home', url: '/' },
     { name: 'Industries', url: path },
   ];
-  const title = 'AI Automation by Industry | Voxil AI';
+  const title = 'AI Automation by Industry | Voxilai';
   const description = 'AI automation by industry: real estate, gyms, insurance, law firms, home services, clinics, med spas, roofing, solar, salons, HVAC and chiropractic.';
   const blurbs = {
     'real-estate': 'Instant lead response, AI ISA calls and showing booking.',
@@ -166,7 +163,7 @@ export const renderIndustriesHub = () => {
     insurance: 'Quote intake, follow-up and renewal automation.',
     'law-firms': '24/7 AI intake, screening and consultation booking.',
     'home-services': 'Answer every call, book jobs, chase every quote.',
-    'medical-clinics': 'AI reception, scheduling and reminders, HIPAA-aware.',
+    'medical-clinics': 'AI reception, scheduling and reminders for clinics.',
     'med-spas': 'DM replies, consult booking with deposits, rebooking.',
     roofing: 'Storm-lead response, inspection booking and follow-up.',
     solar: 'AI appointment setting and long-cycle nurture.',

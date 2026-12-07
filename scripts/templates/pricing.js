@@ -1,4 +1,4 @@
-// /pricing/: Voxil AI's published AI receptionist plans (USD). Order follows the
+// /pricing/: Voxilai's published AI receptionist plans (USD). Order follows the
 // offer chain: problem, consequences, output, plans (service + offer), proof of
 // value, guarantee, process, fit, comparison, agencies, FAQ, call to action.
 // Copy rules: plain language (no "CRM", "workflows", "AI agents"), every price
@@ -12,7 +12,7 @@ const PARTNER_URL = '/book-meeting.html?source=pricing-agency';
 const auditButton = (cta) => `<a href="${AUDIT_URL}" class="cta cta-lg cta-coral" data-cta="${cta}">Get a free missed-lead audit${arrow()}</a>`;
 
 // Plans table: plans as columns so they compare side by side.
-const PLANS = {
+export const PLANS = {
   head: ['', 'Starter', 'Never-Miss-A-Job <span class="pricing-badge">Most popular</span>', 'AI Voice Receptionist'],
   rows: [
     ['Best for', 'Solo operators', 'Trades and dental clinics', 'Businesses that want every call answered'],

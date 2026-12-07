@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'n8n-ai-agent-tutorial',
   title: 'How to Build an AI Agent in n8n: A Practical Tutorial for Business Automation',
-  metaTitle: 'How to Build an AI Agent in n8n (Tutorial) | Voxil AI',
+  metaTitle: 'How to Build an AI Agent in n8n (Tutorial) | Voxilai',
   description: 'Build an AI agent in n8n, step by step: triggers, the AI Agent node, models, memory, tools like calendars and CRMs, error handling and self-hosting.',
   category: 'Chatbots & Automation',
   author: 'abdul-moeez',

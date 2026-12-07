@@ -50,7 +50,7 @@ const NEW_RESOURCES = ['automation-savings-calculator', 'ai-chatbot-cost-calcula
 export const renderResourcesHub = (posts) => {
   const path = '/resources/';
   const crumbs = crumbsFor();
-  const title = 'Free AI Automation Tools & Resources | Voxil AI';
+  const title = 'Free AI Automation Tools & Resources | Voxilai';
   const description = 'Free AI automation tools: Lead Loss and ROI calculators, AI readiness assessment, voice agent scripts, follow-up templates, GHL checklist and glossary.';
   const body = `
     ${simpleHero({ crumbs, eyebrowText: 'Free resources', accent: '#1d8fe1', h1: 'Free tools to find your <span class="text-gradient-teal">biggest automation wins</span>', lead: 'Calculators, checklists and research we use with clients, free, no sign-up required.' })}
@@ -107,7 +107,7 @@ export const renderCalculator = () => {
   const r = RESOURCES.find((x) => x.slug === 'lead-loss-calculator');
   const path = resourceUrl(r.slug);
   const crumbs = crumbsFor(r.name, r.slug);
-  const title = 'Missed Call Calculator: What Lost Calls Cost | Voxil AI';
+  const title = 'Missed Call Calculator: What Lost Calls Cost | Voxilai';
   const description = 'Free lead loss calculator: see how much revenue missed calls and unworked leads cost you each month, and how much AI answering could recover.';
   const faqs = [
     { q: 'How is lost revenue calculated?', a: 'Missed calls × share that are genuine new opportunities × your close rate × average customer value gives monthly revenue at risk. The recoverable figure applies the recovery rate you choose.' },
@@ -195,12 +195,18 @@ export const renderStatsHub = () => {
   const crumbs = crumbsFor(r.name, r.slug);
   // Rounded down to the nearest ten so the title stays true as stats are added.
   const statCount = `${Math.floor(Object.keys(STATS).length / 10) * 10}+`;
-  const title = `${statCount} AI Statistics for 2026: Adoption, Market & Jobs`;
-  const description = `${statCount} sourced AI statistics for 2026: AI adoption, market size, investment, jobs, AI agents and customer service. Every figure links to its original source.`;
+  const title = `${statCount} AI Statistics 2026 & Chatbot Statistics | Voxilai`;
+  const description = `${statCount} sourced AI statistics for 2026, including chatbot statistics, AI adoption, market size, jobs and customer service. Every figure links to its original source.`;
+  const chatbotTop = ['pew-chatbot-49', 'pew-daily-24', 'pew-chatgpt-44', 'chatgpt-800m', 'gemini-1b', 'meta-ai-1b', 'gartner-25-chatbots', 'sf-escalation-45'];
+  const srcLink = (src) => (src.url ? `<a href="${src.url}" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-primary-700">${esc(src.name)}, ${src.year}</a>` : `${esc(src.name)}, ${src.year}`);
   const top = ['adoption-78', 'chatgpt-800m', 'us-invest-109', 'gartner-80-2029', 'gartner-33-agentic', 'hbr-7x', 'uscc-40', 'wef-net-78m', 'nber-14', 'gartner-40-cancel'];
   const count = Object.keys(STATS).length;
 
   const faqs = [
+    { q: 'What are the most important AI statistics for 2026?', a: 'The headline figures are 78% of organizations using AI in at least one business function (McKinsey), about 800 million weekly ChatGPT users (OpenAI, October 2025), and Gartner’s prediction that agentic AI will resolve 80% of common customer service issues by 2029. Each figure on this page links to its original source.' },
+    { q: 'How many people use AI chatbots in 2026?', a: 'Pew Research Center’s 2026 survey found 49% of U.S. adults use AI chatbots and 24% use them daily. OpenAI reported about 800 million weekly ChatGPT users in October 2025, and Alphabet reported over 1 billion monthly Gemini app users in October 2026.' },
+    { q: 'What percentage of Americans have used ChatGPT?', a: 'Pew Research Center found 44% of U.S. adults had used ChatGPT in its 2026 survey, up from 34% in 2025.' },
+    { q: 'Do customers want to talk to chatbots for customer service?', a: 'Attitudes are mixed. In a 2024 Gartner survey, 64% of customers said they would prefer companies didn’t use AI for customer service, while Salesforce found 45% of consumers are more likely to use an AI agent if there is a clear path to a human.' },
     { q: 'What percentage of companies use AI in 2026?', a: 'The most recent McKinsey State of AI survey found 78% of organizations use AI in at least one business function, and 71% regularly use generative AI.' },
     { q: 'How big is the AI market?', a: 'Estimates vary by definition. Grand View Research estimated the global AI market at about $279 billion in 2024, growing roughly 36% a year to 2030. Stanford’s AI Index reported $109.1 billion of U.S. private AI investment in 2024.' },
     { q: 'Will AI replace customer-service jobs?', a: 'AI is changing service work. Gartner predicts agentic AI will resolve 80% of common service issues autonomously by 2029, while research shows AI assistance raises agent productivity. The WEF expects net job growth globally by 2030, with significant role shifts.' },
@@ -221,7 +227,7 @@ export const renderStatsHub = () => {
         </div>`;
   }).join('');
 
-  const citeText = `Voxil AI. “AI Statistics 2026.” ${SITE.url}${path} (updated ${SITE.updated}).`;
+  const citeText = `Voxilai. “AI Statistics 2026.” ${SITE.url}${path} (updated ${SITE.updated}).`;
   const allSources = sourcesIn(Object.keys(STATS).map((id) => `data-stat="${id}"`).join(' '));
 
   const body = `
@@ -229,9 +235,9 @@ export const renderStatsHub = () => {
       crumbs,
       eyebrowText: `Research · Updated ${SITE.updated}`,
       accent: r.accent,
-      h1: 'AI statistics 2026: <span class="text-gradient-teal">the numbers that matter</span>',
-      lead: `${count} sourced statistics on AI adoption, investment, jobs, customer service, AI agents, speed-to-lead and small business, each with its original source and year.`,
-      answer: 'In 2026, AI is mainstream: <strong>78% of organizations use AI</strong> in at least one function (McKinsey), <strong>ChatGPT reached ~800M weekly users</strong> (OpenAI), and Gartner predicts agentic AI will resolve <strong>80% of common customer-service issues by 2029</strong>. Yet many pilots still fail to show ROI, focused, integrated deployments win.',
+      h1: 'AI statistics 2026 and chatbot statistics: <span class="text-gradient-teal">the numbers that matter</span>',
+      lead: `These AI statistics for 2026 bring together ${count} sourced figures on AI adoption, chatbot use, investment, jobs, customer service, speed-to-lead and small business, each linked to its original source and year.`,
+      answer: 'In 2026, AI is mainstream: <strong>78% of organizations use AI</strong> in at least one function (McKinsey), <strong>49% of U.S. adults use AI chatbots</strong> (Pew Research Center), <strong>ChatGPT reached ~800M weekly users</strong> (OpenAI), and Gartner predicts agentic AI will resolve <strong>80% of common customer-service issues by 2029</strong>. Yet many pilots still fail to show ROI, focused, integrated deployments win.',
       answerLabel: 'Summary',
       facts: [
         { label: 'Statistics', value: String(count) },
@@ -251,14 +257,29 @@ export const renderStatsHub = () => {
           ${top
             .map((id, i) => {
               const s = STATS[id];
-              return `<li data-reveal class="flex gap-4 rounded-2xl border border-secondary/[0.09] bg-secondary/[0.03] p-5"><span class="step-num size-10 shrink-0 text-tagline-2">${i + 1}</span><div><p class="text-tagline-1 text-secondary/80"><strong class="text-secondary">${s.value}</strong> ${s.label}</p><p class="text-tagline-3 mt-1.5 text-secondary/60">${esc(s.src.name)}, ${s.src.year}</p></div></li>`;
+              return `<li data-reveal class="flex gap-4 rounded-2xl border border-secondary/[0.09] bg-secondary/[0.03] p-5"><span class="step-num size-10 shrink-0 text-tagline-2">${i + 1}</span><div><p class="text-tagline-1 text-secondary/80"><strong class="text-secondary">${s.value}</strong> ${s.label}</p><p class="text-tagline-3 mt-1.5 text-secondary/60">${srcLink(s.src)}</p></div></li>`;
             })
             .join('')}
         </ol>
       </div>
     </section>
 
-    <section class="section-base section-pad section-seam">
+    <section class="section-base section-pad section-seam" id="chatbot-statistics">
+      <div class="main-container relative z-10">
+        ${sectionHead({ eyebrowText: 'Chatbots', title: 'Chatbot statistics <span class="text-gradient-teal">for 2026</span>', lead: 'How many people use AI chatbots, which ones, and what customers expect when a business uses one. Every figure links to its source.' })}
+        <ul class="grid gap-3 md:grid-cols-2">
+          ${chatbotTop
+            .map((id) => {
+              const s = STATS[id];
+              return `<li data-reveal class="rounded-2xl border border-secondary/[0.09] bg-secondary/[0.03] p-5"><p class="text-tagline-1 text-secondary/80"><strong class="text-secondary">${s.value}</strong> ${s.label}</p><p class="text-tagline-3 mt-1.5 text-secondary/60">${srcLink(s.src)}</p></li>`;
+            })
+            .join('')}
+        </ul>
+        <p class="text-tagline-2 mt-6 text-secondary/70">For more, see our full <a href="/blog/ai-chatbot-statistics/" class="text-primary-600 underline underline-offset-4">AI chatbot statistics</a> article.</p>
+      </div>
+    </section>
+
+    <section class="section-soft section-pad section-seam">
       <div class="main-container relative z-10">
         <div data-reveal class="mb-12 flex flex-wrap gap-2">
           ${STAT_CATEGORIES.map((c) => `<a href="#${c.key}" class="chip-link">${icon(c.icon, 'size-4 text-primary-600')}<span>${c.title}</span></a>`).join('')}
@@ -267,7 +288,7 @@ export const renderStatsHub = () => {
       </div>
     </section>
 
-    <section class="section-soft section-pad-sm section-seam">
+    <section class="section-base section-pad-sm section-seam">
       <div class="main-container relative z-10 grid gap-6 lg:grid-cols-2">
         <div data-reveal class="glass-card">
           <h2 class="text-heading-6 font-semibold text-secondary">Methodology</h2>
@@ -281,7 +302,7 @@ export const renderStatsHub = () => {
       </div>
     </section>
 
-    <section class="section-base section-pad-sm section-seam">
+    <section class="section-soft section-pad-sm section-seam">
       <div class="main-container relative z-10">
         ${sectionHead({ eyebrowText: 'Deep dives', title: 'Statistics by <span class="text-gradient-teal">topic</span>' })}
         <div class="grid gap-4 md:grid-cols-3">
@@ -349,7 +370,7 @@ export const renderChecklist = () => {
   const path = resourceUrl(r.slug);
   const crumbs = crumbsFor(r.name, r.slug);
   const total = CHECKLIST.reduce((n, s) => n + s.items.length, 0);
-  const title = `Free GoHighLevel Setup Checklist (${total} Steps) | Voxil AI`;
+  const title = `Free GoHighLevel Setup Checklist (${total} Steps) | Voxilai`;
   const description = `Free, interactive ${total}-step GoHighLevel setup checklist: A2P 10DLC, email deliverability, pipelines, calendars, automations, AI and reporting. Tick off each step.`;
   const faqs = [
     { q: 'How long does it take to set up GoHighLevel properly?', a: 'Typically one to three weeks for a complete setup, depending on A2P registration approval times, domain changes and the number of automations.' },
@@ -411,8 +432,8 @@ export const renderMediaKit = () => {
   const r = RESOURCES.find((x) => x.slug === 'media-kit');
   const path = resourceUrl(r.slug);
   const crumbs = crumbsFor(r.name, r.slug);
-  const title = 'Voxil AI Media Kit: Logos, Colors & Boilerplate';
-  const description = 'Voxil AI media kit for press and partners: company boilerplate, logo files, brand colors, typography and press contact.';
+  const title = 'Voxilai Media Kit: Logos, Colors & Boilerplate';
+  const description = 'Voxilai media kit for press and partners: company boilerplate, logo files, brand colors, typography and press contact.';
   const colors = [
     ['Teal 500', '#0769b4'],
     ['Teal 400', '#1d8fe1'],
@@ -422,14 +443,14 @@ export const renderMediaKit = () => {
     ['Ink 850', '#0c1220'],
   ];
   const body = `
-    ${simpleHero({ crumbs, eyebrowText: 'Press & partners', accent: r.accent, h1: 'Voxil AI <span class="text-gradient-teal">media kit</span>', lead: 'Everything you need to write about or partner with Voxil AI: boilerplate, logos, colors and contacts.' })}
+    ${simpleHero({ crumbs, eyebrowText: 'Press & partners', accent: r.accent, h1: 'Voxilai <span class="text-gradient-teal">media kit</span>', lead: 'Everything you need to write about or partner with Voxilai: boilerplate, logos, colors and contacts.' })}
     <section class="section-soft section-pad-sm">
       <div class="main-container relative z-10 grid gap-5 lg:grid-cols-2">
         <div data-reveal class="glass-card">
           <h2 class="text-heading-6 font-semibold text-secondary">Boilerplate, short</h2>
-          <p class="text-tagline-2 mt-3 text-secondary/70">Voxil AI is an AI automation agency that builds custom AI voice agents, chatbots and workflow automation for service businesses.</p>
+          <p class="text-tagline-2 mt-3 text-secondary/70">Voxilai is an AI automation agency that builds custom AI voice agents, chatbots and workflow automation for service businesses.</p>
           <h2 class="text-heading-6 mt-7 font-semibold text-secondary">Boilerplate, long</h2>
-          <p class="text-tagline-2 mt-3 text-secondary/70">Voxil AI designs and builds production AI systems for service businesses and agencies, AI receptionists and voice agents, website and WhatsApp chatbots, GoHighLevel and CRM automation, and custom AI software. The remote-first team works with clients across the United States, United Kingdom, Europe, Canada, Australia, the UAE and Pakistan, delivering fixed-scope projects that integrate with the tools clients already use. Clients own the code, prompts and configuration.</p>
+          <p class="text-tagline-2 mt-3 text-secondary/70">Voxilai designs and builds production AI systems for service businesses and agencies, AI receptionists and voice agents, website and WhatsApp chatbots, GoHighLevel and CRM automation, and custom AI software. The remote-first team works with clients across the United States, United Kingdom, Europe, Canada, Australia, the UAE and Pakistan, delivering fixed-scope projects that integrate with the tools clients already use. Clients own the code, prompts and configuration.</p>
         </div>
         <div class="space-y-5">
           <div data-reveal class="glass-card">

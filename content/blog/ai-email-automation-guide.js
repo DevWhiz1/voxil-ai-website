@@ -3,7 +3,7 @@ import { callout, cite, link, statGrid, table } from '../../scripts/lib/content-
 export default {
   slug: 'ai-email-automation-guide',
   title: 'AI Email Automation: How to Triage, Draft and Route Your Inbox',
-  metaTitle: 'AI Email Automation: Triage, Draft & Route (2026) | Voxil AI',
+  metaTitle: 'AI Email Automation: Triage, Draft & Route (2026) | Voxilai',
   description: 'How AI email automation works: classify incoming mail, draft replies in your voice, route to the right person and update your CRM, with safe rollout steps.',
   category: 'Chatbots & Automation',
   date: '2026-10-27',

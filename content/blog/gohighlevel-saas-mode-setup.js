@@ -3,7 +3,7 @@ import { callout, link, table } from '../../scripts/lib/content-helpers.js';
 export default {
   slug: 'gohighlevel-saas-mode-setup',
   title: 'GoHighLevel SaaS Mode Setup: How Agencies Resell GHL as Their Own Software',
-  metaTitle: 'GoHighLevel SaaS Mode Setup Guide | Voxil AI',
+  metaTitle: 'GoHighLevel SaaS Mode Setup Guide | Voxilai',
   description: 'GoHighLevel SaaS mode setup, step by step: Agency Pro plan, Stripe, SaaS plans, usage rebilling, white label branding and pricing strategy.',
   category: 'GoHighLevel',
   author: 'ahmad-ali',
