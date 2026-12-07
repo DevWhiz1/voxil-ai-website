@@ -268,12 +268,12 @@
       "statusCode": 301
     },
     {
-      "source": "/contact-us",
+      "source": "/contact-us{/}?",
       "destination": "/contact.html",
       "statusCode": 301
     },
     {
-      "source": "/contact",
+      "source": "/contact{/}?",
       "destination": "/contact.html",
       "statusCode": 301
     },
@@ -283,12 +283,12 @@
       "statusCode": 301
     },
     {
-      "source": "/about-us",
+      "source": "/about-us{/}?",
       "destination": "/about.html",
       "statusCode": 301
     },
     {
-      "source": "/about",
+      "source": "/about{/}?",
       "destination": "/about.html",
       "statusCode": 301
     },
@@ -298,377 +298,377 @@
       "statusCode": 301
     },
     {
-      "source": "/book-meeting",
+      "source": "/book-meeting{/}?",
       "destination": "/book-meeting.html",
       "statusCode": 301
     },
     {
-      "source": "/services/ai-phone-answering",
+      "source": "/services/ai-phone-answering{/}?",
       "destination": "/services/ai-receptionist/",
       "statusCode": 301
     },
     {
-      "source": "/services/conversational-ivr",
+      "source": "/services/conversational-ivr{/}?",
       "destination": "/services/ai-receptionist/",
       "statusCode": 301
     },
     {
-      "source": "/services/ai-call-center",
+      "source": "/services/ai-call-center{/}?",
       "destination": "/services/ai-receptionist/",
       "statusCode": 301
     },
     {
-      "source": "/services/ai-calling-bots",
+      "source": "/services/ai-calling-bots{/}?",
       "destination": "/services/ai-voice-agents/",
       "statusCode": 301
     },
     {
-      "source": "/services/ai-chatbots",
+      "source": "/services/ai-chatbots{/}?",
       "destination": "/services/ai-chatbot-developer/",
       "statusCode": 301
     },
     {
-      "source": "/services/rag-chatbot-development",
+      "source": "/services/rag-chatbot-development{/}?",
       "destination": "/services/ai-chatbot-developer/",
       "statusCode": 301
     },
     {
-      "source": "/services/crm-setup",
+      "source": "/services/crm-setup{/}?",
       "destination": "/services/ghl-setup/",
       "statusCode": 301
     },
     {
-      "source": "/services/ghl-consultant",
+      "source": "/services/ghl-consultant{/}?",
       "destination": "/services/ghl-expert/",
       "statusCode": 301
     },
     {
-      "source": "/services/ghl-support",
+      "source": "/services/ghl-support{/}?",
       "destination": "/services/ghl-expert/",
       "statusCode": 301
     },
     {
-      "source": "/services/ghl-integration",
+      "source": "/services/ghl-integration{/}?",
       "destination": "/services/ghl-expert/",
       "statusCode": 301
     },
     {
-      "source": "/services/gohighlevel-automation",
+      "source": "/services/gohighlevel-automation{/}?",
       "destination": "/services/gohighlevel-ai/",
       "statusCode": 301
     },
     {
-      "source": "/services/crm-migration",
+      "source": "/services/crm-migration{/}?",
       "destination": "/services/ghl-migration/",
       "statusCode": 301
     },
     {
-      "source": "/services/lead-generation-funnel",
+      "source": "/services/lead-generation-funnel{/}?",
       "destination": "/services/lead-capture-system/",
       "statusCode": 301
     },
     {
-      "source": "/services/sales-funnel-builder",
+      "source": "/services/sales-funnel-builder{/}?",
       "destination": "/services/lead-capture-system/",
       "statusCode": 301
     },
     {
-      "source": "/services/ai-lead-generation",
+      "source": "/services/ai-lead-generation{/}?",
       "destination": "/services/lead-capture-system/",
       "statusCode": 301
     },
     {
-      "source": "/services/speed-to-lead-automation",
+      "source": "/services/speed-to-lead-automation{/}?",
       "destination": "/services/ai-follow-up-system/",
       "statusCode": 301
     },
     {
-      "source": "/services/ai-automation-consultant",
+      "source": "/services/ai-automation-consultant{/}?",
       "destination": "/services/ai-agent-development/",
       "statusCode": 301
     },
     {
-      "source": "/services/make-automation",
+      "source": "/services/make-automation{/}?",
       "destination": "/services/workflow-automation/",
       "statusCode": 301
     },
     {
-      "source": "/services/zapier-automation",
+      "source": "/services/zapier-automation{/}?",
       "destination": "/services/workflow-automation/",
       "statusCode": 301
     },
     {
-      "source": "/services/email-sms-marketing",
+      "source": "/services/email-sms-marketing{/}?",
       "destination": "/services/ai-email-automation/",
       "statusCode": 301
     },
     {
-      "source": "/services/marketing-automation",
+      "source": "/services/marketing-automation{/}?",
       "destination": "/services/ai-email-automation/",
       "statusCode": 301
     },
     {
-      "source": "/locations/dallas",
+      "source": "/locations/dallas{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/chicago",
+      "source": "/locations/chicago{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/new-york",
+      "source": "/locations/new-york{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/los-angeles",
+      "source": "/locations/los-angeles{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/san-diego",
+      "source": "/locations/san-diego{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/san-francisco",
+      "source": "/locations/san-francisco{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/san-jose",
+      "source": "/locations/san-jose{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/nashville",
+      "source": "/locations/nashville{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/houston",
+      "source": "/locations/houston{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/miami",
+      "source": "/locations/miami{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/austin",
+      "source": "/locations/austin{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/atlanta",
+      "source": "/locations/atlanta{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/charlotte",
+      "source": "/locations/charlotte{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/denver",
+      "source": "/locations/denver{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/philadelphia",
+      "source": "/locations/philadelphia{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/phoenix",
+      "source": "/locations/phoenix{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/salt-lake-city",
+      "source": "/locations/salt-lake-city{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/portland",
+      "source": "/locations/portland{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/tampa",
+      "source": "/locations/tampa{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/detroit",
+      "source": "/locations/detroit{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/washington-dc",
+      "source": "/locations/washington-dc{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/orlando",
+      "source": "/locations/orlando{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/san-antonio",
+      "source": "/locations/san-antonio{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/kansas-city",
+      "source": "/locations/kansas-city{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/las-vegas",
+      "source": "/locations/las-vegas{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/raleigh",
+      "source": "/locations/raleigh{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/sacramento",
+      "source": "/locations/sacramento{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/minneapolis",
+      "source": "/locations/minneapolis{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/boston",
+      "source": "/locations/boston{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/seattle",
+      "source": "/locations/seattle{/}?",
       "destination": "/locations/united-states/",
       "statusCode": 301
     },
     {
-      "source": "/locations/london",
+      "source": "/locations/london{/}?",
       "destination": "/locations/united-kingdom/",
       "statusCode": 301
     },
     {
-      "source": "/locations/manchester",
+      "source": "/locations/manchester{/}?",
       "destination": "/locations/united-kingdom/",
       "statusCode": 301
     },
     {
-      "source": "/locations/birmingham",
+      "source": "/locations/birmingham{/}?",
       "destination": "/locations/united-kingdom/",
       "statusCode": 301
     },
     {
-      "source": "/locations/edinburgh",
+      "source": "/locations/edinburgh{/}?",
       "destination": "/locations/united-kingdom/",
       "statusCode": 301
     },
     {
-      "source": "/locations/sydney",
+      "source": "/locations/sydney{/}?",
       "destination": "/locations/australia/",
       "statusCode": 301
     },
     {
-      "source": "/locations/melbourne",
+      "source": "/locations/melbourne{/}?",
       "destination": "/locations/australia/",
       "statusCode": 301
     },
     {
-      "source": "/locations/brisbane",
+      "source": "/locations/brisbane{/}?",
       "destination": "/locations/australia/",
       "statusCode": 301
     },
     {
-      "source": "/locations/perth",
+      "source": "/locations/perth{/}?",
       "destination": "/locations/australia/",
       "statusCode": 301
     },
     {
-      "source": "/locations/adelaide",
+      "source": "/locations/adelaide{/}?",
       "destination": "/locations/australia/",
       "statusCode": 301
     },
     {
-      "source": "/locations/toronto",
+      "source": "/locations/toronto{/}?",
       "destination": "/locations/canada/",
       "statusCode": 301
     },
     {
-      "source": "/locations/vancouver",
+      "source": "/locations/vancouver{/}?",
       "destination": "/locations/canada/",
       "statusCode": 301
     },
     {
-      "source": "/locations/calgary",
+      "source": "/locations/calgary{/}?",
       "destination": "/locations/canada/",
       "statusCode": 301
     },
     {
-      "source": "/locations/montreal",
+      "source": "/locations/montreal{/}?",
       "destination": "/locations/canada/",
       "statusCode": 301
     },
     {
-      "source": "/locations/ottawa",
+      "source": "/locations/ottawa{/}?",
       "destination": "/locations/canada/",
       "statusCode": 301
     },
     {
-      "source": "/locations/berlin",
+      "source": "/locations/berlin{/}?",
       "destination": "/locations/germany/",
       "statusCode": 301
     },
     {
-      "source": "/locations/ireland",
+      "source": "/locations/ireland{/}?",
       "destination": "/locations/",
       "statusCode": 301
     },
     {
-      "source": "/locations/new-zealand",
+      "source": "/locations/new-zealand{/}?",
       "destination": "/locations/",
       "statusCode": 301
     },
     {
-      "source": "/locations/france",
+      "source": "/locations/france{/}?",
       "destination": "/locations/",
       "statusCode": 301
     },
     {
-      "source": "/locations/spain",
+      "source": "/locations/spain{/}?",
       "destination": "/locations/",
       "statusCode": 301
     },
     {
-      "source": "/locations/europe",
+      "source": "/locations/europe{/}?",
       "destination": "/locations/",
       "statusCode": 301
     },
     {
-      "source": "/for-agencies/dedicated-ghl-va",
+      "source": "/for-agencies/dedicated-ghl-va{/}?",
       "destination": "/services/ghl-virtual-assistant/",
       "statusCode": 301
     },
     {
-      "source": "/blog/gohighlevel-vs-traditional-crm",
+      "source": "/blog/gohighlevel-vs-traditional-crm{/}?",
       "destination": "/blog/gohighlevel-vs-hubspot/",
       "statusCode": 301
     },
     {
-      "source": "/blogs",
+      "source": "/blogs{/}?",
       "destination": "/blog/",
       "statusCode": 301
     }

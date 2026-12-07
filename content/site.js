@@ -7,11 +7,12 @@ import fs from 'node:fs';
 // Redirect map. vercel.json is the only place redirects are defined. A page
 // merged into another (e.g. /services/ghl-support → /services/ghl-expert/) is
 // read from there: the build skips the old page, folds its best FAQs into the
-// page that stays and rewrites every internal link to the new URL.
+// page that stays and rewrites every internal link to the new URL. Sources end
+// in {/}? so the old URL redirects with or without its trailing slash.
 // ---------------------------------------------------------------------------
 const VERCEL = JSON.parse(fs.readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
 export const REDIRECTS = Object.fromEntries(
-  VERCEL.redirects.filter((r) => !r.has && !r.source.includes(':')).map((r) => [r.source.replace(/\/$/, ''), r.destination])
+  VERCEL.redirects.filter((r) => !r.has && !r.source.includes(':')).map((r) => [r.source.replace(/\{\/\}\?$/, '').replace(/\/$/, ''), r.destination])
 );
 const aliasesFor = (prefix) =>
   Object.fromEntries(
