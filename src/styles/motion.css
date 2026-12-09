@@ -2,8 +2,10 @@
 Motion + scroll reveal
 =========================== */
 
-/* Scroll reveal */
-[data-reveal] {
+/* Scroll reveal. Content is only hidden for the fade-in when JavaScript is
+   running (html.js, set inline in head-links.htm). Without JS, or if the reveal
+   script fails, every section stays visible to people, crawlers and AI agents. */
+html.js [data-reveal] {
   opacity: 0;
   transform: translateY(28px);
   transition:
@@ -12,20 +14,20 @@ Motion + scroll reveal
   transition-delay: var(--reveal-delay, 0ms);
 }
 
-[data-reveal].is-visible {
+html.js [data-reveal].is-visible {
   opacity: 1;
   transform: none;
 }
 
-[data-reveal="left"] {
+html.js [data-reveal="left"] {
   transform: translateX(-32px);
 }
 
-[data-reveal="right"] {
+html.js [data-reveal="right"] {
   transform: translateX(32px);
 }
 
-[data-reveal="scale"] {
+html.js [data-reveal="scale"] {
   transform: scale(0.96);
 }
 

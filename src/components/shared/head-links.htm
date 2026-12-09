@@ -3,6 +3,9 @@ Head links
 ===========================-->
 
 <meta charset="UTF-8" />
+<!-- Hide [data-reveal] sections for the fade-in only when JS runs; if the reveal
+     script hasn't started within 3s, show everything (failsafe for agents). -->
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!document.documentElement.classList.contains('reveal-live'))document.documentElement.classList.remove('js')},3000)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="author" content="Voxilai" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />

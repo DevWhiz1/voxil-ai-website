@@ -1,6 +1,7 @@
 /* Lightweight scroll reveals */
 
 const initReveals = () => {
+  document.documentElement.classList.add('reveal-live');
   const nodes = document.querySelectorAll('[data-reveal]');
   if (!nodes.length) return;
 
