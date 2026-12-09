@@ -2101,3 +2101,10 @@
 .trade-tile__link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
 .trade-tile:focus-within { border-color: #0769b4; box-shadow: 0 0 0 3px rgb(7 105 180 / 0.25); }
 .trade-tile__video { position: relative; z-index: 1; margin-bottom: 1rem; }
+
+/* Home hero video */
+.hero-video .video-facade { border-radius: 1.5rem; box-shadow: 0 30px 80px -30px rgb(7 105 180 / 0.55), 0 2px 6px rgb(12 18 32 / 0.08); }
+.hero-video figcaption { text-align: center; }
+.hero-video .video-badge { display: table; margin-inline: auto; }
+.hero-video .video-embed--short { max-width: 400px; }
+.hero-video .video-play { top: 84%; width: 76px; height: 54px; box-shadow: 0 10px 30px -8px rgb(7 105 180 / 0.6); }

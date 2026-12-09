@@ -303,13 +303,17 @@ export const video = (opts) => {
   // { key } pulls a Voxilai Short from content/videos.js (vertical 9:16).
   const v = opts.key ? { vertical: true, ...VIDEOS[opts.key], ...opts } : opts;
   if (opts.key && !VIDEOS[opts.key]) throw new Error(`Unknown video key: ${opts.key}`);
-  const { id, title, description, uploadDate, duration, transcript, vertical, steps, caption = true } = v;
+  const { id, title, description, uploadDate, duration, transcript, vertical, steps, caption = true, eager = false, hiRes = false, poster } = v;
   if (!id) return { html: '', schema: null };
-  const thumb = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+  const thumb = `https://i.ytimg.com/vi/${id}/${hiRes ? 'maxresdefault' : 'hqdefault'}.jpg`;
+  // poster: our own cover image for the click-to-play facade, e.g.
+  // { src: '/images/videos/x.webp', jpg: '/images/videos/x.jpg', width: 810, height: 1440 }.
+  const cover = poster ? poster.src : thumb;
+  const [cw, ch] = poster ? [poster.width, poster.height] : hiRes ? [1280, 720] : [480, 360];
   const html = `
           <figure class="video-embed${vertical ? ' video-embed--short' : ''}" data-reveal>
             <button type="button" class="video-facade" data-video-id="${esc(id)}" aria-label="Play video: ${esc(plain(title))}">
-              <img src="${thumb}" alt="${esc(plain(title))}" width="480" height="360" loading="lazy" decoding="async" />
+              <img src="${cover}" alt="${esc(plain(title))}" width="${cw}" height="${ch}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />
               <span class="video-play" aria-hidden="true"></span>
             </button>
             ${caption ? `<figcaption class="text-tagline-3 mt-2 text-secondary/60">${opts.key ? '<span class="video-badge">Real build, every step on screen</span>' : ''}${title}</figcaption>` : ''}
@@ -321,7 +325,7 @@ export const video = (opts) => {
     '@type': 'VideoObject',
     name: plain(title),
     description: plain(description ?? title) + (steps?.length ? ` Steps shown: ${steps.map(plain).join('; ')}.` : ''),
-    thumbnailUrl: [thumb],
+    thumbnailUrl: poster ? [`${SITE.url}${poster.jpg ?? poster.src}`, thumb] : [thumb],
     uploadDate,
     ...(duration ? { duration } : {}),
     contentUrl: `https://www.youtube.com/${vertical ? 'shorts/' : 'watch?v='}${id}`,

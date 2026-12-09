@@ -71,6 +71,13 @@ export const homeTrades = () => {
 </section>`;
 };
 
+// Hero video: the complete-system Short (click to play, captions on YouTube).
+export const homeHeroVideo = () => {
+  const v = video({ key: 'complete-system', steps: [], eager: true, hiRes: true, poster: { src: '/images/videos/complete-system-cover.webp', jpg: '/images/videos/complete-system-cover.jpg', width: 810, height: 1440 } });
+  return `${v.html}
+<script type="application/ld+json">${JSON.stringify(v.schema)}</script>`;
+};
+
 export const homeVideos = () => {
   const { html, schemas } = videoGallery(HOME_VIDEOS);
   return `${HEADER_NOTE}

@@ -93,6 +93,25 @@ export const VIDEOS = {
     ],
     href: '/services/ghl-setup/',
   },
+  'complete-system': {
+    id: 'RbzS9NG-Is4',
+    title: 'The Complete Digital System for Home Service Businesses',
+    short: 'One connected system, from first search to five-star review',
+    description:
+      "Are you a home service business that's missing jobs? Voxilai builds and runs one connected system for you: a website that gets calls, Google visibility and ads, a 24/7 AI receptionist, one CRM, automatic follow-up and reviews, past customer campaigns and a monthly report.",
+    uploadDate: '2026-12-09T03:51:57-08:00',
+    duration: 'PT1M28S',
+    steps: [
+      'A website that gets calls',
+      'Google visibility and ads',
+      'A 24/7 AI receptionist',
+      'One CRM for every lead',
+      'Automatic follow-up and review requests',
+      'Past customer campaigns',
+      'A monthly report',
+    ],
+    href: '/',
+  },
 };
 
 // Home page order.
