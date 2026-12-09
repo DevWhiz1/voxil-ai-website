@@ -16,7 +16,7 @@ import baseLocations from '../content/locations.js';
 import moreIntlLocations from '../content/locations-more-intl.js';
 import moreLocations from '../content/locations-more.js';
 import portfolio from '../content/portfolio.js';
-import { AGENCY_PAGES, ALL_LOCATIONS, ALL_SERVICES, INDUSTRIES, LOCATION_GROUPS, POST_ALIASES, REDIRECTS, RESOURCES, SERVICE_ALIASES, SERVICE_GROUPS, SHOW_PLACEHOLDERS, SITE, uniqServices } from '../content/site.js';
+import { AGENCY_PAGES, ALL_LOCATIONS, ALL_SERVICES, INDUSTRIES, LIVE_INDUSTRIES, LOCATION_GROUPS, POST_ALIASES, REDIRECTS, RESOURCES, SERVICE_ALIASES, SERVICE_GROUPS, SHOW_PLACEHOLDERS, SITE, industryUrl, uniqServices } from '../content/site.js';
 import { createHash } from 'node:crypto';
 import { renderAgencyHub, renderAgencyModel } from './templates/agencies.js';
 import { renderCaseStudiesHub, renderCaseStudy } from './templates/case-studies.js';
@@ -25,6 +25,7 @@ import { renderIndustriesHub, renderLocationsHub, renderServicesHub } from './te
 import { PLANS, renderPricing } from './templates/pricing.js';
 import { renderSupport } from './templates/support.js';
 import { PLUMBER_PAGES } from './templates/plumbers.js';
+import { TRADE_PAGES } from './templates/trades.js';
 import { plain } from './lib/ui.js';
 import { VIDEOS } from '../content/videos.js';
 import { footerLinks, footerLocations } from './templates/nav.js';
@@ -145,6 +146,7 @@ write('/services/', renderServicesHub());
 write('/pricing/', renderPricing());
 write('/support/', renderSupport());
 PLUMBER_PAGES.forEach(([url, render]) => write(url, render()));
+TRADE_PAGES.forEach(([url, render]) => write(url, render()));
 for (const s of ALL_SERVICES) {
   if (!services[s.slug]) throw new Error(`No content for service: ${s.slug}`);
   write(`/services/${s.slug}/`, renderService(s.slug, services[s.slug], posts));
@@ -161,6 +163,7 @@ for (const l of ALL_LOCATIONS) {
 resetDir('industries');
 write('/industries/', renderIndustriesHub());
 for (const i of INDUSTRIES) {
+  if (REDIRECTS[`/industries/${i.slug}`]) continue; // merged into a trade hub
   if (!industries[i.slug]) throw new Error(`No content for industry: ${i.slug}`);
   if (industries[i.slug].services) industries[i.slug].services = uniqServices(industries[i.slug].services);
   write(`/industries/${i.slug}/`, renderIndustry(i.slug, industries[i.slug], posts));
@@ -248,14 +251,15 @@ const planLines = PLANS.head.slice(1).map((h, i) => {
 
 const KEY_FACTS = [
   '## Key facts',
-  '- What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.',
+  '- What it is: Voxilai builds complete growth systems for plumbers and home service businesses: every call answered, every lead followed up, every job booked. It is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.',
   '- Founder: Abdul Moeez.',
   `- Website: ${U}/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai`,
   '- Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.',
   `- Trial: every Voxilai service comes with a 14-day trial. Details: ${U}/support/`,
   '- Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.',
   '- Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.',
-  '- Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.',
+  '- Where: remote team serving home service businesses across the United States, starting with Texas. No office in Texas. All prices are in USD.',
+  '- Timeline: packaged systems go live in 10 business days from the onboarding form. Larger custom builds take two to four weeks.',
   `- Pricing: AI receptionist plans start at a $200 setup fee and $97 per month (USD). Custom builds get a fixed quote before work starts. White label partner pricing is shared on a call. Full pricing: ${U}/pricing/`,
   '',
   '## Best page for common questions',
@@ -305,7 +309,7 @@ const llms = [
   ...LIVE_AGENCY_PAGES.map((a) => `- [${a.name}](${U}/for-agencies/${a.slug}/): ${a.short}`),
   '',
   '## Industries',
-  ...INDUSTRIES.map((i) => `- [${i.name}](${U}/industries/${i.slug}/)`),
+  ...INDUSTRIES.map((i) => `- [${i.name}](${U}${industryUrl(i.slug)})`),
   '',
   '## Locations',
   ...LOCATION_GROUPS.flatMap((g) => g.locations.map((l) => `- [${l.name}](${U}/locations/${l.slug}/) (${g.title})`)),
@@ -339,7 +343,7 @@ const llmsFull = [
   section('White label for agencies', `${U}/for-agencies/`, agencyHub),
   ...LIVE_AGENCY_PAGES.map((a) => section(`White label: ${a.name}`, `${U}/for-agencies/${a.slug}/`, agencyModels[a.slug] ?? {})),
   ...ALL_SERVICES.map((sv) => section(`Service: ${sv.name}`, `${U}/services/${sv.slug}/`, services[sv.slug] ?? {})),
-  ...INDUSTRIES.map((i) => section(`Industry: ${i.name}`, `${U}/industries/${i.slug}/`, industries[i.slug] ?? {})),
+  ...LIVE_INDUSTRIES.map((i) => section(`Industry: ${i.name}`, `${U}/industries/${i.slug}/`, industries[i.slug] ?? {})),
 ].join('\n');
 fs.writeFileSync(path.join(ROOT, 'public/llms-full.txt'), llmsFull);
 fs.writeFileSync(path.join(ROOT, 'public/llms.txt'), llms);

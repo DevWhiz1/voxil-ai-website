@@ -38,6 +38,9 @@ export const footerLinks = () => `${HEADER_NOTE}
   ${footCol('Resources', [...FOOTER_RESOURCES.map(([s, l]) => footLink(resourceUrl(s), l)), footLink('/blog/', 'Blog'), footLink('/resources/', 'All free tools')])}
   ${footCol('Company', [
     footLink('/plumbers/', 'For plumbers'),
+    footLink('/hvac/', 'For HVAC contractors'),
+    footLink('/electricians/', 'For electricians'),
+    footLink('/roofers/', 'For roofers'),
     footLink('/about.html', 'About us'),
     footLink('/for-agencies/', 'White label'),
     footLink('/portfolio/', 'Portfolio'),

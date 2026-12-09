@@ -25,7 +25,7 @@ export const PLANS = {
       'Everything in Starter, plus quote follow-ups (day 1, 3 and 7), review requests, Facebook and Instagram message replies, and a weekly report',
       'Everything in Never-Miss-A-Job, plus an AI that answers calls, asks the key questions and books the job',
     ],
-    ['Live in', '7 days', '7 days', '10 days'],
+    ['Live in', '10 business days', '10 business days', '10 business days'],
   ],
 };
 
@@ -36,7 +36,7 @@ export const renderPricing = () => {
     { name: 'Pricing', url: path },
   ];
   const title = 'AI Receptionist Pricing: Setup, Monthly & Per-Minute Costs';
-  const description = 'See exactly what an AI receptionist costs: setup fee, monthly fee and per-minute voice pricing. Live in 7 days with a 30-day guarantee.';
+  const description = 'See exactly what an AI receptionist costs: setup fee, monthly fee and per-minute voice pricing. Live in 10 business days with a 30-day guarantee.';
 
   const faqs = [
     { q: 'How much does an AI receptionist cost?', a: 'Plans start at a $200 setup fee and $97 per month. Never-Miss-A-Job is $497 setup and $197 per month for trades, or $697 setup and $297 per month for dental clinics. The AI Voice Receptionist is $697 setup, $297 per month, plus $0.40 per minute of calls the AI answers. All prices are in USD.' },
@@ -52,13 +52,13 @@ export const renderPricing = () => {
       crumbs,
       eyebrowText: 'Pricing',
       h1: 'Simple pricing for an AI receptionist that <span class="text-gradient-teal">never misses a lead</span>.',
-      lead: 'One setup fee and one monthly price. Live in 7 days. If it isn’t, we keep working free until it is.<span class="mt-3 block text-tagline-2 font-semibold text-secondary">No missed call. No lost job.</span>',
+      lead: 'One setup fee and one monthly price. Live in 10 business days. If it isn’t, we keep working free until it is.<span class="mt-3 block text-tagline-2 font-semibold text-secondary">No missed call. No lost job.</span>',
       answer: '<strong>AI receptionist pricing</strong> starts at a <strong>$200 setup fee and $97 per month</strong>. Our most popular plan is $497 setup and $197 per month for trades. The AI Voice Receptionist is $697 setup, $297 per month, plus $0.40 per minute of calls the AI answers.',
       answerLabel: 'Quick answer',
       facts: [
         { label: 'From', value: '$97 per month' },
         { label: 'Setup', value: 'From $200' },
-        { label: 'Live in', value: '7 days' },
+        { label: 'Live in', value: '10 business days' },
         { label: 'Guarantee', value: '30 days' },
       ],
       primary: 'Get a free missed-lead audit',
@@ -136,7 +136,7 @@ export const renderPricing = () => {
       <div class="main-container relative z-10">
         <div data-reveal class="pricing-guarantee mx-auto max-w-3xl">
           <p class="text-tagline-3 font-semibold tracking-[0.12em] text-primary-700 uppercase">Our guarantee</p>
-          <p class="text-heading-6 mt-3 font-semibold text-secondary">Live in 7 days from receiving your onboarding form, or we keep working free until it is. If we don’t capture extra leads in your first 30 days, you don’t pay for month two.</p>
+          <p class="text-heading-6 mt-3 font-semibold text-secondary">Live in 10 business days from receiving your onboarding form, or we keep working free until it is. If we don’t capture extra leads in your first 30 days, you don’t pay for month two.</p>
           <p class="text-tagline-2 mt-4 text-secondary/75"><strong>Want to test it first?</strong> Every Voxilai service comes with a <a href="/support/#trial">14-day trial</a>.</p>
           <p class="text-tagline-2 mt-4 text-secondary/75"><strong>What counts as a captured lead:</strong> a missed caller or message that replied and moved toward a booking.</p>
         </div>
@@ -146,13 +146,13 @@ export const renderPricing = () => {
     <section class="section-base section-pad section-seam" id="how-it-works">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-3xl">
-          ${sectionHead({ eyebrowText: 'How it works', title: 'From sign-up to live in 7 days' })}
+          ${sectionHead({ eyebrowText: 'How it works', title: 'From sign-up to live in 10 business days' })}
           <ol class="pricing-timeline">
             <li><span>Day 1</span>You fill in a short onboarding form (10 minutes of your time).</li>
-            <li><span>Days 2 to 4</span>We build and brand everything.</li>
-            <li><span>Day 5</span>Full test and demo.</li>
-            <li><span>Day 7</span>You’re live.</li>
-            <li><span>Days 8 to 30</span>We monitor, adjust and send you a weekly report.</li>
+            <li><span>Days 2 to 7</span>We build and brand everything.</li>
+            <li><span>Days 8 to 9</span>Full test and demo.</li>
+            <li><span>Day 10</span>You’re live.</li>
+            <li><span>First 30 days</span>We monitor, adjust and send you a weekly report.</li>
           </ol>
         </div>
       </div>

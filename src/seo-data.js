@@ -1,8 +1,8 @@
 export const seoData = {
   index: {
-    title: 'Voxilai | AI Automation Agency for Texas Home Services',
+    title: 'Voxilai: Growth Systems for Plumbers & Home Services',
     description:
-      'Complete growth systems for Texas home service businesses: websites, local search, AI receptionist, chatbots and CRM follow-up. 14-day trial on every service.',
+      'Websites, local search, an AI receptionist and CRM follow-up that answer every call and book every job. From $97/mo with a 14-day trial.',
   },
   about: {
     title: 'About Voxilai | Meet Abdul Moeez & the Team',

@@ -53,7 +53,7 @@ const ROI_PRESETS = [
   { key: 'home-services', label: 'Home services / HVAC / roofing', v: { appointments: 12, close: 45, value: 900, hours: 12, hourly: 25, monthly: 500, setup: 3500 } },
   { key: 'medical', label: 'Medical or dental clinic', v: { appointments: 20, close: 80, value: 350, hours: 15, hourly: 22, monthly: 600, setup: 4000 } },
   { key: 'real-estate', label: 'Real estate team', v: { appointments: 3, close: 15, value: 8000, hours: 10, hourly: 35, monthly: 600, setup: 4000 } },
-  { key: 'fitness', label: 'Gym or fitness studio', v: { appointments: 25, close: 40, value: 700, hours: 8, hourly: 20, monthly: 400, setup: 2500 } },
+  { key: 'fitness', label: 'Gym or fitness studio', v: { appointments: 25, close: 40, value: 700, hours: 8, hourly: 20, monthly: 400, setup: 3000 } },
   { key: 'legal', label: 'Law firm', v: { appointments: 6, close: 30, value: 4000, hours: 10, hourly: 40, monthly: 700, setup: 4500 } },
   { key: 'insurance', label: 'Insurance agency', v: { appointments: 15, close: 35, value: 1200, hours: 12, hourly: 25, monthly: 500, setup: 3500 } },
 ];

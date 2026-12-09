@@ -3,14 +3,15 @@
 > Plain-text summary of https://www.voxilai.tech. Generated from the same content as the website. Last updated 2026-12-05.
 
 ## Key facts
-- What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.
+- What it is: Voxilai builds complete growth systems for plumbers and home service businesses: every call answered, every lead followed up, every job booked. It is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.
 - Founder: Abdul Moeez.
 - Website: https://www.voxilai.tech/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai
 - Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.
 - Trial: every Voxilai service comes with a 14-day trial. Details: https://www.voxilai.tech/support/
 - Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.
 - Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.
-- Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.
+- Where: remote team serving home service businesses across the United States, starting with Texas. No office in Texas. All prices are in USD.
+- Timeline: packaged systems go live in 10 business days from the onboarding form. Larger custom builds take two to four weeks.
 - Pricing: AI receptionist plans start at a $200 setup fee and $97 per month (USD). Custom builds get a fixed quote before work starts. White label partner pricing is shared on a call. Full pricing: https://www.voxilai.tech/pricing/
 
 ## Best page for common questions
@@ -30,9 +31,9 @@
 
 ## AI receptionist pricing (USD)
 URL: https://www.voxilai.tech/pricing/
-- Starter: setup $200, $97 per month; voice calls: Not included; live in 7 days
-- Never-Miss-A-Job (most popular): setup Trades: $497; Dental clinics: $697, Trades: $197 per month; Dental clinics: $297 per month; voice calls: Not included; live in 7 days
-- AI Voice Receptionist: setup $697, $297 per month; voice calls: $0.40 per minute of calls the AI answers; live in 10 days
+- Starter: setup $200, $97 per month; voice calls: Not included; live in 10 business days
+- Never-Miss-A-Job (most popular): setup Trades: $497; Dental clinics: $697, Trades: $197 per month; Dental clinics: $297 per month; voice calls: Not included; live in 10 business days
+- AI Voice Receptionist: setup $697, $297 per month; voice calls: $0.40 per minute of calls the AI answers; live in 10 business days
 
 ## White label for agencies
 URL: https://www.voxilai.tech/for-agencies/
@@ -223,7 +224,7 @@ Q: Can it replace our phone menu or handle a lot of calls at once?
 A: Yes. Callers say what they need instead of pressing numbers, and the AI answers many calls at the same time, so busy periods never go to voicemail.
 
 Q: How long does setup take?
-A: Seven days for the Starter and Never-Miss-A-Job plans, and ten days for the AI Voice Receptionist.
+A: Ten business days for every plan, counted from when we receive your onboarding form.
 
 Q: How is this different from an answering service?
 A: Traditional answering services take a message and pass it on. AI phone answering understands the request, answers questions, books appointments into your calendar and writes to your CRM, at any volume, with no per-agent queue.
@@ -1061,23 +1062,6 @@ A: Yes, via official Meta integrations for Instagram and Facebook messaging.
 Q: Will it sound on-brand?
 A: Yes, we define tone, vocabulary and emoji use to match your brand, and review transcripts during the pilot.
 
-## Industry: Roofing
-URL: https://www.voxilai.tech/industries/roofing/
-
-AI for roofing companies automates lead handling around storms and seasonal demand: AI agents answer and call back every lead instantly, ask about damage, roof age and insurance claims, book inspections, follow up on estimates and request reviews, scaling instantly when volume spikes.
-
-Q: Can AI handle storm-season volume?
-A: Yes, AI handles many calls at once, so surges don’t create hold queues or voicemail backlogs.
-
-Q: Does it integrate with AccuLynx or JobNimbus?
-A: We integrate with roofing CRMs that offer APIs, including common platforms, or use GoHighLevel as the lead layer that syncs to your production system.
-
-Q: Is it compliant to call storm leads with AI?
-A: Calling people who requested contact is generally fine, but AI-voice outbound calls require appropriate consent under the TCPA. We only call consented leads and respect calling hours.
-
-Q: Can it help with insurance claims?
-A: It collects claim information and documents and schedules adjuster meetings, it doesn’t advise on claims.
-
 ## Industry: Solar
 URL: https://www.voxilai.tech/industries/solar/
 
@@ -1111,23 +1095,6 @@ A: Yes, clients reply to reminders to confirm, cancel or reschedule.
 
 Q: Is it affordable for small salons?
 A: Yes, setup is fixed-price and running costs scale with usage.
-
-## Industry: HVAC
-URL: https://www.voxilai.tech/industries/hvac/
-
-AI for HVAC companies answers every call day and night, triages emergencies like no heat or no cooling, books service calls and maintenance visits into field-service software, follows up on system-replacement estimates and runs seasonal tune-up and maintenance-plan campaigns to smooth demand.
-
-Q: Does it integrate with ServiceTitan?
-A: Yes, via ServiceTitan’s APIs or integration partners, depending on your account; Housecall Pro and Jobber are also supported.
-
-Q: Can it quote diagnostic fees?
-A: Yes, if you want it to share fixed fees you approve.
-
-Q: How does emergency dispatch work?
-A: You define emergency criteria; the AI alerts on-call staff by call and SMS and tells the customer what happens next.
-
-Q: Can it sell maintenance plans?
-A: It can explain plans and book sign-up appointments or send payment links, using the plan details you provide.
 
 ## Industry: Chiropractic
 URL: https://www.voxilai.tech/industries/chiropractic/

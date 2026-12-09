@@ -212,7 +212,9 @@ export const INDUSTRIES = [
   { slug: 'hvac', name: 'HVAC', icon: 'bolt', accent: '#38bdf8' },
   { slug: 'chiropractic', name: 'Chiropractic', icon: 'user', accent: '#6bb3ec' },
 ];
-export const industryUrl = (slug) => `/industries/${slug}/`;
+// Industries merged into a trade hub (vercel.json) link straight to the hub.
+export const industryUrl = (slug) => REDIRECTS[`/industries/${slug}`] ?? `/industries/${slug}/`;
+export const LIVE_INDUSTRIES = INDUSTRIES.filter((i) => !REDIRECTS[`/industries/${i.slug}`]);
 
 // ---------------------------------------------------------------------------
 // Free resources

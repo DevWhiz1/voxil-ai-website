@@ -194,7 +194,7 @@ export default {
       { icon: 'wrench', title: 'HVAC: no-heat emergency', desc: 'A homeowner calls at night with no heat. The AI checks the address, flags it urgent and passes it straight to the on-call tech.' },
       { icon: 'home', title: 'Real estate: showing request', desc: 'A buyer asks about a listing, answers two qualifying questions and books a showing with the right agent.' },
     ],
-    stepsTitle: 'Live in <span class="text-gradient-warm">7 to 10 days</span>',
+    stepsTitle: 'Live in <span class="text-gradient-warm">10 business days</span>',
     stepsLead: 'You spend about an hour with us. We do the rest.',
     steps: [
       { title: 'Day 1: Map your calls', desc: 'On a short call we learn what callers ask, which calls must reach you, and how you like to book.' },
@@ -290,7 +290,7 @@ export default {
       { q: 'Can I keep my current number?', a: 'Yes. You forward calls to the AI all the time, after hours only, or when you don’t answer, so nothing changes for callers.' },
       { q: 'What happens with emergencies?', a: 'We agree with you what counts as urgent. Those calls go straight to your phone or on-call person, and the caller is told what happens next.' },
       { q: 'Can it replace our phone menu or handle a lot of calls at once?', a: 'Yes. Callers say what they need instead of pressing numbers, and the AI answers many calls at the same time, so busy periods never go to voicemail.' },
-      { q: 'How long does setup take?', a: 'Seven days for the Starter and Never-Miss-A-Job plans, and ten days for the AI Voice Receptionist.' },
+      { q: 'How long does setup take?', a: 'Ten business days for every plan, counted from when we receive your onboarding form.' },
     ],
     related: ['ai-appointment-booking', 'ai-follow-up-system', 'ai-voice-agents', 'multilingual-voice-agents'],
   },

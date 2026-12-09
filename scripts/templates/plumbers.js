@@ -46,7 +46,7 @@ const serviceSchema = ({ path, name, description, areaServed }) => ({
 
 // Shared blocks ------------------------------------------------------------
 
-const PRICE_ROWS = {
+export const PRICE_ROWS = {
   head: ['', 'Never-Miss-A-Job (trades)', 'AI Voice Receptionist'],
   rows: [
     ['Setup (one time)', '$497', '$697'],
@@ -231,7 +231,7 @@ export const renderPlumbersAnswering = () => {
     { q: 'What is an AI answering service for plumbers?', a: 'It is an AI receptionist that answers your business phone in a natural voice, day and night. It answers common questions, books jobs into your calendar, sends emergencies to your on-call plumber and texts back anyone it misses.' },
     { q: 'How is it different from a live answering service?', a: 'A live answering service takes a message and charges per minute or per call. The AI answers every call at once, books the job itself, follows up by text, and costs a flat monthly fee plus $0.40 per minute of calls it answers.' },
     ...objectionFaqs.filter((f) => !f.q.startsWith('How much')),
-    { q: 'How long does setup take?', a: 'The AI Voice Receptionist is live in about 10 days. You spend about an hour with us; we write the greeting and answers, connect your calendar and test it on real calls.' },
+    { q: 'How long does setup take?', a: 'The AI Voice Receptionist is live in 10 business days. You spend about an hour with us; we write the greeting and answers, connect your calendar and test it on real calls.' },
   ];
 
   const body = `
@@ -243,7 +243,7 @@ export const renderPlumbersAnswering = () => {
       answer: 'An <strong>AI answering service for plumbers</strong> answers every call 24/7 in a natural voice, asks the right questions, books the job, sends urgent leaks to your on-call phone and texts back missed callers. Voxilai\'s AI Voice Receptionist is $697 setup and $297 per month plus $0.40 per minute, with a 14-day trial.',
       facts: [
         { label: 'Answers', value: '24/7' },
-        { label: 'Live in', value: '10 days' },
+        { label: 'Live in', value: '10 business days' },
         { label: 'Trial', value: '14 days' },
       ],
       primary: 'Start your 14-day trial',
@@ -274,7 +274,7 @@ export const renderPlumbersAnswering = () => {
 
     <section class="section-soft section-pad section-seam" id="how-it-works">
       <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'Setup', title: 'Live in about 10 days', lead: 'You spend about an hour with us. We do the rest.' })}
+        ${sectionHead({ eyebrowText: 'Setup', title: 'Live in 10 business days', lead: 'You spend about an hour with us. We do the rest.' })}
         ${stepsBlock({
           steps: [
             { title: 'Map your calls', desc: 'What callers ask, which calls must reach you right away, and how you like to book.' },

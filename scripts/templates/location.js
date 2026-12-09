@@ -183,6 +183,9 @@ export const renderLocation = (slug, l) => {
     description: l.description,
     body,
     schema: [webPageSchema({ path, title, description: l.description }), serviceSchema, breadcrumbSchema(crumbs), faqSchema(faqs)],
+    // Focus is the US (Texas first). Other country pages stay live for existing
+    // visitors but drop out of search; 301 them once Google has deindexed them.
+    robots: slug === 'united-states' ? undefined : 'noindex, follow',
   });
 };
 

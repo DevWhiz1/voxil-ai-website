@@ -831,7 +831,7 @@ export default {
       { q: 'Do you charge in Pakistani rupees?', a: 'No. All our plans are priced in US dollars, and the same prices apply in every country. Full details are on our pricing page.' },
       { q: 'Can you work with my business remotely from anywhere in Pakistan?', a: 'Yes. Setup, training and support happen over video calls and WhatsApp during Pakistan business hours, so location within Pakistan does not matter.' },
       { q: 'Do you build WhatsApp chatbots for schools and academies in Pakistan?', a: 'Yes. A chatbot can answer admission, fee and timing questions in Urdu or English, share the prospectus and book campus visits or callbacks with your admissions team.' },
-      { q: 'How long does it take to go live?', a: 'Most of our plans are live in 7 days, and the AI Voice Receptionist in 10 days, once we have your information and access.' },
+      { q: 'How long does it take to go live?', a: 'Every plan is live in 10 business days once we have your information and access.' },
     ],
     deepDive: [
       {
