@@ -1,0 +1,1 @@
+call_id,company_ref (internal only; never published),area,license_listed_on_site (yes/no),call_date,call_time_central,day_of_week,outcome (person/answering_service/ai/voicemail/no_answer/disconnected),seconds_to_answer,text_back_within_5_min (yes/no),callback_or_text_within_24h (yes/no),notes

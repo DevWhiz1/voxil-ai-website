@@ -93,6 +93,11 @@
       "statusCode": 301
     },
     {
+      "source": "/plumbers/ai-answering-service{/}?",
+      "destination": "/plumbers/ai-receptionist/",
+      "statusCode": 301
+    },
+    {
       "source": "/industries/hvac{/}?",
       "destination": "/hvac/",
       "statusCode": 301

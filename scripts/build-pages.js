@@ -26,6 +26,7 @@ import { PLANS, renderPricing } from './templates/pricing.js';
 import { renderSupport } from './templates/support.js';
 import { PLUMBER_PAGES } from './templates/plumbers.js';
 import { TRADE_PAGES } from './templates/trades.js';
+import { GROWTH_PAGES } from './templates/growth.js';
 import { plain } from './lib/ui.js';
 import { VIDEOS } from '../content/videos.js';
 import { footerLinks, footerLocations } from './templates/nav.js';
@@ -147,6 +148,7 @@ write('/pricing/', renderPricing());
 write('/support/', renderSupport());
 PLUMBER_PAGES.forEach(([url, render]) => write(url, render()));
 TRADE_PAGES.forEach(([url, render]) => write(url, render()));
+GROWTH_PAGES.forEach(([url, render]) => write(url, render()));
 for (const s of ALL_SERVICES) {
   if (!services[s.slug]) throw new Error(`No content for service: ${s.slug}`);
   write(`/services/${s.slug}/`, renderService(s.slug, services[s.slug], posts));
@@ -291,7 +293,14 @@ const llms = [
   `- [Home](${U}/): Overview of Voxilai services and approach`,
   `- [Pricing](${U}/pricing/): AI receptionist plans and prices in USD`,
   `- [Plumbers](${U}/plumbers/): booked-job systems for plumbing businesses (website, local search, AI answering, chat, follow-up)`,
-  `- [AI answering service for plumbers](${U}/plumbers/ai-answering-service/)`,
+  `- [AI receptionist for plumbers](${U}/plumbers/ai-receptionist/)`,
+  `- [Missed call text back for plumbers](${U}/plumbers/missed-call-text-back/)`,
+  `- [Plumber websites](${U}/plumbers/websites/) · [Local SEO for plumbers](${U}/plumbers/local-seo/) · [Google Ads & LSA for plumbers](${U}/plumbers/google-ads-lsa/)`,
+  `- [CRM & follow-up for plumbers](${U}/plumbers/crm-follow-up/) · [Reviews & reactivation for plumbers](${U}/plumbers/reviews-reactivation/)`,
+  `- [HVAC](${U}/hvac/) · [Electricians](${U}/electricians/) · [Roofers](${U}/roofers/)`,
+  `- [Integrations](${U}/integrations/): Jobber, Housecall Pro, ServiceTitan, GoHighLevel`,
+  `- [Comparisons](${U}/compare/): Scorpion alternatives, answering service vs AI receptionist, AI receptionist tools for plumbers`,
+  `- [Free missed-call & visibility audit](${U}/free-audit/) · [AI receptionist demo](${U}/demo/)`,
   `- [Missed call calculator for plumbers](${U}/plumbers/missed-call-calculator/)`,
   `- [Houston plumbers](${U}/plumbers/houston/): Houston, Katy, Cypress, Fulshear, The Woodlands, Sugar Land`,
   `- [Support and 14-day free trial](${U}/support/): every Voxilai service has a 14-day free trial; how to reach support`,

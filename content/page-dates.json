@@ -19,6 +19,26 @@
     "date": "2026-12-05",
     "hash": "ca513431c378fca1"
   },
+  "/compare/": {
+    "date": "2026-12-09",
+    "hash": "38b501c518fe10a3"
+  },
+  "/compare/ai-receptionist-tools-for-plumbers/": {
+    "date": "2026-12-09",
+    "hash": "121d18aa8d2f346b"
+  },
+  "/compare/answering-service-vs-ai-receptionist/": {
+    "date": "2026-12-09",
+    "hash": "ead9c228c888e2d9"
+  },
+  "/compare/scorpion-alternatives/": {
+    "date": "2026-12-09",
+    "hash": "e36ac9e24776bdfa"
+  },
+  "/demo/": {
+    "date": "2026-12-09",
+    "hash": "5d5305f6f49e6db8"
+  },
   "/electricians/": {
     "date": "2026-12-09",
     "hash": "833c0a30d2e152fe"
@@ -42,6 +62,10 @@
   "/for-agencies/white-label-support-desk/": {
     "date": "2026-12-07",
     "hash": "6cedfa098054a96f"
+  },
+  "/free-audit/": {
+    "date": "2026-12-09",
+    "hash": "c2ba386a67aedef3"
   },
   "/hvac/": {
     "date": "2026-12-09",
@@ -91,6 +115,26 @@
     "date": "2026-12-09",
     "hash": "f65d1fc80ec3a19a"
   },
+  "/integrations/": {
+    "date": "2026-12-09",
+    "hash": "39034d08610676bf"
+  },
+  "/integrations/gohighlevel/": {
+    "date": "2026-12-09",
+    "hash": "32aeea48d4316b05"
+  },
+  "/integrations/housecall-pro/": {
+    "date": "2026-12-09",
+    "hash": "3adf3772c5a651cc"
+  },
+  "/integrations/jobber/": {
+    "date": "2026-12-09",
+    "hash": "782745f6e69340c5"
+  },
+  "/integrations/servicetitan/": {
+    "date": "2026-12-09",
+    "hash": "6c04a9a80513e1e7"
+  },
   "/locations/": {
     "date": "2026-12-05",
     "hash": "937697ed20bbc802"
@@ -129,19 +173,43 @@
   },
   "/plumbers/": {
     "date": "2026-12-09",
-    "hash": "89ef91f6687e5c98"
+    "hash": "b9950afd219ebbb8"
   },
-  "/plumbers/ai-answering-service/": {
+  "/plumbers/ai-receptionist/": {
     "date": "2026-12-09",
-    "hash": "5105dd5e4619571c"
+    "hash": "ac424e07b6fdbd54"
+  },
+  "/plumbers/crm-follow-up/": {
+    "date": "2026-12-09",
+    "hash": "e78f093b0f28f98f"
+  },
+  "/plumbers/google-ads-lsa/": {
+    "date": "2026-12-09",
+    "hash": "94904ba6fdf33407"
   },
   "/plumbers/houston/": {
     "date": "2026-12-09",
-    "hash": "47f134a5fd2da9a2"
+    "hash": "e0bc44525511e542"
+  },
+  "/plumbers/local-seo/": {
+    "date": "2026-12-09",
+    "hash": "34a6ea8a82b512b5"
   },
   "/plumbers/missed-call-calculator/": {
     "date": "2026-12-09",
-    "hash": "e12300283d1d14b7"
+    "hash": "a914df0991fcfa18"
+  },
+  "/plumbers/missed-call-text-back/": {
+    "date": "2026-12-09",
+    "hash": "39756524bba931f1"
+  },
+  "/plumbers/reviews-reactivation/": {
+    "date": "2026-12-09",
+    "hash": "b44299403b562670"
+  },
+  "/plumbers/websites/": {
+    "date": "2026-12-09",
+    "hash": "30e0a2bf1d6f892b"
   },
   "/portfolio/": {
     "date": "2026-12-05",
@@ -150,6 +218,10 @@
   "/pricing/": {
     "date": "2026-12-09",
     "hash": "df396f7c0e45d34b"
+  },
+  "/research/houston-after-hours-call-study/": {
+    "date": "2026-12-09",
+    "hash": "7804e36cf9ced8d8"
   },
   "/resources/": {
     "date": "2026-12-05",

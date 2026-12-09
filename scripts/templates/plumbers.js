@@ -13,7 +13,7 @@ import { calcField, simpleHero } from './resources.js';
 const BASE = '/plumbers/';
 const URLS = {
   hub: BASE,
-  answering: `${BASE}ai-answering-service/`,
+  answering: `${BASE}ai-receptionist/`,
   calculator: `${BASE}missed-call-calculator/`,
   houston: `${BASE}houston/`,
 };
@@ -114,7 +114,7 @@ const objectionFaqs = [
 export const renderPlumbersHub = () => {
   const path = URLS.hub;
   const crumbs = crumbsFor();
-  const title = 'Booked-Job Systems for Plumbers in Texas | Voxilai';
+  const title = 'Plumbing Marketing Agency for Texas Plumbers | Voxilai';
   const description = 'Complete systems for plumbing businesses: website, local search, AI answering, chat and follow-up that turn searches and calls into booked jobs. 14-day free trial.';
   const vids = videoGallery(['missed-call-text-back', 'ai-receptionist-ghl', 'google-reviews-autopilot'], { self: path });
 
@@ -122,7 +122,7 @@ export const renderPlumbersHub = () => {
     ${hero({
       crumbs,
       eyebrowText: 'For plumbing businesses',
-      h1: 'Booked-job systems <span class="text-gradient-teal">for plumbers</span>',
+      h1: 'The complete growth system <span class="text-gradient-teal">for plumbing companies</span>',
       lead: 'We build the complete system that turns searches and calls into booked plumbing jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call and message, and follow-up that books the quote.',
       answer: 'A <strong>booked-job system for plumbers</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent leaks go straight to your on-call plumber, and quotes and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
       facts: [
@@ -151,13 +151,15 @@ export const renderPlumbersHub = () => {
     <section class="section-soft section-pad section-seam" id="system">
       <div class="main-container relative z-10">
         ${sectionHead({ eyebrowText: 'The system', title: 'Everything a plumbing business needs to win its area', lead: 'Each part works on its own. Together they make sure nobody who finds you slips away.' })}
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          ${linkCard({ href: '/services/seo-paid-ads/', title: 'Get found', desc: 'Google Business Profile, service area pages and reviews so you show up in Google Maps and AI answers.', icon: 'pin', cta: 'Local search' })}
-          ${linkCard({ href: '/services/website-design/', title: 'Get chosen', desc: 'A fast, mobile website with your services, areas, reviews and a call button on every page.', icon: 'desktop', cta: 'Websites' })}
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          ${linkCard({ href: '/plumbers/local-seo/', title: 'Get found', desc: 'Google Business Profile, service area pages and reviews so you show up in Google Maps and AI answers.', icon: 'pin', cta: 'Local search' })}
+          ${linkCard({ href: '/plumbers/websites/', title: 'Get chosen', desc: 'A fast, mobile website with your services, areas, reviews and a call button on every page.', icon: 'desktop', cta: 'Websites' })}
           ${linkCard({ href: URLS.answering, title: 'Every call answered', desc: 'An AI receptionist that answers day and night, books the job and sends emergencies to your on-call phone.', icon: 'phone', cta: 'AI answering service' })}
           ${linkCard({ href: '/services/ai-chatbot-developer/', title: 'Every message answered', desc: 'Website chat, texts and Facebook messages answered in seconds and booked into your calendar.', icon: 'chat', cta: 'Chat and text' })}
-          ${linkCard({ href: '/services/ghl-setup/', title: 'Every quote followed up', desc: 'Every lead saved in one place, with reminders on day 1, 3 and 7 until the quote is booked.', icon: 'refresh', cta: 'CRM and follow-up' })}
-          ${linkCard({ href: '/industries/home-services/', title: 'More reviews', desc: 'Every finished job gets a friendly Google review request, which helps you rank higher.', icon: 'star', cta: 'Reviews on autopilot' })}
+          ${linkCard({ href: '/plumbers/crm-follow-up/', title: 'Every quote followed up', desc: 'Every lead saved in one place, with reminders on day 1, 3 and 7 until the quote is booked.', icon: 'refresh', cta: 'CRM and follow-up' })}
+          ${linkCard({ href: '/plumbers/missed-call-text-back/', title: 'Every missed call texted back', desc: 'Anyone whose call you miss gets a friendly text from your business right away.', icon: 'chat', cta: 'Missed-call text-back' })}
+          ${linkCard({ href: '/plumbers/google-ads-lsa/', title: 'Paid leads that pay off', desc: 'Local Services Ads and Google Search ads, with every paid lead answered.', icon: 'megaphone', cta: 'Google Ads & LSA' })}
+          ${linkCard({ href: '/plumbers/reviews-reactivation/', title: 'More reviews', desc: 'Every finished job gets a friendly Google review request, which helps you rank higher.', icon: 'star', cta: 'Reviews on autopilot' })}
         </div>
       </div>
     </section>
@@ -223,7 +225,7 @@ export const renderPlumbersHub = () => {
 export const renderPlumbersAnswering = () => {
   const path = URLS.answering;
   const crumbs = crumbsFor('AI answering service', path);
-  const title = 'AI Answering Service for Plumbers | 24/7 | Voxilai';
+  const title = 'AI Receptionist for Plumbers: 24/7, Books Jobs | Voxilai';
   const description = 'An AI answering service for plumbing businesses: answers every call 24/7, books jobs, sends emergencies to your on-call plumber and texts back missed calls.';
   const vid = video({ key: 'ai-receptionist-ghl' });
 
@@ -238,7 +240,7 @@ export const renderPlumbersAnswering = () => {
     ${hero({
       crumbs,
       eyebrowText: 'AI answering service',
-      h1: 'An AI answering service that <span class="text-gradient-teal">books plumbing jobs</span>',
+      h1: 'An AI receptionist built <span class="text-gradient-teal">for plumbing calls</span>',
       lead: 'Every call answered right away, day and night. Emergencies go straight to your on-call plumber, routine jobs get booked into your calendar, and anyone who hangs up gets a text back.',
       answer: 'An <strong>AI answering service for plumbers</strong> answers every call 24/7 in a natural voice, asks the right questions, books the job, sends urgent leaks to your on-call phone and texts back missed callers. Voxilai\'s AI Front Desk is $497 setup and $297 per month plus $0.40 per minute, with a 14-day free trial.',
       facts: [
