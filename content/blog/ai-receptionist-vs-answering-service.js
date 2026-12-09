@@ -67,9 +67,8 @@ ${table(
 ${table(
   ['Option', 'Setup', 'Monthly', 'Per call or minute', 'What it covers'],
   [
-    ['Voxilai Starter', '$200', '$97 per month', 'No voice minutes', 'Missed-call text-back, booking link, appointment reminders (no voice answering)'],
-    ['Voxilai Never-Miss-A-Job (trades)', '$497', '$197 per month', 'No voice minutes', 'Starter plus quote follow-ups, review requests, Facebook and Instagram replies (no voice answering)'],
-    ['Voxilai AI Voice Receptionist', '$697', '$297 per month', '$0.40 per minute the AI is on a call', 'An AI that answers calls, asks the key questions and books the job'],
+    ['Voxilai Missed-Call Rescue', '$200', '$97 per month', 'No voice minutes', 'Missed-call text-back, Google review requests and a monthly report (no voice answering)'],
+    ['Voxilai AI Front Desk', '$497', '$297 per month', '$0.40 per minute the AI is on a call', 'An AI that answers calls 24/7, asks the key questions and books the job'],
     ['Live answering service: per-minute plan', 'Varies', 'Often a plan fee', 'Charged per minute of agent time', 'Human agents answer and take messages; booking and extras may cost more'],
     ['Live answering service: per-call plan', 'Varies', 'Often a plan fee', 'Charged per call answered', 'Predictable for short calls; long calls cost the same as short ones'],
     ['Live answering service: monthly minimum', 'Varies', 'A set bundle of minutes or calls', 'Overage rate above the bundle', 'You pay the minimum even in quiet months'],
@@ -77,7 +76,7 @@ ${table(
   'AI virtual receptionist vs live answering service: Voxilai prices (USD) and common answering service pricing models'
 )}
 <h3>An example using our prices</h3>
-<p>Say a business gets 150 calls a month that the AI answers, averaging 2 minutes each. That is 300 minutes. On the AI Voice Receptionist, the usage is 300 × $0.40 = $120, so the month costs $297 + $120 = <strong>$417</strong>, after a one-time $697 setup. Calls that only need a missed-call text or a booking link use no minutes. To compare fairly, ask an answering service to price the same 150 calls and 300 minutes, including any booking, after-hours or holiday fees and how they round each call.</p>
+<p>Say a business gets 150 calls a month that the AI answers, averaging 2 minutes each. That is 300 minutes. On AI Front Desk, the usage is 300 × $0.40 = $120, so the month costs $297 + $120 = <strong>$417</strong>, after a one-time $497 setup. Calls that only need a missed-call text or a booking link use no minutes. To compare fairly, ask an answering service to price the same 150 calls and 300 minutes, including any booking, after-hours or holiday fees and how they round each call.</p>
 <h3>Questions to ask an answering service before you sign</h3>
 <ul>
   <li>Do you charge per minute or per call, and how do you round partial minutes?</li>
@@ -119,7 +118,7 @@ ${table(
 `,
   faqs: [
     { q: 'Is an AI receptionist better than an answering service?', a: 'For booking appointments, answering routine questions and covering unlimited calls 24/7, often yes. For situations needing human empathy or judgment, a person is better. Many businesses combine both.' },
-    { q: 'Is an AI virtual receptionist cheaper than a live answering service?', a: 'Often, as call volume grows, because answering services usually charge per minute or per call with monthly minimums. Compare your real volume: our AI Voice Receptionist is $697 setup, $297 a month and $0.40 per minute of calls the AI answers.' },
+    { q: 'Is an AI virtual receptionist cheaper than a live answering service?', a: 'Often, as call volume grows, because answering services usually charge per minute or per call with monthly minimums. Compare your real volume: our AI Front Desk is $497 setup, $297 a month and $0.40 per minute of calls the AI answers.' },
     { q: 'Can an AI virtual receptionist book appointments like a live answering service?', a: 'Yes, and often more directly. An AI receptionist connected to your calendar books the appointment during the call, while many answering services take a message for your team to call back.' },
     { q: 'Can I use an AI receptionist and a live answering service together?', a: 'Yes. A common setup is AI for after-hours and overflow calls, with a live service or your own staff for calls that need a person.' },
     { q: 'How do live answering services charge?', a: 'Most use one of three models: per minute of agent time, per call answered, or a monthly bundle with a minimum and an overage rate. Booking, after-hours and holiday coverage can cost extra.' },

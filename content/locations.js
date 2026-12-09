@@ -36,7 +36,7 @@ export default {
     },
     faqs: [
       { q: 'Do you work with businesses in every US state?', a: 'Yes. We work remotely, so location does not matter. The AI answers calls 24/7 in every US time zone, and we schedule setup calls inside your business hours.' },
-      { q: 'Are your prices in US dollars?', a: 'Yes. Every price on our pricing page is in USD, from the Starter plan at a $200 setup fee and $97 per month to the AI Voice Receptionist at $697 setup, $297 per month and $0.40 per minute of calls the AI answers.' },
+      { q: 'Are your prices in US dollars?', a: 'Yes. Every price on our pricing page is in USD, from Missed-Call Rescue at a $200 setup fee and $97 per month to AI Front Desk at $497 setup, $297 per month and $0.40 per minute of calls the AI answers, and the Complete Growth System from $997 per month.' },
       { q: 'Can the AI answer in English and Spanish?', a: 'Yes. It can detect the caller’s language and reply in English or Spanish, which matters for many businesses in Texas, Florida, California and New York.' },
       { q: 'Do I need a new phone number?', a: 'No. You forward your existing business number to the AI all the time, after hours only, or when you do not pick up, so customers keep calling the number they know.' },
       { q: 'Is AI calling legal in the US?', a: 'Answering inbound calls with AI is common and allowed. Outbound AI calls and marketing texts need prior consent under the TCPA. We only set up outbound calling to people who have opted in, and we recommend checking your plans with your own lawyer.' },

@@ -19,7 +19,7 @@ const URLS = {
 };
 const TRIAL_URL = '/book-meeting.html?source=plumbers-trial';
 const a = (href, text) => `<a href="${href}" class="font-semibold text-primary-700 underline underline-offset-4">${text}</a>`;
-const trialButton = (cta) => `<a href="${TRIAL_URL}" class="cta cta-lg cta-coral" data-cta="${cta}">Start your 14-day trial${arrow()}</a>`;
+const trialButton = (cta) => `<a href="${TRIAL_URL}" class="cta cta-lg cta-coral" data-cta="${cta}">Start your 14-day free trial${arrow()}</a>`;
 
 const crumbsFor = (name, url) => [
   { name: 'Home', url: '/' },
@@ -39,20 +39,21 @@ const serviceSchema = ({ path, name, description, areaServed }) => ({
   areaServed,
   url: `${SITE.url}${path}`,
   offers: [
-    { '@type': 'Offer', name: 'Never-Miss-A-Job (trades)', price: '197', priceCurrency: 'USD', description: '$497 one-time setup, then $197 per month' },
-    { '@type': 'Offer', name: 'AI Voice Receptionist', price: '297', priceCurrency: 'USD', description: '$697 one-time setup, $297 per month, plus $0.40 per minute of calls the AI answers' },
+    { '@type': 'Offer', name: 'Missed-Call Rescue', price: '97', priceCurrency: 'USD', description: '$200 one-time setup, then $97 per month' },
+    { '@type': 'Offer', name: 'AI Front Desk', price: '297', priceCurrency: 'USD', description: '$497 one-time setup, $297 per month, plus $0.40 per minute of calls the AI answers' },
+    { '@type': 'Offer', name: 'Complete Growth System', price: '997', priceCurrency: 'USD', description: 'From $997 per month; setup quoted after a short call' },
   ],
 });
 
 // Shared blocks ------------------------------------------------------------
 
 export const PRICE_ROWS = {
-  head: ['', 'Never-Miss-A-Job (trades)', 'AI Voice Receptionist'],
+  head: ['', 'Missed-Call Rescue', 'AI Front Desk', 'Complete Growth System'],
   rows: [
-    ['Setup (one time)', '$497', '$697'],
-    ['Monthly', '$197 per month', '$297 per month'],
-    ['Voice calls', 'Not included (text-based)', '$0.40 per minute of calls the AI answers'],
-    ['What it does', 'Missed-call text back, booking link, reminders, quote follow-ups (day 1, 3 and 7), review requests, Facebook and Instagram replies, weekly report', 'Everything in Never-Miss-A-Job, plus an AI that answers your calls, asks the key questions and books the job'],
+    ['Setup (one time)', '$200', '$497', 'Quoted after a short call'],
+    ['Monthly', '$97 per month', '$297 per month', 'From $997 per month'],
+    ['Voice calls', 'Not included (text-based)', '$0.40 per minute of calls the AI answers', '$0.40 per minute of calls the AI answers'],
+    ['What it does', 'Missed-call text-back, Google review requests and a monthly report', 'Everything in Missed-Call Rescue, plus an AI that answers your calls 24/7, sends emergencies to you and books the job', 'Everything in AI Front Desk, plus your website, local search, follow-up on every quote and past-customer campaigns'],
   ],
 };
 
@@ -60,7 +61,7 @@ const pricingSection = (id = 'pricing') => `
     <section class="section-base section-pad section-seam" id="${id}">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-5xl">
-          ${sectionHead({ eyebrowText: 'Pricing', title: 'Plans for plumbing businesses', lead: 'Published prices in USD. Every plan starts with a 14-day trial.' })}
+          ${sectionHead({ eyebrowText: 'Pricing', title: 'Plans for plumbing businesses', lead: 'Published prices in USD. Every plan starts with a 14-day free trial.' })}
           <div class="pricing-table">${dataTable({ caption: 'Plans for plumbers, prices in USD', ...PRICE_ROWS })}</div>
           <p data-reveal class="text-tagline-2 mt-6 text-secondary/65">Websites and local search are quoted after a short call, because they depend on how many services and areas you cover. See every plan on the ${a('/pricing/', 'pricing page')}.</p>
         </div>
@@ -81,7 +82,7 @@ const compareSection = () => `
               ['Missed and after-hours calls', 'Answered, booked or texted back', 'Not their job', 'Answered, if you set it up well'],
               ['Follow-up on quotes', 'Automatic reminders until they book', 'Rarely included', 'Rarely included'],
               ['Fixing wrong answers', 'We read the calls and fix it', 'Not included', 'You fix it yourself'],
-              ['Try before you commit', '14-day trial on every service', 'Varies', 'Often a free trial, but you do the setup'],
+              ['Try before you commit', '14-day free trial on every service', 'Varies', 'Often a free trial, but you do the setup'],
             ],
           })}
         </div>
@@ -92,7 +93,7 @@ const finalCta = (title = 'See it working on your plumbing business') => `
     <section class="section-base section-pad section-seam">
       <div class="main-container relative z-10 text-center">
         <h2 data-reveal class="text-heading-5 sm:text-heading-4 font-semibold tracking-tight text-secondary">${title}</h2>
-        <p data-reveal class="text-tagline-1 mx-auto mt-4 max-w-2xl text-secondary/65">Every service comes with a 14-day trial. Client satisfaction is our priority: if something isn't right, we change it.</p>
+        <p data-reveal class="text-tagline-1 mx-auto mt-4 max-w-2xl text-secondary/65">Every service comes with a 14-day free trial. Client satisfaction is our priority: if something isn't right, we change it.</p>
         <div data-reveal class="mt-8 flex flex-wrap justify-center gap-3">
           ${trialButton('plumbers_bottom')}
           <a href="${URLS.calculator}" class="cta cta-lg cta-ghost">Work out your missed-call cost</a>
@@ -103,10 +104,9 @@ const finalCta = (title = 'See it working on your plumbing business') => `
 const objectionFaqs = [
   { q: 'Will my customers know they are talking to an AI?', a: 'It sounds natural and speaks in your business name. If you prefer, we set it to tell callers it is your virtual assistant. Urgent or tricky calls go straight to you or your on-call plumber.' },
   { q: 'What happens with emergency calls like a burst pipe?', a: 'You choose what counts as urgent, such as active leaks, no water or sewage backups. Those calls are flagged and sent straight to your on-call phone with the address and a short summary.' },
-  { q: 'Can it answer Spanish-speaking callers?', a: 'Yes. The AI can answer in Spanish as well as English. See our multilingual voice agents page for how it works.' },
   { q: 'Does it work with my job software?', a: 'We connect booking to your calendar or GoHighLevel. If you use other job software, ask us on the call and we will tell you honestly what connects and what does not.' },
-  { q: 'How much does it cost?', a: 'Never-Miss-A-Job for trades is a $497 one-time setup and $197 per month. The AI Voice Receptionist, which answers calls by voice, is $697 setup, $297 per month and $0.40 per minute of calls the AI answers. All prices are in USD.' },
-  { q: 'Can I try it first?', a: 'Yes. Every Voxilai service comes with a 14-day trial, so you can see it working on your own calls and leads before you decide.' },
+  { q: 'How much does it cost?', a: 'Missed-Call Rescue is a $200 one-time setup and $97 per month. AI Front Desk, which answers calls by voice, is $497 setup, $297 per month and $0.40 per minute of calls the AI answers. The Complete Growth System, with your website and local search, starts at $997 per month. All prices are in USD.' },
+  { q: 'Can I try it first?', a: 'Yes. Every Voxilai service comes with a 14-day free trial, so you can see it working on your own calls and leads before you pay anything.' },
 ];
 
 // /plumbers/ ----------------------------------------------------------------
@@ -115,7 +115,7 @@ export const renderPlumbersHub = () => {
   const path = URLS.hub;
   const crumbs = crumbsFor();
   const title = 'Booked-Job Systems for Plumbers in Texas | Voxilai';
-  const description = 'Complete systems for plumbing businesses: website, local search, AI answering, chat and follow-up that turn searches and calls into booked jobs. 14-day trial.';
+  const description = 'Complete systems for plumbing businesses: website, local search, AI answering, chat and follow-up that turn searches and calls into booked jobs. 14-day free trial.';
   const vids = videoGallery(['missed-call-text-back', 'ai-receptionist-ghl', 'google-reviews-autopilot'], { self: path });
 
   const body = `
@@ -124,13 +124,13 @@ export const renderPlumbersHub = () => {
       eyebrowText: 'For plumbing businesses',
       h1: 'Booked-job systems <span class="text-gradient-teal">for plumbers</span>',
       lead: 'We build the complete system that turns searches and calls into booked plumbing jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call and message, and follow-up that books the quote.',
-      answer: 'A <strong>booked-job system for plumbers</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent leaks go straight to your on-call plumber, and quotes and reviews are followed up automatically. Plans start at $197 per month with a 14-day trial.',
+      answer: 'A <strong>booked-job system for plumbers</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent leaks go straight to your on-call plumber, and quotes and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
       facts: [
         { label: 'Answering', value: '24/7' },
-        { label: 'Plans from', value: '$197/mo' },
+        { label: 'Plans from', value: '$97/mo' },
         { label: 'Trial', value: '14 days' },
       ],
-      primary: 'Start your 14-day trial',
+      primary: 'Start your 14-day free trial',
       primaryHref: TRIAL_URL,
       primaryCta: 'plumbers_hero',
       secondary: { label: 'Work out your missed-call cost', href: URLS.calculator },
@@ -231,7 +231,7 @@ export const renderPlumbersAnswering = () => {
     { q: 'What is an AI answering service for plumbers?', a: 'It is an AI receptionist that answers your business phone in a natural voice, day and night. It answers common questions, books jobs into your calendar, sends emergencies to your on-call plumber and texts back anyone it misses.' },
     { q: 'How is it different from a live answering service?', a: 'A live answering service takes a message and charges per minute or per call. The AI answers every call at once, books the job itself, follows up by text, and costs a flat monthly fee plus $0.40 per minute of calls it answers.' },
     ...objectionFaqs.filter((f) => !f.q.startsWith('How much')),
-    { q: 'How long does setup take?', a: 'The AI Voice Receptionist is live in 10 business days. You spend about an hour with us; we write the greeting and answers, connect your calendar and test it on real calls.' },
+    { q: 'How long does setup take?', a: 'AI Front Desk is live in 10 business days. You spend about an hour with us; we write the greeting and answers, connect your calendar and test it on real calls.' },
   ];
 
   const body = `
@@ -240,13 +240,13 @@ export const renderPlumbersAnswering = () => {
       eyebrowText: 'AI answering service',
       h1: 'An AI answering service that <span class="text-gradient-teal">books plumbing jobs</span>',
       lead: 'Every call answered right away, day and night. Emergencies go straight to your on-call plumber, routine jobs get booked into your calendar, and anyone who hangs up gets a text back.',
-      answer: 'An <strong>AI answering service for plumbers</strong> answers every call 24/7 in a natural voice, asks the right questions, books the job, sends urgent leaks to your on-call phone and texts back missed callers. Voxilai\'s AI Voice Receptionist is $697 setup and $297 per month plus $0.40 per minute, with a 14-day trial.',
+      answer: 'An <strong>AI answering service for plumbers</strong> answers every call 24/7 in a natural voice, asks the right questions, books the job, sends urgent leaks to your on-call phone and texts back missed callers. Voxilai\'s AI Front Desk is $497 setup and $297 per month plus $0.40 per minute, with a 14-day free trial.',
       facts: [
         { label: 'Answers', value: '24/7' },
         { label: 'Live in', value: '10 business days' },
         { label: 'Trial', value: '14 days' },
       ],
-      primary: 'Start your 14-day trial',
+      primary: 'Start your 14-day free trial',
       primaryHref: TRIAL_URL,
       primaryCta: 'plumbers_answering_hero',
       secondary: { label: 'See pricing', href: '#pricing' },
@@ -339,7 +339,7 @@ export const renderPlumbersCalculator = () => {
     { q: 'How is the missed-call cost worked out?', a: 'Calls per month, times the share you miss, times the share that are real jobs, times how many of those you would normally book, times your average job value.' },
     { q: 'What numbers should I use?', a: 'Check your phone bill or call log for calls and missed calls. If you are not sure, start with the defaults and adjust. The result is an estimate, not a promise.' },
     { q: 'Is anything I enter saved?', a: 'No. The calculator runs in your browser. Nothing you enter is sent or stored.' },
-    { q: 'How do I stop missing calls?', a: 'An AI answering service answers every call day and night, books the job and texts back anyone who hangs up. Every Voxilai service comes with a 14-day trial.' },
+    { q: 'How do I stop missing calls?', a: 'An AI answering service answers every call day and night, books the job and texts back anyone who hangs up. Every Voxilai service comes with a 14-day free trial.' },
   ];
 
   const body = `
@@ -376,7 +376,7 @@ export const renderPlumbersCalculator = () => {
             <div class="glass-card" style="--accent: #0769b4">
               <p class="text-tagline-2 font-semibold text-secondary">Stop missing calls</p>
               <p class="text-tagline-3 mt-1 text-secondary/60">Our ${a(URLS.answering, 'AI answering service')} answers every call and texts back anyone who hangs up. Try it for 14 days.</p>
-              <a href="${TRIAL_URL}" class="cta cta-md cta-coral mt-4 w-full" data-cta="plumbers_calculator">Start your 14-day trial${arrow()}</a>
+              <a href="${TRIAL_URL}" class="cta cta-md cta-coral mt-4 w-full" data-cta="plumbers_calculator">Start your 14-day free trial${arrow()}</a>
             </div>
           </div>
         </form>
@@ -419,14 +419,13 @@ export const renderPlumbersHouston = () => {
   const path = URLS.houston;
   const crumbs = crumbsFor('Houston', path);
   const title = 'Houston Plumbers: AI Answering & Booked Jobs | Voxilai';
-  const description = 'For plumbers in Houston, Katy, Cypress, Fulshear, The Woodlands and Sugar Land: AI answering, local search, website and follow-up. Spanish callers. 14-day trial.';
+  const description = 'For plumbers in Houston, Katy, Cypress, Fulshear, The Woodlands and Sugar Land: AI answering, local search, website and follow-up. 14-day free trial.';
 
   const faqs = [
     { q: 'Do you work with plumbers in Houston?', a: `Yes. Houston is our first market. We work with plumbing businesses across the Houston area, including ${HOUSTON_AREAS.slice(1).join(', ')}.` },
     { q: 'Can it handle the call surge during a freeze?', a: 'Yes. The AI answers every call at once, so a freeze night with dozens of burst-pipe calls does not mean dozens of voicemails. Urgent calls are sorted and sent to your on-call team first.' },
-    { q: 'Can it answer Spanish-speaking callers?', a: 'Yes. The AI can answer in Spanish as well as English, so Spanish-speaking customers can book without waiting for a bilingual team member.' },
     { q: 'Which time zone does it book in?', a: 'Bookings, reminders and summaries run on Central Time, matching your calendar.' },
-    { q: 'Can I try it first?', a: 'Yes. Every Voxilai service comes with a 14-day trial.' },
+    { q: 'Can I try it first?', a: 'Yes. Every Voxilai service comes with a 14-day free trial.' },
   ];
 
   const body = `
@@ -434,14 +433,14 @@ export const renderPlumbersHouston = () => {
       crumbs,
       eyebrowText: 'Houston plumbers',
       h1: 'Booked-job systems for <span class="text-gradient-teal">Houston plumbers</span>',
-      lead: `For plumbing businesses in ${HOUSTON_AREAS.slice(0, -1).join(', ')} and ${HOUSTON_AREAS.at(-1)}: every call answered, Spanish-speaking callers welcomed, freeze-night surges handled, and every quote followed up.`,
-      answer: '<strong>Voxilai builds booked-job systems for Houston plumbers</strong>: an AI receptionist that answers every call 24/7 in English or Spanish, sends emergencies to your on-call plumber, books jobs on Central Time, and follows up quotes and reviews. Plus the website and local search to get found across the Houston area. 14-day trial.',
+      lead: `For plumbing businesses in ${HOUSTON_AREAS.slice(0, -1).join(', ')} and ${HOUSTON_AREAS.at(-1)}: every call answered, freeze-night surges handled, and every quote followed up.`,
+      answer: '<strong>Voxilai builds booked-job systems for Houston plumbers</strong>: an AI receptionist that answers every call 24/7, sends emergencies to your on-call plumber, books jobs on Central Time, and follows up quotes and reviews. Plus the website and local search to get found across the Houston area. 14-day free trial.',
       facts: [
         { label: 'Area', value: 'Greater Houston' },
-        { label: 'Languages', value: 'English and Spanish' },
+        { label: 'Answering', value: '24/7' },
         { label: 'Trial', value: '14 days' },
       ],
-      primary: 'Start your 14-day trial',
+      primary: 'Start your 14-day free trial',
       primaryHref: TRIAL_URL,
       primaryCta: 'plumbers_houston_hero',
       secondary: { label: 'See the AI answering service', href: URLS.answering },
@@ -453,7 +452,7 @@ export const renderPlumbersHouston = () => {
         <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           ${featureCard({ title: 'Freeze nights', desc: 'When temperatures drop, burst-pipe calls arrive all at once. The AI answers every one and sends the urgent ones to your on-call team first.', icon: 'bolt' })}
           ${featureCard({ title: 'Long, hot summers', desc: 'Busy season means more calls than your office can pick up. Nobody waits on hold or reaches voicemail.', icon: 'sun' })}
-          ${featureCard({ title: 'Spanish-speaking callers', desc: 'Callers who prefer Spanish get answered and booked in Spanish, any time of day.', icon: 'chat' })}
+          ${featureCard({ title: 'Every quote followed up', desc: 'Quotes get friendly reminders until the customer books, so big jobs don’t go cold.', icon: 'refresh' })}
           ${featureCard({ title: 'A big service area', desc: 'The AI checks the address against the areas you cover before it books.', icon: 'pin' })}
         </div>
       </div>
@@ -474,7 +473,7 @@ export const renderPlumbersHouston = () => {
         <div class="mx-auto max-w-3xl">
           ${sectionHead({ eyebrowText: 'What you get', title: 'The complete system for a Houston plumbing business' })}
           <div data-reveal>${checkList([
-            `An ${a(URLS.answering, 'AI answering service')} that answers every call 24/7, in English or Spanish`,
+            `An ${a(URLS.answering, 'AI answering service')} that answers every call 24/7`,
             'Urgent jobs sent to your on-call plumber with the address and a summary',
             'Bookings and reminders on Central Time',
             `A ${a('/services/website-design/', 'website')} with a page for each Houston-area community you serve`,

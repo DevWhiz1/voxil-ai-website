@@ -13,19 +13,19 @@ const auditButton = (cta) => `<a href="${AUDIT_URL}" class="cta cta-lg cta-coral
 
 // Plans table: plans as columns so they compare side by side.
 export const PLANS = {
-  head: ['', 'Starter', 'Never-Miss-A-Job <span class="pricing-badge">Most popular</span>', 'AI Voice Receptionist'],
+  head: ['', 'Missed-Call Rescue', 'AI Front Desk <span class="pricing-badge">Most popular</span>', 'Complete Growth System'],
   rows: [
-    ['Best for', 'Solo operators', 'Trades and dental clinics', 'Businesses that want every call answered'],
-    ['Setup (one time)', '$200', 'Trades: $497<br />Dental clinics: $697', '$697'],
-    ['Monthly', '$97 per month', 'Trades: $197 per month<br />Dental clinics: $297 per month', '$297 per month'],
-    ['Voice calls', 'Not included', 'Not included', '$0.40 per minute of calls the AI answers'],
+    ['Best for', 'Owner-operators who miss calls on the job', 'Businesses that want every call answered', 'Businesses that want to win their whole area'],
+    ['Setup (one time)', '$200', '$497', 'Quoted after a short call'],
+    ['Monthly', '$97 per month', '$297 per month', 'From $997 per month'],
+    ['Voice calls', 'Not included', '$0.40 per minute of calls the AI answers', '$0.40 per minute of calls the AI answers'],
     [
       'What’s included',
-      'Missed-call text-back, booking link, appointment reminders',
-      'Everything in Starter, plus quote follow-ups (day 1, 3 and 7), review requests, Facebook and Instagram message replies, and a weekly report',
-      'Everything in Never-Miss-A-Job, plus an AI that answers calls, asks the key questions and books the job',
+      'Missed-call text-back, text-message registration with US carriers, Google review requests and a monthly report',
+      'Everything in Missed-Call Rescue, plus an AI that answers calls 24/7, flags emergencies and transfers them to you, and books jobs into your calendar or job software',
+      'Everything in AI Front Desk, plus a website, local search and Google Business Profile, follow-up on every lead and quote, more reviews and past-customer campaigns',
     ],
-    ['Live in', '10 business days', '10 business days', '10 business days'],
+    ['Live in', '10 business days', '10 business days', 'Front desk in 10 business days; website and local search on an agreed schedule'],
   ],
 };
 
@@ -36,15 +36,16 @@ export const renderPricing = () => {
     { name: 'Pricing', url: path },
   ];
   const title = 'AI Receptionist Pricing: Setup, Monthly & Per-Minute Costs';
-  const description = 'See exactly what an AI receptionist costs: setup fee, monthly fee and per-minute voice pricing. Live in 10 business days with a 30-day guarantee.';
+  const description = 'AI receptionist pricing from $200 setup and $97/mo. AI Front Desk $497 + $297/mo. Complete Growth System from $997/mo. 14-day free trial.';
 
   const faqs = [
-    { q: 'How much does an AI receptionist cost?', a: 'Plans start at a $200 setup fee and $97 per month. Never-Miss-A-Job is $497 setup and $197 per month for trades, or $697 setup and $297 per month for dental clinics. The AI Voice Receptionist is $697 setup, $297 per month, plus $0.40 per minute of calls the AI answers. All prices are in USD.' },
-    { q: 'Are there setup fees or contracts?', a: 'Yes, there is a one-time setup fee: $200, $497, or $697 depending on the plan. Ask us about terms on the audit call.' },
+    { q: 'How much does an AI receptionist cost?', a: 'Missed-Call Rescue is a $200 setup fee and $97 per month. AI Front Desk, which answers your calls by voice, is $497 setup and $297 per month, plus $0.40 per minute of calls the AI answers. The Complete Growth System starts at $997 per month, with setup quoted after a short call. All prices are in USD.' },
+    { q: 'Are there setup fees or contracts?', a: 'Yes, there is a one-time setup fee: $200 for Missed-Call Rescue and $497 for AI Front Desk. The Complete Growth System setup is quoted after a short call. Every plan starts with a 14-day free trial.' },
     { q: 'How much per minute for voice calls?', a: 'Voice calls cost $0.40 per minute, only while the AI is on a call. For example, 150 calls of 2 minutes each is 300 minutes, or $120 a month. Missed-call texts and booking links do not use call minutes.' },
     { q: 'AI receptionist vs answering service: which costs less?', a: 'For most small businesses an AI receptionist costs less, because you pay a flat monthly price plus only the minutes the AI is on a call, with no monthly minimums. It also books jobs straight into your calendar instead of just taking a message.' },
     { q: 'Is an AI receptionist worth it for a small business?', a: 'Usually yes, if you get calls or messages every day and one job or patient is worth hundreds of dollars. One recovered job usually covers the month. It is not a fit if you get almost no enquiries.' },
-    { q: 'What if I want to cancel?', a: 'Ask us about terms on the audit call. If we don’t capture extra leads in your first 30 days, you don’t pay for month two.' },
+    { q: 'Can I try it before I pay?', a: 'Yes. Every plan comes with a 14-day free trial. It runs on your real calls and leads, and if it isn’t right for your business, you walk away and pay nothing.' },
+    { q: 'Do you charge for ads?', a: 'Ads are an add-on. We manage Google Search ads and Google Local Services Ads from $500 per month per channel, plus your ad spend, which you pay to Google directly.' },
   ];
 
   const body = `
@@ -53,13 +54,13 @@ export const renderPricing = () => {
       eyebrowText: 'Pricing',
       h1: 'Simple pricing for an AI receptionist that <span class="text-gradient-teal">never misses a lead</span>.',
       lead: 'One setup fee and one monthly price. Live in 10 business days. If it isn’t, we keep working free until it is.<span class="mt-3 block text-tagline-2 font-semibold text-secondary">No missed call. No lost job.</span>',
-      answer: '<strong>AI receptionist pricing</strong> starts at a <strong>$200 setup fee and $97 per month</strong>. Our most popular plan is $497 setup and $197 per month for trades. The AI Voice Receptionist is $697 setup, $297 per month, plus $0.40 per minute of calls the AI answers.',
+      answer: '<strong>AI receptionist pricing</strong> starts at a <strong>$200 setup fee and $97 per month</strong> for Missed-Call Rescue. AI Front Desk, our most popular plan, is $497 setup and $297 per month, plus $0.40 per minute of calls the AI answers. The Complete Growth System starts at $997 per month. Every plan comes with a 14-day free trial.',
       answerLabel: 'Quick answer',
       facts: [
         { label: 'From', value: '$97 per month' },
         { label: 'Setup', value: 'From $200' },
         { label: 'Live in', value: '10 business days' },
-        { label: 'Guarantee', value: '30 days' },
+        { label: 'Free trial', value: '14 days' },
       ],
       primary: 'Get a free missed-lead audit',
       primaryHref: AUDIT_URL,
@@ -100,8 +101,9 @@ export const renderPricing = () => {
         <div class="mx-auto max-w-5xl">
           ${sectionHead({ eyebrowText: 'Plans', title: 'Pick the plan that fits your business', lead: 'All prices are in USD and current as of December 2026. Quotes in AUD and GBP are available on request.' })}
           <div class="pricing-table">${dataTable({ caption: 'AI receptionist plans and prices in USD', ...PLANS })}</div>
-          <p data-reveal class="text-tagline-2 mt-6 text-secondary/75">Missed-call texts and booking links do not use call minutes. You only pay per minute while the AI is on a call. Customised voices, cloned voices and extra languages are quoted per project.</p>
-          <p data-reveal class="text-tagline-2 mt-3 text-secondary/75">For dental clinics, the system handles booking, reminders and enquiry follow-up only. The AI Voice Receptionist is not available with HIPAA compliance.</p>
+          <p data-reveal class="text-tagline-2 mt-6 text-secondary/75"><strong>Ads add-on:</strong> Google Search ads and Google Local Services Ads management from $500 per month per channel, plus your ad spend, paid to Google directly.</p>
+          <p data-reveal class="text-tagline-2 mt-3 text-secondary/75">Missed-call texts and booking links do not use call minutes. You only pay per minute while the AI is on a call. Customised voices, cloned voices and extra languages are quoted per project.</p>
+          <p data-reveal class="text-tagline-2 mt-3 text-secondary/75">For dental clinics, the system handles booking, reminders and enquiry follow-up only. AI Front Desk is not available with HIPAA compliance.</p>
         </div>
       </div>
     </section>
@@ -109,7 +111,7 @@ export const renderPricing = () => {
     <section class="section-soft section-pad section-seam" id="per-minute">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-3xl">
-          ${sectionHead({ eyebrowText: 'Voice calls', title: 'What voice calls cost per month', lead: 'AI Voice Receptionist only. $0.40 per minute of calls the AI answers.' })}
+          ${sectionHead({ eyebrowText: 'Voice calls', title: 'What voice calls cost per month', lead: 'AI Front Desk and Complete Growth System. $0.40 per minute of calls the AI answers.' })}
           ${dataTable({
             caption: 'Example monthly voice call costs at $0.40 per minute',
             head: ['Call minutes per month', 'Cost per month'],
@@ -136,9 +138,9 @@ export const renderPricing = () => {
       <div class="main-container relative z-10">
         <div data-reveal class="pricing-guarantee mx-auto max-w-3xl">
           <p class="text-tagline-3 font-semibold tracking-[0.12em] text-primary-700 uppercase">Our guarantee</p>
-          <p class="text-heading-6 mt-3 font-semibold text-secondary">Live in 10 business days from receiving your onboarding form, or we keep working free until it is. If we don’t capture extra leads in your first 30 days, you don’t pay for month two.</p>
-          <p class="text-tagline-2 mt-4 text-secondary/75"><strong>Want to test it first?</strong> Every Voxilai service comes with a <a href="/support/#trial">14-day trial</a>.</p>
-          <p class="text-tagline-2 mt-4 text-secondary/75"><strong>What counts as a captured lead:</strong> a missed caller or message that replied and moved toward a booking.</p>
+          <p class="text-heading-6 mt-3 font-semibold text-secondary">Try any plan free for 14 days. It runs on your real calls and leads. If it isn’t right for your business, you walk away and pay nothing.</p>
+          <p class="text-tagline-2 mt-4 text-secondary/75"><strong>Live in 10 business days</strong> from receiving your onboarding form, or we keep working free until it is.</p>
+          <p class="text-tagline-2 mt-4 text-secondary/75">See how the <a href="/support/#trial">14-day free trial</a> works.</p>
         </div>
       </div>
     </section>
@@ -152,7 +154,7 @@ export const renderPricing = () => {
             <li><span>Days 2 to 7</span>We build and brand everything.</li>
             <li><span>Days 8 to 9</span>Full test and demo.</li>
             <li><span>Day 10</span>You’re live.</li>
-            <li><span>First 30 days</span>We monitor, adjust and send you a weekly report.</li>
+            <li><span>First 14 days</span>Your free trial. We monitor it and adjust anything that needs changing.</li>
           </ol>
         </div>
       </div>

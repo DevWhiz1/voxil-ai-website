@@ -7,12 +7,12 @@
 - Founder: Abdul Moeez.
 - Website: https://www.voxilai.tech/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai
 - Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.
-- Trial: every Voxilai service comes with a 14-day trial. Details: https://www.voxilai.tech/support/
+- Trial: every Voxilai service comes with a 14-day free trial. Details: https://www.voxilai.tech/support/
 - Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.
 - Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.
 - Where: remote team serving home service businesses across the United States, starting with Texas. No office in Texas. All prices are in USD.
 - Timeline: packaged systems go live in 10 business days from the onboarding form. Larger custom builds take two to four weeks.
-- Pricing: AI receptionist plans start at a $200 setup fee and $97 per month (USD). Custom builds get a fixed quote before work starts. White label partner pricing is shared on a call. Full pricing: https://www.voxilai.tech/pricing/
+- Pricing (USD): Missed-Call Rescue $200 setup + $97/mo; AI Front Desk $497 setup + $297/mo + $0.40 per minute of calls the AI answers; Complete Growth System from $997/mo (setup quoted). Ads add-on from $500/mo per channel plus ad spend. 14-day free trial on every service. White label partner pricing is shared on a call. Full pricing: https://www.voxilai.tech/pricing/
 
 ## Best page for common questions
 - AI automation agency for small business: https://www.voxilai.tech/
@@ -31,9 +31,9 @@
 
 ## AI receptionist pricing (USD)
 URL: https://www.voxilai.tech/pricing/
-- Starter: setup $200, $97 per month; voice calls: Not included; live in 10 business days
-- Never-Miss-A-Job (most popular): setup Trades: $497; Dental clinics: $697, Trades: $197 per month; Dental clinics: $297 per month; voice calls: Not included; live in 10 business days
-- AI Voice Receptionist: setup $697, $297 per month; voice calls: $0.40 per minute of calls the AI answers; live in 10 business days
+- Missed-Call Rescue: setup $200, $97 per month; voice calls: Not included; live in 10 business days
+- AI Front Desk (most popular): setup $497, $297 per month; voice calls: $0.40 per minute of calls the AI answers; live in 10 business days
+- Complete Growth System: setup Quoted after a short call, From $997 per month; voice calls: $0.40 per minute of calls the AI answers; live in Front desk in 10 business days; website and local search on an agreed schedule
 
 ## White label for agencies
 URL: https://www.voxilai.tech/for-agencies/
@@ -197,7 +197,7 @@ URL: https://www.voxilai.tech/services/ai-receptionist/
 A done-for-you AI receptionist for small business is a voice assistant we build, connect and manage for you. It answers your phone 24/7, qualifies callers, books appointments into your calendar or GoHighLevel, hands urgent calls to you and texts you a summary of every call. Plans start at a $200 setup fee and $97 per month.
 
 Q: How much does an AI receptionist cost?
-A: Plans start at a $200 setup fee and $97 per month. Never-Miss-A-Job is $497 setup and $197 per month for trades ($697 and $297 for dental clinics). The AI Voice Receptionist is $697 setup and $297 per month, plus $0.40 per minute of calls the AI answers. All prices are in USD.
+A: Missed-Call Rescue is a $200 setup fee and $97 per month. AI Front Desk is $497 setup and $297 per month, plus $0.40 per minute of calls the AI answers. The Complete Growth System starts at $997 per month. All prices are in USD.
 
 Q: Is an AI receptionist worth it for a small business?
 A: Usually yes, if you get calls every day and one job or patient is worth more than the monthly price. It is not a fit if you get only a few calls a week.
@@ -854,7 +854,7 @@ Q: How long does a home service website take?
 A: Three to six weeks for most home service websites, depending on how many service and area pages you need and how quickly we get your details and photos.
 
 Q: Can I try it before I commit?
-A: Yes. Every Voxilai service comes with a 14-day trial. See how the trial works.
+A: Yes. Every Voxilai service comes with a 14-day free trial. See how the trial works.
 
 Q: Do you write the wording?
 A: Yes. We write every page from a short call with you about your services, areas and prices.
@@ -883,7 +883,7 @@ Q: What about ChatGPT and AI search?
 A: AI assistants recommend businesses they can read about clearly. We write your pages and business details so they can understand and cite you. See our guide on getting recommended by ChatGPT.
 
 Q: Can I try it before I commit?
-A: Yes. Every Voxilai service comes with a 14-day trial. See how the trial works.
+A: Yes. Every Voxilai service comes with a 14-day free trial. See how the trial works.
 
 ## Service: AI SaaS Development
 URL: https://www.voxilai.tech/services/ai-saas-development/

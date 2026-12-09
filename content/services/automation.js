@@ -715,7 +715,7 @@ export default {
       { q: 'How long does local SEO take?', a: 'Fixes to your Google profile and listings can help within weeks. Ranking well in a competitive area usually takes several months of steady work.' },
       { q: 'Do you guarantee rankings?', a: 'No. No honest agency can guarantee rankings. We commit to the work, show you what we did, and report on calls and booked jobs.' },
       { q: 'What about ChatGPT and AI search?', a: 'AI assistants recommend businesses they can read about clearly. We write your pages and business details so they can understand and cite you. See our guide on <a href="/blog/get-recommended-by-chatgpt/" class="text-primary-600 underline underline-offset-4">getting recommended by ChatGPT</a>.' },
-      { q: 'Can I try it before I commit?', a: 'Yes. Every Voxilai service comes with a 14-day trial. See <a href="/support/" class="text-primary-600 underline underline-offset-4">how the trial works</a>.' },
+      { q: 'Can I try it before I commit?', a: 'Yes. Every Voxilai service comes with a 14-day free trial. See <a href="/support/" class="text-primary-600 underline underline-offset-4">how the trial works</a>.' },
     ],
     related: ['website-design', 'ai-receptionist', 'ai-follow-up-system', 'ghl-setup'],
   },

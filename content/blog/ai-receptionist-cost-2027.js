@@ -45,16 +45,15 @@ ${callout('Good to know', 'Missed-call text-back and booking links normally don�
 ${table(
   ['Plan', 'Setup (one time)', 'Monthly', 'Voice calls'],
   [
-    ['Starter', '$200', '$97 per month', 'Not included'],
-    ['Never-Miss-A-Job (trades)', '$497', '$197 per month', 'Not included'],
-    ['Never-Miss-A-Job (dental clinics)', '$697', '$297 per month', 'Not included'],
-    ['AI Voice Receptionist', '$697', '$297 per month', '$0.40 per minute'],
+    ['Missed-Call Rescue', '$200', '$97 per month', 'Not included'],
+    ['AI Front Desk', '$497', '$297 per month', '$0.40 per minute'],
+    ['Complete Growth System', 'Quoted after a short call', 'From $997 per month', '$0.40 per minute'],
   ],
   'Voxilai receptionist plans in USD'
 )}
 
 <h2>Worked examples: what voice calls cost per month</h2>
-<p>With the AI Voice Receptionist, the per-minute part depends on how many calls the AI answers and how long they last. At $0.40 per minute:</p>
+<p>With AI Front Desk, the per-minute part depends on how many calls the AI answers and how long they last. At $0.40 per minute:</p>
 ${table(
   ['Calls per month', 'Average length', 'Minutes', 'Per-minute cost'],
   [
@@ -64,7 +63,7 @@ ${table(
   ],
   'Example monthly voice call costs at $0.40 per minute'
 )}
-<p>So a business taking 150 two-minute calls a month on the AI Voice Receptionist would pay $297 + $120 = $417 that month, after the one-time setup.</p>
+<p>So a business taking 150 two-minute calls a month on AI Front Desk would pay $297 + $120 = $417 that month, after the one-time setup.</p>
 
 <h2>Hidden costs to ask about</h2>
 <ul>
@@ -92,8 +91,8 @@ ${table(
 <p>Compare the monthly price with the jobs you currently lose. For example, if you miss 8 calls a month and an average job is worth $400, that’s $3,200 going to competitors. Estimate your own number with the ${link('/resources/lead-loss-calculator/', 'Missed Call Calculator')}, then read ${link('/blog/is-an-ai-receptionist-worth-it/', 'is an AI receptionist worth it?')}</p>
 `,
   faqs: [
-    { q: 'How much does an AI receptionist cost per month?', a: 'Our plans run from $97 per month (Starter) to $297 per month (AI Voice Receptionist), plus a one-time setup fee. Voice answering adds $0.40 per minute of calls the AI answers.' },
-    { q: 'How much does an AI receptionist cost per minute?', a: 'With our AI Voice Receptionist it is $0.40 per minute, only while the AI is on a call. A two-minute call costs $0.80. Missed-call texts and booking links don’t use minutes.' },
+    { q: 'How much does an AI receptionist cost per month?', a: 'Our plans run from $97 per month (Missed-Call Rescue) to $297 per month (AI Front Desk), plus a one-time setup fee. Voice answering adds $0.40 per minute of calls the AI answers. The Complete Growth System, with a website and local search, starts at $997 per month.' },
+    { q: 'How much does an AI receptionist cost per minute?', a: 'With our AI Front Desk it is $0.40 per minute, only while the AI is on a call. A two-minute call costs $0.80. Missed-call texts and booking links don’t use minutes.' },
     { q: 'Is there a setup fee?', a: 'Yes. Our one-time setup fee is $200, $497 or $697 depending on the plan. It covers building your answers, connecting your calendar and phone, and testing.' },
     { q: 'Is there a free AI receptionist?', a: 'Some apps offer free trials or limited free features, which are fine for testing but rarely book into your real calendar or hand urgent calls to you. We do not offer a free plan, but the missed-lead audit is free.' },
   ],

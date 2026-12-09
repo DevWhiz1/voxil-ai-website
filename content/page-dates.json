@@ -21,7 +21,7 @@
   },
   "/electricians/": {
     "date": "2026-12-09",
-    "hash": "8f38a1297b16eda1"
+    "hash": "833c0a30d2e152fe"
   },
   "/for-agencies/": {
     "date": "2026-12-05",
@@ -45,7 +45,7 @@
   },
   "/hvac/": {
     "date": "2026-12-09",
-    "hash": "65bf5d6d168656d6"
+    "hash": "317c9795cf6ddcbb"
   },
   "/industries/": {
     "date": "2026-12-09",
@@ -97,51 +97,51 @@
   },
   "/locations/australia/": {
     "date": "2026-12-09",
-    "hash": "71d77b0489dd3e52"
+    "hash": "149ae64ab211966a"
   },
   "/locations/canada/": {
     "date": "2026-12-09",
-    "hash": "e3a90aa0a233a101"
+    "hash": "3691f2fa058aeecf"
   },
   "/locations/dubai-uae/": {
     "date": "2026-12-09",
-    "hash": "a2165d8e53d30cdd"
+    "hash": "da8a0c08bdb1ea05"
   },
   "/locations/germany/": {
     "date": "2026-12-09",
-    "hash": "0891ae4eae7bd6af"
+    "hash": "f15b03a78f7b3cf5"
   },
   "/locations/netherlands/": {
     "date": "2026-12-09",
-    "hash": "5dc57f74bd04b8fd"
+    "hash": "66d4ed2ffc76b325"
   },
   "/locations/pakistan/": {
     "date": "2026-12-09",
-    "hash": "4bf7eb5477277900"
+    "hash": "3b9b418b8b263612"
   },
   "/locations/united-kingdom/": {
     "date": "2026-12-09",
-    "hash": "774b2970d1c69f74"
+    "hash": "9a6e90111fc3d8ab"
   },
   "/locations/united-states/": {
     "date": "2026-12-09",
-    "hash": "16440da4572bb227"
+    "hash": "a9caf4fda6dc9b4a"
   },
   "/plumbers/": {
     "date": "2026-12-09",
-    "hash": "4068192a9cb25793"
+    "hash": "89ef91f6687e5c98"
   },
   "/plumbers/ai-answering-service/": {
     "date": "2026-12-09",
-    "hash": "58ad05920b18cc88"
+    "hash": "5105dd5e4619571c"
   },
   "/plumbers/houston/": {
     "date": "2026-12-09",
-    "hash": "3bf12a559fdc1d22"
+    "hash": "47f134a5fd2da9a2"
   },
   "/plumbers/missed-call-calculator/": {
     "date": "2026-12-09",
-    "hash": "a3d4a077dd5da591"
+    "hash": "e12300283d1d14b7"
   },
   "/portfolio/": {
     "date": "2026-12-05",
@@ -149,7 +149,7 @@
   },
   "/pricing/": {
     "date": "2026-12-09",
-    "hash": "7b87941db48dd4b1"
+    "hash": "df396f7c0e45d34b"
   },
   "/resources/": {
     "date": "2026-12-05",
@@ -225,7 +225,7 @@
   },
   "/roofers/": {
     "date": "2026-12-09",
-    "hash": "c90e6a80fa5650ca"
+    "hash": "ba89c29e896e6b1f"
   },
   "/services/": {
     "date": "2026-12-05",
@@ -269,7 +269,7 @@
   },
   "/services/ai-receptionist/": {
     "date": "2026-12-09",
-    "hash": "dbab814884305bed"
+    "hash": "be70391e32e9f7af"
   },
   "/services/ai-saas-development/": {
     "date": "2026-12-05",
@@ -341,7 +341,7 @@
   },
   "/services/seo-paid-ads/": {
     "date": "2026-12-09",
-    "hash": "c89ab91e3eb1dfa5"
+    "hash": "ad3edc08284f3fa8"
   },
   "/services/vapi-ai-integration/": {
     "date": "2026-12-05",
@@ -349,7 +349,7 @@
   },
   "/services/website-design/": {
     "date": "2026-12-09",
-    "hash": "1f2b906ea3a2ecc5"
+    "hash": "d1f1068ab6c801e8"
   },
   "/services/whatsapp-automation/": {
     "date": "2026-12-05",
@@ -361,6 +361,6 @@
   },
   "/support/": {
     "date": "2026-12-09",
-    "hash": "0d4d8b068041e743"
+    "hash": "c4769846ee3abeec"
   }
 }

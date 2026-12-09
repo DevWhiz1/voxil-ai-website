@@ -18,11 +18,11 @@ const TRADES = {
     noun: 'HVAC contractors',
     business: 'HVAC business',
     title: 'HVAC Marketing & AI Receptionist in Texas | Voxilai',
-    description: 'Websites, local search, an AI receptionist and follow-up for HVAC contractors. Every no-heat and no-cool call answered and booked. From $197/mo, 14-day trial.',
+    description: 'Websites, local search, an AI receptionist and follow-up for HVAC contractors. Every no-heat and no-cool call answered and booked. From $97/mo, 14-day free trial.',
     eyebrow: 'For HVAC contractors',
     h1: 'HVAC marketing & AI receptionist <span class="text-gradient-teal">for HVAC contractors</span>',
     lead: 'We build the complete system that turns searches and calls into booked HVAC jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call, and follow-up that books the estimate.',
-    answer: 'A <strong>complete growth system for HVAC contractors</strong> connects every step from search to finished job: homeowners find you on Google and in AI answers, your website and AI receptionist answer them day and night, no-heat and no-cool emergencies go straight to your on-call tech, and estimates and reviews are followed up automatically. Plans start at $197 per month with a 14-day trial.',
+    answer: 'A <strong>complete growth system for HVAC contractors</strong> connects every step from search to finished job: homeowners find you on Google and in AI answers, your website and AI receptionist answer them day and night, no-heat and no-cool emergencies go straight to your on-call tech, and estimates and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
     problemTitle: 'The busiest week of summer is when calls go unanswered',
     problem: [
       'When the first heat wave or cold snap hits, every phone in town rings at once. Your techs are on jobs, the office line is busy, and homeowners with no cooling do not wait. They call the next company on Google.',
@@ -48,11 +48,11 @@ const TRADES = {
     noun: 'electricians',
     business: 'electrical business',
     title: 'Electrician Marketing & AI Answering in Texas | Voxilai',
-    description: 'Websites, local search, AI call answering and follow-up for electricians. Every call answered, every quote followed up. From $197/mo with a 14-day trial.',
+    description: 'Websites, local search, AI call answering and follow-up for electricians. Every call answered, every quote followed up. From $97/mo with a 14-day free trial.',
     eyebrow: 'For electrical contractors',
     h1: 'Electrician marketing & AI answering <span class="text-gradient-teal">for electricians</span>',
     lead: 'We build the complete system that turns searches and calls into booked electrical jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call, and follow-up that books the quote.',
-    answer: 'A <strong>complete growth system for electricians</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent calls like a power outage or burning smell go straight to you, and quotes and reviews are followed up automatically. Plans start at $197 per month with a 14-day trial.',
+    answer: 'A <strong>complete growth system for electricians</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent calls like a power outage or burning smell go straight to you, and quotes and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
     problemTitle: 'You can’t answer the phone with your hands in a panel',
     problem: [
       'Electrical work needs both hands and full attention. When the phone rings mid-job, it goes to voicemail, and the customer who needed a panel upgrade or an outlet fixed calls the next electrician instead.',
@@ -78,11 +78,11 @@ const TRADES = {
     noun: 'roofers',
     business: 'roofing business',
     title: 'Roofing Marketing & AI Answering in Texas | Voxilai',
-    description: 'Websites, local search, storm-season call answering and estimate follow-up for roofing contractors. From $197/mo with a 14-day trial on every service.',
+    description: 'Websites, local search, storm-season call answering and estimate follow-up for roofing contractors. From $97/mo with a 14-day free trial.',
     eyebrow: 'For roofing contractors',
     h1: 'Roofing marketing & storm-season <span class="text-gradient-teal">call answering</span>',
     lead: 'We build the complete system that turns searches and calls into signed roofing jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call after a storm, and follow-up that books the inspection.',
-    answer: 'A <strong>complete growth system for roofers</strong> connects every step from search to signed job: homeowners find you on Google and in AI answers, your website and AI receptionist answer every call even after a storm, inspections are booked into your calendar, and estimates and reviews are followed up automatically. Plans start at $197 per month with a 14-day trial.',
+    answer: 'A <strong>complete growth system for roofers</strong> connects every step from search to signed job: homeowners find you on Google and in AI answers, your website and AI receptionist answer every call even after a storm, inspections are booked into your calendar, and estimates and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
     problemTitle: 'After a storm, the roofer who answers first gets the job',
     problem: [
       'After hail or high winds, homeowners call several roofers at once. Your crews are on roofs and your phone is overloaded. The homeowner who reaches a person first books that company’s inspection.',
@@ -105,10 +105,9 @@ const TRADES = {
 
 const sharedFaqs = (t) => [
   { q: 'Will my customers know they are talking to an AI?', a: `It sounds natural and speaks in your business name. If you prefer, we set it to tell callers it is your virtual assistant. Urgent or tricky calls go straight to you.` },
-  { q: 'Can it answer Spanish-speaking callers?', a: 'Yes. The AI can answer in Spanish as well as English.' },
-  { q: 'How much does it cost?', a: 'Never-Miss-A-Job for trades is a $497 one-time setup and $197 per month. The AI Voice Receptionist, which answers calls by voice, is $697 setup, $297 per month and $0.40 per minute of calls the AI answers. All prices are in USD.' },
+  { q: 'How much does it cost?', a: 'Missed-Call Rescue is a $200 one-time setup and $97 per month. AI Front Desk, which answers calls by voice, is $497 setup, $297 per month and $0.40 per minute of calls the AI answers. The Complete Growth System, with your website and local search, starts at $997 per month. All prices are in USD.' },
   { q: 'How long does setup take?', a: `Your system is live in 10 business days. You spend about an hour with us; we set up everything else for your ${t.business}.` },
-  { q: 'Can I try it first?', a: 'Yes. Every Voxilai service comes with a 14-day trial, so you can see it working on your own calls and leads before you decide.' },
+  { q: 'Can I try it first?', a: 'Yes. Every Voxilai service comes with a 14-day free trial, so you can see it working on your own calls and leads before you pay anything.' },
 ];
 
 const renderTradeHub = (key) => {
@@ -128,10 +127,10 @@ const renderTradeHub = (key) => {
       answer: t.answer,
       facts: [
         { label: 'Answering', value: '24/7' },
-        { label: 'Plans from', value: '$197/mo' },
+        { label: 'Plans from', value: '$97/mo' },
         { label: 'Live in', value: '10 business days' },
       ],
-      primary: 'Start your 14-day trial',
+      primary: 'Start your 14-day free trial',
       primaryHref: trialUrl,
       primaryCta: `${key}_hero`,
       secondary: { label: 'Work out your missed-call cost', href: CALCULATOR },
@@ -180,7 +179,7 @@ const renderTradeHub = (key) => {
     <section class="section-base section-pad section-seam" id="pricing">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-5xl">
-          ${sectionHead({ eyebrowText: 'Pricing', title: `Plans for ${t.noun}`, lead: 'Published prices in USD. Every plan starts with a 14-day trial.' })}
+          ${sectionHead({ eyebrowText: 'Pricing', title: `Plans for ${t.noun}`, lead: 'Published prices in USD. Every plan starts with a 14-day free trial.' })}
           <div class="pricing-table">${dataTable({ caption: `Plans for ${t.noun}, prices in USD`, ...PRICE_ROWS })}</div>
           <p data-reveal class="text-tagline-2 mt-6 text-secondary/65">Websites and local search are quoted after a short call, because they depend on how many services and areas you cover. See every plan on the ${a('/pricing/', 'pricing page')}.</p>
         </div>
@@ -203,9 +202,9 @@ const renderTradeHub = (key) => {
     <section class="section-base section-pad section-seam">
       <div class="main-container relative z-10 text-center">
         <h2 data-reveal class="text-heading-5 sm:text-heading-4 font-semibold tracking-tight text-secondary">${t.finalTitle}</h2>
-        <p data-reveal class="text-tagline-1 mx-auto mt-4 max-w-2xl text-secondary/65">Every service comes with a 14-day trial. Client satisfaction is our priority: if something isn't right, we change it.</p>
+        <p data-reveal class="text-tagline-1 mx-auto mt-4 max-w-2xl text-secondary/65">Every service comes with a 14-day free trial. Client satisfaction is our priority: if something isn't right, we change it.</p>
         <div data-reveal class="mt-8 flex flex-wrap justify-center gap-3">
-          <a href="${trialUrl}" class="cta cta-lg cta-coral" data-cta="${key}_bottom">Start your 14-day trial${arrow()}</a>
+          <a href="${trialUrl}" class="cta cta-lg cta-coral" data-cta="${key}_bottom">Start your 14-day free trial${arrow()}</a>
           <a href="${CALCULATOR}" class="cta cta-lg cta-ghost">Work out your missed-call cost</a>
         </div>
       </div>
@@ -232,8 +231,9 @@ const renderTradeHub = (key) => {
         areaServed: [{ '@type': 'State', name: 'Texas' }, { '@type': 'Country', name: 'United States' }],
         url: `${SITE.url}${path}`,
         offers: [
-          { '@type': 'Offer', name: 'Never-Miss-A-Job (trades)', price: '197', priceCurrency: 'USD', description: '$497 one-time setup, then $197 per month' },
-          { '@type': 'Offer', name: 'AI Voice Receptionist', price: '297', priceCurrency: 'USD', description: '$697 one-time setup, $297 per month, plus $0.40 per minute of calls the AI answers' },
+          { '@type': 'Offer', name: 'Missed-Call Rescue', price: '97', priceCurrency: 'USD', description: '$200 one-time setup, then $97 per month' },
+          { '@type': 'Offer', name: 'AI Front Desk', price: '297', priceCurrency: 'USD', description: '$497 one-time setup, $297 per month, plus $0.40 per minute of calls the AI answers' },
+          { '@type': 'Offer', name: 'Complete Growth System', price: '997', priceCurrency: 'USD', description: 'From $997 per month; setup quoted after a short call' },
         ],
       },
       faqSchema(faqs),

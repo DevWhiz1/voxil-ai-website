@@ -41,9 +41,9 @@ export default {
 ${table(
   ['Monthly price', 'Average job value', 'Jobs needed to break even'],
   [
-    ['$97 (Starter)', '$400', 'Less than 1'],
-    ['$197 (Never-Miss-A-Job, trades)', '$400', 'Less than 1'],
-    ['$297 + voice minutes (AI Voice Receptionist)', '$400', 'About 1 to 2, depending on minutes used'],
+    ['$97 (Missed-Call Rescue)', '$400', 'Less than 1'],
+    ['$297 + voice minutes (AI Front Desk)', '$400', 'About 1 to 2, depending on minutes used'],
+    ['From $997 + voice minutes (Complete Growth System)', '$400', 'About 3 or more, depending on plan and minutes'],
   ],
   'Break-even examples using Voxilai prices and a $400 job'
 )}

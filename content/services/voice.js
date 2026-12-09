@@ -207,10 +207,10 @@ export default {
       lead: 'DIY AI receptionist apps can be cheaper on paper, but you do the setup, writing and fixing yourself. Here is the difference.',
       head: ['', 'Done for you (Voxilai)', 'DIY software'],
       rows: [
-        ['Setup time', 'Live in 7–10 days; about an hour of your time', 'Depends on how much time you put in'],
+        ['Setup time', 'Live in 10 business days; about an hour of your time', 'Depends on how much time you put in'],
         ['Who writes the greeting and answers', 'We do, from your website and a call with you', 'You do'],
         ['Calendar and GoHighLevel booking', 'We connect and test it', 'You set it up, if the app supports your calendar'],
-        ['Monthly cost', 'From $97 per month plus one-time setup; voice answering $297 per month + $0.40 per minute', 'App subscription, plus your time'],
+        ['Monthly cost', 'From $97 per month plus one-time setup; AI Front Desk $297 per month + $0.40 per minute', 'App subscription, plus your time'],
         ['Fixing wrong answers', 'We read call summaries and update it', 'You check and fix it yourself'],
         ['Support', 'A person you can message', 'Usually help articles or a ticket queue'],
       ],
@@ -224,12 +224,11 @@ export default {
           'One setup fee and one monthly price, in USD. Missed-call text-back and booking links never use call minutes; you only pay per minute while the AI is talking to a caller on the voice plan.',
         ],
         html: `${guideTable('AI receptionist plans in USD', ['Plan', 'Setup (one time)', 'Monthly', 'Voice calls', 'What’s included'], [
-          ['Starter', '$200', '$97 per month', 'Not included', 'Missed-call text-back, booking link, appointment reminders'],
-          ['Never-Miss-A-Job (trades)', '$497', '$197 per month', 'Not included', 'Starter, plus quote follow-ups, review requests, Facebook and Instagram replies, weekly report'],
-          ['Never-Miss-A-Job (dental clinics)', '$697', '$297 per month', 'Not included', 'Same as trades, for dental clinics'],
-          ['AI Voice Receptionist', '$697', '$297 per month', '$0.40 per minute of calls the AI answers', 'Everything above, plus an AI that answers calls, qualifies and books'],
+          ['Missed-Call Rescue', '$200', '$97 per month', 'Not included', 'Missed-call text-back, Google review requests, monthly report'],
+          ['AI Front Desk', '$497', '$297 per month', '$0.40 per minute of calls the AI answers', 'Missed-Call Rescue, plus an AI that answers calls 24/7, flags emergencies and books the job'],
+          ['Complete Growth System', 'Quoted after a short call', 'From $997 per month', '$0.40 per minute of calls the AI answers', 'AI Front Desk, plus your website, local search, lead follow-up and past-customer campaigns'],
         ])}
-          <p class="mt-4 text-tagline-2 text-secondary/75">Example: 150 two-minute calls a month on the AI Voice Receptionist is 300 minutes, or $120, so that month costs $297 + $120 = $417. If we don’t capture extra leads in your first 30 days, you don’t pay for month two. See ${a('/pricing/', 'full AI receptionist pricing')}.</p>`,
+          <p class="mt-4 text-tagline-2 text-secondary/75">Example: 150 two-minute calls a month on AI Front Desk is 300 minutes, or $120, so that month costs $297 + $120 = $417. Every plan starts with a 14-day free trial. See ${a('/pricing/', 'full AI receptionist pricing')}.</p>`,
       },
       {
         id: 'industries',
@@ -281,7 +280,7 @@ export default {
     industries: ['medical-clinics', 'home-services', 'hvac', 'real-estate', 'law-firms', 'med-spas'],
     integrations: ['Google Calendar', 'Outlook', 'Calendly', 'Cal.com', 'GoHighLevel', 'Jobber', 'Housecall Pro', 'ServiceTitan', 'Clio', 'HubSpot', 'Twilio', 'Vapi', 'Retell AI'],
     faqs: [
-      { q: 'How much does an AI receptionist cost?', a: 'Plans start at a $200 setup fee and $97 per month. Never-Miss-A-Job is $497 setup and $197 per month for trades ($697 and $297 for dental clinics). The AI Voice Receptionist is $697 setup and $297 per month, plus $0.40 per minute of calls the AI answers. All prices are in USD.' },
+      { q: 'How much does an AI receptionist cost?', a: 'Missed-Call Rescue is a $200 setup fee and $97 per month. AI Front Desk is $497 setup and $297 per month, plus $0.40 per minute of calls the AI answers. The Complete Growth System starts at $997 per month. All prices are in USD.' },
       { q: 'Is an AI receptionist worth it for a small business?', a: 'Usually yes, if you get calls every day and one job or patient is worth more than the monthly price. It is not a fit if you get only a few calls a week.' },
       { q: 'AI receptionist vs answering service: which costs less?', a: 'For most small businesses the AI costs less: a flat monthly price plus only the minutes it is on a call, with no monthly minimum. It also books straight into your calendar instead of taking a message.' },
       { q: 'What does done-for-you mean?', a: 'We write the greeting and answers, connect your phone and calendar, test it on real calls and keep improving it. You spend about an hour with us at the start and then read the call summaries.' },

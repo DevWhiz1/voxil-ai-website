@@ -637,7 +637,7 @@ export default {
     integrations: ['GoHighLevel Sites', 'WordPress', 'Webflow', 'Google Business Profile', 'Google Analytics 4', 'Google Search Console'],
     faqs: [
       { q: 'How long does a home service website take?', a: 'Three to six weeks for most home service websites, depending on how many service and area pages you need and how quickly we get your details and photos.' },
-      { q: 'Can I try it before I commit?', a: 'Yes. Every Voxilai service comes with a 14-day trial. See <a href="/support/" class="text-primary-600 underline underline-offset-4">how the trial works</a>.' },
+      { q: 'Can I try it before I commit?', a: 'Yes. Every Voxilai service comes with a 14-day free trial. See <a href="/support/" class="text-primary-600 underline underline-offset-4">how the trial works</a>.' },
       { q: 'Do you write the wording?', a: 'Yes. We write every page from a short call with you about your services, areas and prices.' },
       { q: 'Will it help me show up in local searches?', a: 'It gives Google and AI answers what they need: clear service and area pages, your business details and reviews. Local rankings also depend on your Google Business Profile and reviews, which we help with in our <a href="/services/seo-paid-ads/" class="text-primary-600 underline underline-offset-4">local search service</a>.' },
       { q: 'Can you redesign my site without losing my rankings?', a: 'Yes. We keep your existing page addresses where we can and redirect the rest, so the rankings you already have carry over.' },

@@ -46,7 +46,7 @@ export const footerLinks = () => `${HEADER_NOTE}
     footLink('/portfolio/', 'Portfolio'),
     footLink('/pricing/', 'Pricing'),
     footLink('/case-studies/', 'Case studies'),
-    footLink('/support/', '14-day trial & support'),
+    footLink('/support/', '14-day free trial & support'),
     footLink('/faq.html', 'FAQ'),
     footLink('/contact.html', 'Contact'),
     footLink('/book-meeting.html', 'Book a call'),
