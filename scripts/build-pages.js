@@ -23,10 +23,12 @@ import { renderCaseStudiesHub, renderCaseStudy } from './templates/case-studies.
 import { renderBlogHub, renderPost } from './templates/blog.js';
 import { renderIndustriesHub, renderLocationsHub, renderServicesHub } from './templates/hubs.js';
 import { PLANS, renderPricing } from './templates/pricing.js';
+import { renderSupport } from './templates/support.js';
+import { PLUMBER_PAGES } from './templates/plumbers.js';
 import { plain } from './lib/ui.js';
 import { VIDEOS } from '../content/videos.js';
 import { footerLinks, footerLocations } from './templates/nav.js';
-import { homeVideos, homeWhiteLabel } from './templates/home.js';
+import { homeTrades, homeVideos, homeWhiteLabel } from './templates/home.js';
 import { renderCalculator, renderChecklist, renderMediaKit, renderResourcesHub, renderStatsHub } from './templates/resources.js';
 import { renderIndustry } from './templates/industry.js';
 import { renderAutomationPicker, renderChatbotCostCalculator, renderPlatformPicker, renderPromptGenerator, renderSavingsCalculator, renderSmsCounter, renderSpeedScorecard, renderVoiceCostCalculator } from './templates/resources-tools.js';
@@ -141,6 +143,8 @@ for (const p of posts) {
 resetDir('services');
 write('/services/', renderServicesHub());
 write('/pricing/', renderPricing());
+write('/support/', renderSupport());
+PLUMBER_PAGES.forEach(([url, render]) => write(url, render()));
 for (const s of ALL_SERVICES) {
   if (!services[s.slug]) throw new Error(`No content for service: ${s.slug}`);
   write(`/services/${s.slug}/`, renderService(s.slug, services[s.slug], posts));
@@ -224,6 +228,7 @@ writePartial('footer-links.htm', footerLinks());
 writePartial('footer-locations.htm', footerLocations());
 writePartial('home-white-label.htm', homeWhiteLabel());
 writePartial('home-videos.htm', homeVideos());
+writePartial('home-trades.htm', homeTrades());
 fs.writeFileSync(path.join(partialDir, 'brand-mark.htm'), brandMark());
 fs.writeFileSync(path.join(partialDir, 'brand-mark-flat.htm'), brandMarkFlat());
 fs.writeFileSync(path.join(partialDir, 'hero-lines.htm'), heroLines());
@@ -245,6 +250,8 @@ const KEY_FACTS = [
   '- What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.',
   '- Founder: Abdul Moeez.',
   `- Website: ${U}/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai`,
+  '- Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.',
+  `- Trial: every Voxilai service comes with a 14-day trial. Details: ${U}/support/`,
   '- Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.',
   '- Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.',
   '- Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.',
@@ -278,6 +285,11 @@ const llms = [
   '## Core pages',
   `- [Home](${U}/): Overview of Voxilai services and approach`,
   `- [Pricing](${U}/pricing/): AI receptionist plans and prices in USD`,
+  `- [Plumbers](${U}/plumbers/): booked-job systems for plumbing businesses (website, local search, AI answering, chat, follow-up)`,
+  `- [AI answering service for plumbers](${U}/plumbers/ai-answering-service/)`,
+  `- [Missed call calculator for plumbers](${U}/plumbers/missed-call-calculator/)`,
+  `- [Houston plumbers](${U}/plumbers/houston/): Houston, Katy, Cypress, Fulshear, The Woodlands, Sugar Land`,
+  `- [Support and 14-day trial](${U}/support/): every Voxilai service has a 14-day trial; how to reach support`,
   `- [For Agencies](${U}/for-agencies/): White label fulfillment partner program`,
   `- [All services](${U}/services/): ${ALL_SERVICES.length} AI automation services`,
   `- [About](${U}/about.html)`,

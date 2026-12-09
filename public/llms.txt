@@ -8,6 +8,8 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 - What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.
 - Founder: Abdul Moeez.
 - Website: https://www.voxilai.tech/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai
+- Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.
+- Trial: every Voxilai service comes with a 14-day trial. Details: https://www.voxilai.tech/support/
 - Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.
 - Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.
 - Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.
@@ -31,6 +33,11 @@ Contact: info@voxilai.tech · Book a call: https://www.voxilai.tech/book-meeting
 ## Core pages
 - [Home](https://www.voxilai.tech/): Overview of Voxilai services and approach
 - [Pricing](https://www.voxilai.tech/pricing/): AI receptionist plans and prices in USD
+- [Plumbers](https://www.voxilai.tech/plumbers/): booked-job systems for plumbing businesses (website, local search, AI answering, chat, follow-up)
+- [AI answering service for plumbers](https://www.voxilai.tech/plumbers/ai-answering-service/)
+- [Missed call calculator for plumbers](https://www.voxilai.tech/plumbers/missed-call-calculator/)
+- [Houston plumbers](https://www.voxilai.tech/plumbers/houston/): Houston, Katy, Cypress, Fulshear, The Woodlands, Sugar Land
+- [Support and 14-day trial](https://www.voxilai.tech/support/): every Voxilai service has a 14-day trial; how to reach support
 - [For Agencies](https://www.voxilai.tech/for-agencies/): White label fulfillment partner program
 - [All services](https://www.voxilai.tech/services/): 32 AI automation services
 - [About](https://www.voxilai.tech/about.html)

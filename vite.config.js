@@ -10,7 +10,7 @@ import { seoData } from './src/seo-data.js';
 
 // Every .html file is a Vite entry: the hand-written pages at the root plus the
 // generated sections (services/, locations/, …) written by scripts/build-pages.js.
-const PAGE_DIRS = ['', 'services', 'locations', 'industries', 'blog', 'resources', 'for-agencies', 'case-studies', 'portfolio', 'pricing'];
+const PAGE_DIRS = ['', 'services', 'locations', 'industries', 'blog', 'resources', 'for-agencies', 'case-studies', 'portfolio', 'pricing', 'support', 'plumbers'];
 
 const collectHtml = (dir, out) => {
   const abs = path.resolve(__dirname, dir);
@@ -44,6 +44,16 @@ const jsToBottomNoModule = () => {
     },
   };
 };
+// "Skip to main content" link on every page (WCAG 2.4.1), for keyboard and
+// screen-reader users and for AI agents that read the accessibility tree.
+const skipLink = () => ({
+  name: 'skip-link',
+  transformIndexHtml(html) {
+    if (!/<main[\s>]/.test(html) || html.includes('class="skip-link"')) return html;
+    html = html.replace(/<main(?![^>]*\sid=)([\s>])/, '<main id="main-content" tabindex="-1"$1');
+    return html.replace(/(<body[^>]*>)/, '$1\n    <a href="#main-content" class="skip-link">Skip to main content</a>');
+  },
+});
 const cssCrossOriginRemove = () => {
   return {
     name: 'css-cross-origin-remove',
@@ -197,6 +207,7 @@ const seoOptimizer = () => {
 export default defineConfig({
   plugins: [
     tailwindcss(),
+    skipLink(),
     injectHTML({
       tagName: 'Component',
     }),

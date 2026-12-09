@@ -6,6 +6,8 @@
 - What it is: Voxilai is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.
 - Founder: Abdul Moeez.
 - Website: https://www.voxilai.tech/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai
+- Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.
+- Trial: every Voxilai service comes with a 14-day trial. Details: https://www.voxilai.tech/support/
 - Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.
 - Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.
 - Where: remote team working with clients in the United States, United Kingdom, Canada, Australia, Germany, the Netherlands, the UAE and Pakistan. All prices are in USD.
@@ -845,42 +847,42 @@ A: Yes, LLMs, voice agents and RAG pipelines. See AI chatbot development.
 ## Service: Website Design
 URL: https://www.voxilai.tech/services/website-design/
 
-Professional website design for service businesses combines conversion-focused design, fast performance, mobile-first layouts and technical SEO, including structured data for search and AI answer engines, with built-in lead capture, booking, chat and CRM integration so visitors become inquiries automatically.
+A good website for a home service business loads fast on a phone, shows exactly which services and areas you cover, puts reviews and a phone number on every page, and lets customers book or chat any time. We build it as part of the complete Voxilai system, connected to your AI receptionist, chatbot and CRM, so every visitor who calls, chats or fills a form gets an answer.
 
-Q: How long does a website take?
-A: Three to six weeks for most service-business sites, depending on page count and content readiness.
+Q: How long does a home service website take?
+A: Three to six weeks for most home service websites, depending on how many service and area pages you need and how quickly we get your details and photos.
 
-Q: Which platform do you build on?
-A: WordPress, Webflow, GoHighLevel or custom code, chosen for your needs, budget and who will maintain it.
+Q: Can I try it before I commit?
+A: Yes. Every Voxilai service comes with a 14-day trial. See how the trial works.
 
-Q: Will my site be optimized for AI search?
-A: Yes, clean semantic HTML, structured data, answer-first content and entity consistency help AI Overviews and assistants understand and cite your business. See our guide to getting recommended by ChatGPT.
+Q: Do you write the wording?
+A: Yes. We write every page from a short call with you about your services, areas and prices.
 
-Q: Do you write the content?
-A: Yes, copywriting is included, with your input on services and differentiators.
+Q: Will it help me show up in local searches?
+A: It gives Google and AI answers what they need: clear service and area pages, your business details and reviews. Local rankings also depend on your Google Business Profile and reviews, which we help with in our local search service.
 
-Q: Can you redesign without losing rankings?
-A: Yes, we map redirects, preserve URLs where possible and protect existing SEO value.
+Q: Can you redesign my site without losing my rankings?
+A: Yes. We keep your existing page addresses where we can and redirect the rest, so the rankings you already have carry over.
 
 ## Service: SEO & Paid Ads
 URL: https://www.voxilai.tech/services/seo-paid-ads/
 
-SEO and paid ads are the two main ways to get found online. SEO earns organic rankings in Google and visibility in AI answer engines through technical fixes, content and authority; paid ads buy immediate visibility on Google, Meta and other platforms. Combined with fast automated follow-up, they produce a predictable flow of leads.
+Local SEO for home service businesses is the work that helps you appear when people nearby search for what you do, such as "plumber near me" or "AC repair". It covers your Google Business Profile, a page for each service and service area, steady new reviews, consistent business listings and content that AI assistants can read and cite. We connect it to your AI receptionist and follow-up, so the extra calls turn into booked jobs.
 
-Q: What is AEO and GEO?
-A: Answer Engine Optimization (AEO) structures content so it can be pulled directly into answers, featured snippets, voice assistants and AI Overviews. Generative Engine Optimization (GEO) focuses on being cited by AI assistants like ChatGPT, Perplexity and Gemini. Both reward clear, factual, well-structured content with strong entity signals.
+Q: What is local SEO for a home service business?
+A: It is the work that helps you appear when people nearby search for your services: your Google Business Profile, service and area pages, reviews and consistent business listings.
 
-Q: How long does SEO take?
-A: Technical fixes and local improvements can show results within weeks; competitive rankings usually take several months of consistent work. Paid ads can produce leads immediately.
+Q: How long does local SEO take?
+A: Fixes to your Google profile and listings can help within weeks. Ranking well in a competitive area usually takes several months of steady work.
 
 Q: Do you guarantee rankings?
-A: No honest agency can guarantee rankings. We commit to the work, the transparency and the metrics, and we report on leads and revenue, not vanity positions.
+A: No. No honest agency can guarantee rankings. We commit to the work, show you what we did, and report on calls and booked jobs.
 
-Q: Why connect ads to automation?
-A: Lead response speed strongly affects conversion. Automated follow-up makes sure ad-generated leads are contacted in seconds, which protects your cost per acquisition.
+Q: What about ChatGPT and AI search?
+A: AI assistants recommend businesses they can read about clearly. We write your pages and business details so they can understand and cite you. See our guide on getting recommended by ChatGPT.
 
-Q: Do I need long contracts?
-A: No. We work month-to-month after an initial setup period.
+Q: Can I try it before I commit?
+A: Yes. Every Voxilai service comes with a 14-day trial. See how the trial works.
 
 ## Service: AI SaaS Development
 URL: https://www.voxilai.tech/services/ai-saas-development/

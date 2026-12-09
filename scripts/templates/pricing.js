@@ -98,7 +98,7 @@ export const renderPricing = () => {
     <section class="section-base section-pad section-seam" id="plans">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-5xl">
-          ${sectionHead({ eyebrowText: 'Plans', title: 'Pick the plan that fits your business', lead: 'All prices are in USD. Quotes in AUD and GBP are available on request.' })}
+          ${sectionHead({ eyebrowText: 'Plans', title: 'Pick the plan that fits your business', lead: 'All prices are in USD and current as of December 2026. Quotes in AUD and GBP are available on request.' })}
           <div class="pricing-table">${dataTable({ caption: 'AI receptionist plans and prices in USD', ...PLANS })}</div>
           <p data-reveal class="text-tagline-2 mt-6 text-secondary/75">Missed-call texts and booking links do not use call minutes. You only pay per minute while the AI is on a call. Customised voices, cloned voices and extra languages are quoted per project.</p>
           <p data-reveal class="text-tagline-2 mt-3 text-secondary/75">For dental clinics, the system handles booking, reminders and enquiry follow-up only. The AI Voice Receptionist is not available with HIPAA compliance.</p>
@@ -137,6 +137,7 @@ export const renderPricing = () => {
         <div data-reveal class="pricing-guarantee mx-auto max-w-3xl">
           <p class="text-tagline-3 font-semibold tracking-[0.12em] text-primary-700 uppercase">Our guarantee</p>
           <p class="text-heading-6 mt-3 font-semibold text-secondary">Live in 7 days from receiving your onboarding form, or we keep working free until it is. If we don’t capture extra leads in your first 30 days, you don’t pay for month two.</p>
+          <p class="text-tagline-2 mt-4 text-secondary/75"><strong>Want to test it first?</strong> Every Voxilai service comes with a <a href="/support/#trial">14-day trial</a>.</p>
           <p class="text-tagline-2 mt-4 text-secondary/75"><strong>What counts as a captured lead:</strong> a missed caller or message that replied and moved toward a booking.</p>
         </div>
       </div>

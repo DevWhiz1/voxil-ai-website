@@ -37,11 +37,13 @@ export const footerLinks = () => `${HEADER_NOTE}
   ${footCol('Industries', [...FOOTER_INDUSTRIES.map((slug) => footLink(industryUrl(slug), INDUSTRIES.find((i) => i.slug === slug).name)), footLink('/industries/', 'All industries')])}
   ${footCol('Resources', [...FOOTER_RESOURCES.map(([s, l]) => footLink(resourceUrl(s), l)), footLink('/blog/', 'Blog'), footLink('/resources/', 'All free tools')])}
   ${footCol('Company', [
+    footLink('/plumbers/', 'For plumbers'),
     footLink('/about.html', 'About us'),
     footLink('/for-agencies/', 'White label'),
     footLink('/portfolio/', 'Portfolio'),
     footLink('/pricing/', 'Pricing'),
     footLink('/case-studies/', 'Case studies'),
+    footLink('/support/', '14-day trial & support'),
     footLink('/faq.html', 'FAQ'),
     footLink('/contact.html', 'Contact'),
     footLink('/book-meeting.html', 'Book a call'),

@@ -58,42 +58,31 @@ Colors match the site: white background, ink text, teal accents.
           <ul class="check-list" style="--accent: #0769b4">
             <li class="text-tagline-2">30 minutes, free, no obligation</li>
             <li class="text-tagline-2">Video call at a time that suits you</li>
-            <li class="text-tagline-2">Prefer email? <a href="mailto:info@voxilai.tech" class="font-semibold text-primary-700 underline underline-offset-4">info@voxilai.tech</a></li>
+            <li class="text-tagline-2">Prefer writing? Email <a href="mailto:info@voxilai.tech" class="font-semibold text-primary-700 underline underline-offset-4">info@voxilai.tech</a></li>
           </ul>
         </div>
       </aside>
 
       <!-- Scheduler -->
       <div data-reveal class="flex flex-col">
-      <div class="calendly-frame flex flex-1 flex-col">
-        <!-- Loader overlay, removed by src/js/common/calendly-loader.js once the scheduler is ready.
-             It sits beside the widget, never inside it, because Calendly fills the widget element. -->
-        <div class="calendly-loader" data-calendly-loader role="status" aria-live="polite">
-          <div class="vx-cal-loader__card" aria-hidden="true">
-            <span class="vx-cal-skel w-2/5"></span>
-            <span class="vx-cal-skel w-3/5"></span>
-            <span class="vx-cal-skel vx-cal-skel--grid"></span>
-          </div>
-          <span class="vx-cal-spinner" aria-hidden="true"></span>
-          <p class="text-tagline-2 mt-4 font-medium text-secondary/70">Loading available times…</p>
-          <p class="text-tagline-3 mt-1 text-secondary/60">This usually takes a few seconds.</p>
-        </div>
-        <div
-          class="calendly-inline-widget w-full"
-          data-url="https://calendly.com/ahmadbajwa3095?hide_gdpr_banner=1&background_color=ffffff&text_color=0c1220&primary_color=0f9f93"
-          style="min-width: 320px; height: 760px"
-        ></div>
-        <p class="text-tagline-3 border-t border-stroke-2 px-4 py-3 text-center text-secondary/60">
-          Calendar not loading?
-          <a href="https://calendly.com/ahmadbajwa3095" target="_blank" rel="noopener" class="font-semibold text-primary-700 underline underline-offset-4">Open it in a new tab</a>
-        </p>
+      <Component src="src/components/shared/calendly.htm" />
       </div>
       </div>
     </div>
   </div>
 </section>
 
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+<section class="section-base section-pad-sm section-seam" id="written-request" aria-labelledby="written-request-title">
+  <div class="main-container relative z-10 max-w-3xl">
+    <h2 id="written-request-title" data-reveal class="text-heading-6 font-semibold text-secondary">Prefer to write instead of using the calendar?</h2>
+    <p data-reveal class="text-tagline-1 mt-3 text-secondary/70">
+      Email <a href="mailto:info@voxilai.tech" class="font-semibold text-primary-700 underline underline-offset-4">info@voxilai.tech</a>
+      and we will reply with times that suit you, or answer your questions in writing if you would rather not talk on the phone.
+      Need captions on the video call? Say so and we will turn on live captions.
+    </p>
+  </div>
+</section>
 
 <section class="section-base section-pad-sm section-seam">
   <div class="main-container relative z-10 max-w-3xl">

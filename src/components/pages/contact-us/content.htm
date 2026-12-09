@@ -43,8 +43,8 @@ Field names match src/js/common/contact-form.js.
         <div data-reveal class="glass-card">
           <p class="text-tagline-3 font-semibold tracking-[0.14em] text-secondary/60 uppercase">What happens next</p>
           <ol class="mt-4 space-y-3">
-            <li class="flex gap-3 text-tagline-2 text-secondary/75"><span class="font-semibold text-primary-700">1.</span>We read your brief and reply within one business day.</li>
-            <li class="flex gap-3 text-tagline-2 text-secondary/75"><span class="font-semibold text-primary-700">2.</span>A short call to confirm scope, tools and goals.</li>
+            <li class="flex gap-3 text-tagline-2 text-secondary/75"><span class="font-semibold text-primary-700">1.</span>Pick a time in the calendar, or email us if you prefer.</li>
+            <li class="flex gap-3 text-tagline-2 text-secondary/75"><span class="font-semibold text-primary-700">2.</span>A short call to understand your business and goals.</li>
             <li class="flex gap-3 text-tagline-2 text-secondary/75"><span class="font-semibold text-primary-700">3.</span>A fixed-price proposal with a timeline, usually within two days.</li>
           </ol>
           <div class="hairline my-5"></div>
@@ -58,72 +58,10 @@ Field names match src/js/common/contact-form.js.
         </div>
       </aside>
 
-      <!-- Form -->
-      <div data-reveal class="glass-card md:p-9">
-        <h2 class="text-heading-6 font-semibold text-secondary">Send us a brief</h2>
-        <p class="text-tagline-2 mt-1 text-secondary/60">A few details help us come back with something useful.</p>
-
-        <form id="contact-form" class="mt-7 grid gap-5 sm:grid-cols-2" novalidate>
-          <div>
-            <label for="fullname" class="field-label">Full name</label>
-            <input id="fullname" name="fullname" type="text" autocomplete="name" required class="field-input" placeholder="Jane Smith" />
-            <p class="field-error hidden"></p>
-          </div>
-          <div>
-            <label for="company" class="field-label">Company</label>
-            <input id="company" name="company" type="text" autocomplete="organization" required class="field-input" placeholder="Acme Services" />
-            <p class="field-error hidden"></p>
-          </div>
-          <div>
-            <label for="email" class="field-label">Work email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required class="field-input" placeholder="jane@acme.com" />
-            <p class="field-error hidden"></p>
-          </div>
-          <div>
-            <label for="phone" class="field-label">Phone <span class="text-secondary/60">(optional)</span></label>
-            <input id="phone" name="phone" type="tel" autocomplete="tel" class="field-input" placeholder="+1 555 000 0000" />
-            <p class="field-error hidden"></p>
-          </div>
-          <div>
-            <label for="service" class="field-label">What do you need?</label>
-            <select id="service" name="service" required class="field-input">
-              <option value="">Select one</option>
-              <option>AI voice agent or receptionist</option>
-              <option>AI chatbot or WhatsApp automation</option>
-              <option>GoHighLevel setup or automation</option>
-              <option>CRM, workflow or API automation</option>
-              <option>Website or sales funnel</option>
-              <option>SEO and paid ads</option>
-              <option>AI SaaS development</option>
-              <option>Not sure yet</option>
-            </select>
-            <p class="field-error hidden"></p>
-          </div>
-          <div>
-            <label for="timeline" class="field-label">Timeline <span class="text-secondary/60">(optional)</span></label>
-            <select id="timeline" name="timeline" class="field-input">
-              <option value="">Select one</option>
-              <option>As soon as possible</option>
-              <option>Within a month</option>
-              <option>In the next quarter</option>
-              <option>Just exploring</option>
-            </select>
-            <p class="field-error hidden"></p>
-          </div>
-          <div class="sm:col-span-2">
-            <label for="message" class="field-label">Tell us about the project</label>
-            <textarea id="message" name="message" rows="5" required class="field-input" placeholder="What do you want to automate, and which tools do you use today?"></textarea>
-            <p class="field-error hidden"></p>
-          </div>
-          <label class="flex items-start gap-3 text-tagline-3 text-secondary/65 sm:col-span-2">
-            <input id="terms" type="checkbox" class="mt-0.5 size-4 shrink-0 rounded accent-primary-500" />
-            <span>I agree to the <a href="/privacy-policy.html" class="font-semibold text-primary-700 underline underline-offset-4">privacy policy</a> and <a href="/terms-conditions.html" class="font-semibold text-primary-700 underline underline-offset-4">terms</a>.</span>
-          </label>
-          <div class="sm:col-span-2">
-            <button type="submit" class="cta cta-lg cta-coral w-full">Send message</button>
-            <p id="form-status-message" class="text-tagline-2 mt-4 hidden rounded-xl border px-4 py-3 text-center" aria-live="polite"></p>
-          </div>
-        </form>
+      <!-- Scheduler -->
+      <div data-reveal class="flex flex-col">
+        <h2 class="text-heading-6 mb-4 font-semibold text-secondary">Book a free call</h2>
+      <Component src="src/components/shared/calendly.htm" />
       </div>
     </div>
   </div>

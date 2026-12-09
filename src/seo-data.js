@@ -1,8 +1,8 @@
 export const seoData = {
   index: {
-    title: 'Voxilai | AI Automation Agency & White Label GHL Partner',
+    title: 'Voxilai | AI Automation Agency for Texas Home Services',
     description:
-      'Voxilai is an AI automation agency, not software. We build and run AI receptionists, voice agents and GoHighLevel systems, and white label them for agencies.',
+      'Complete growth systems for Texas home service businesses: websites, local search, AI receptionist, chatbots and CRM follow-up. 14-day trial on every service.',
   },
   about: {
     title: 'About Voxilai | Meet Abdul Moeez & the Team',

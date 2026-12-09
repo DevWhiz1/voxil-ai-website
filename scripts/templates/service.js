@@ -25,8 +25,9 @@ import {
 // GoHighLevel hub: ghl-setup is the main GoHighLevel page. The overlapping
 // specialist pages point to it (banner + first related link) and the hub links
 // back to each, so ranking signals concentrate on one page instead of seven.
-// Services we don't actively sell: live for visitors, kept out of Google.
-const NOINDEX_SERVICES = ['seo-paid-ads', 'website-design'];
+// Services kept out of Google (none right now; website-design and seo-paid-ads
+// became core home service offers in Dec 2026).
+const NOINDEX_SERVICES = [];
 
 const GHL_HUB = 'ghl-setup';
 const GHL_SPOKES = ['ghl-expert', 'gohighlevel-ai', 'ghl-migration', 'ghl-snapshot', 'ghl-virtual-assistant', 'ghl-white-label-saas'];

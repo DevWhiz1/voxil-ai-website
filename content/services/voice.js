@@ -185,6 +185,7 @@ export default {
       'Urgent calls passed to your phone',
       'Call summaries by text or email',
       'Missed-call text-back on every plan',
+      'Text booking for customers who would rather not call, including deaf and hard-of-hearing customers',
     ],
     featuresTitle: 'Calls it handles <span class="text-gradient-teal">every day</span>',
     featuresLead: 'Three common call types, handled start to finish. Watch the real build above, or book a free audit and we will play you a live demo call.',

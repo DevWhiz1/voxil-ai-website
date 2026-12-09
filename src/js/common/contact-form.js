@@ -35,6 +35,14 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
     clearAllErrors();
 
+    // Honeypot: the hidden "website" field is only ever filled in by bots.
+    // Show the normal success message and send nothing.
+    if (form.elements.website?.value) {
+      showFormMessage('Your message has been sent successfully! We\'ll get back to you soon.', 'success');
+      form.reset();
+      return;
+    }
+
     // Validate
     let hasError = false;
     const formData = {};

@@ -127,13 +127,29 @@
     "date": "2026-12-07",
     "hash": "7509bdcbf18f72b4"
   },
+  "/plumbers/": {
+    "date": "2026-12-09",
+    "hash": "4068192a9cb25793"
+  },
+  "/plumbers/ai-answering-service/": {
+    "date": "2026-12-09",
+    "hash": "0fb543dcda77791f"
+  },
+  "/plumbers/houston/": {
+    "date": "2026-12-09",
+    "hash": "3bf12a559fdc1d22"
+  },
+  "/plumbers/missed-call-calculator/": {
+    "date": "2026-12-09",
+    "hash": "a3d4a077dd5da591"
+  },
   "/portfolio/": {
     "date": "2026-12-05",
     "hash": "00fa0486ad3a23d2"
   },
   "/pricing/": {
-    "date": "2026-12-05",
-    "hash": "c3cde265e309e9be"
+    "date": "2026-12-08",
+    "hash": "25d4fe4519d35dda"
   },
   "/resources/": {
     "date": "2026-12-05",
@@ -248,8 +264,8 @@
     "hash": "e6a4c7e89885f7ce"
   },
   "/services/ai-receptionist/": {
-    "date": "2026-12-07",
-    "hash": "6910b17ea8e7a85e"
+    "date": "2026-12-08",
+    "hash": "1c93562255c84e4c"
   },
   "/services/ai-saas-development/": {
     "date": "2026-12-05",
@@ -320,16 +336,16 @@
     "hash": "b05aff657eadaa32"
   },
   "/services/seo-paid-ads/": {
-    "date": "2026-12-05",
-    "hash": "bc1c666b614e84bd"
+    "date": "2026-12-09",
+    "hash": "38543b28dc9527b9"
   },
   "/services/vapi-ai-integration/": {
     "date": "2026-12-05",
     "hash": "cea71697a7dcb30f"
   },
   "/services/website-design/": {
-    "date": "2026-12-05",
-    "hash": "8c3cdfdcb432f1ad"
+    "date": "2026-12-09",
+    "hash": "0688691f55691e43"
   },
   "/services/whatsapp-automation/": {
     "date": "2026-12-05",
@@ -338,5 +354,9 @@
   "/services/workflow-automation/": {
     "date": "2026-12-05",
     "hash": "f9bacc002baf6cf5"
+  },
+  "/support/": {
+    "date": "2026-12-09",
+    "hash": "0d4d8b068041e743"
   }
 }
