@@ -2226,3 +2226,35 @@
   background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='white'%3E%3Cpath fill-rule='evenodd' d='M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.58l7.3-7.3a1 1 0 0 1 1.4 0Z' clip-rule='evenodd'/%3E%3C/svg%3E") center / 0.75rem no-repeat;
 }
 .path-card__ctas { margin-top: auto; padding-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* Plan cards (pricing page and white-label pricing) */
+.plan-cards { display: grid; gap: 1.25rem; }
+@media (min-width: 900px) { .plan-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; } }
+.plan-card {
+  position: relative; display: flex; flex-direction: column; padding: 1.75rem; border-radius: 1.5rem;
+  background: #fff; border: 1px solid rgb(12 18 32 / 0.09); box-shadow: 0 20px 50px -34px rgb(7 105 180 / 0.4);
+}
+.plan-card--featured {
+  border-color: #0769b4; box-shadow: 0 0 0 1px #0769b4, 0 28px 60px -30px rgb(7 105 180 / 0.55);
+  background: linear-gradient(180deg, #f2f8fd, #fff 38%);
+}
+.plan-card__badge {
+  position: absolute; top: -0.8rem; left: 1.75rem; padding: 0.3rem 0.75rem; border-radius: 999px;
+  background: #0769b4; color: #fff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em;
+}
+.plan-card__name { font-size: 1.125rem; font-weight: 700; color: #0c1220; }
+.plan-card__price { margin-top: 0.85rem; font-size: 2.25rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; color: #0c1220; }
+.plan-card__price span { margin-left: 0.25rem; font-size: 0.95rem; font-weight: 600; letter-spacing: 0; color: rgb(12 18 32 / 0.6); }
+.plan-card__sub { margin-top: 0.4rem; font-size: 0.875rem; color: rgb(12 18 32 / 0.64); }
+.plan-card__blurb { margin-top: 1rem; padding-bottom: 1rem; border-bottom: 1px solid rgb(12 18 32 / 0.08); font-size: 0.95rem; font-weight: 600; color: #05589a; }
+.plan-card__list { margin-top: 1rem; display: grid; gap: 0.6rem; }
+.plan-card__list li { position: relative; padding-left: 1.6rem; font-size: 0.925rem; line-height: 1.45; color: rgb(12 18 32 / 0.74); }
+.plan-card__list li::before {
+  content: ''; position: absolute; left: 0; top: 0.2rem; width: 1rem; height: 1rem; border-radius: 999px;
+  background: #0769b4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='white'%3E%3Cpath fill-rule='evenodd' d='M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.58l7.3-7.3a1 1 0 0 1 1.4 0Z' clip-rule='evenodd'/%3E%3C/svg%3E") center / 0.7rem no-repeat;
+}
+.plan-card__cta { margin-top: auto; width: 100%; justify-content: center; }
+.plan-card__list { margin-bottom: 1.5rem; }
+.plan-note { margin-top: 1.5rem; text-align: center; font-size: 0.9rem; color: rgb(12 18 32 / 0.66); }
+.plan-note a { color: #05589a; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.plan-card__price--text { font-size: 1.6rem; color: #05589a; }

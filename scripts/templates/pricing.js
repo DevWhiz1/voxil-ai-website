@@ -3,7 +3,7 @@
 // value, guarantee, process, fit, comparison, agencies, FAQ, call to action.
 // Copy rules: plain language (no "CRM", "workflows", "AI agents"), every price
 // as HTML text, no partner prices, no compliance claims.
-import { arrow, breadcrumbSchema, checkList, dataTable, faqBlock, faqSchema, hero, page, sectionHead, webPageSchema } from '../lib/ui.js';
+import { arrow, breadcrumbSchema, checkList, dataTable, faqBlock, faqSchema, hero, page, planCards, sectionHead, webPageSchema } from '../lib/ui.js';
 
 const link = (href, text) => `<a href="${href}">${text}</a>`;
 const AUDIT_URL = '/book-meeting.html?source=pricing';
@@ -28,6 +28,39 @@ export const PLANS = {
     ['Live in', '10 business days', '10 business days', 'Front desk in 10 business days; website and local search on an agreed schedule'],
   ],
 };
+
+// Plan cards shown on /pricing/ (PLANS above stays the source for llms.txt facts).
+const PLAN_CARDS = [
+  {
+    name: 'Missed-Call Rescue',
+    price: '$97',
+    unit: '/month',
+    sub: '+ $200 one-time setup',
+    blurb: 'For owner-operators who miss calls on the job',
+    features: ['Missed-call text-back', 'Text registration with US carriers', 'Google review requests', 'Monthly report'],
+    cta: { label: 'Start free trial', href: '/book-meeting.html?source=pricing-rescue' },
+  },
+  {
+    name: 'AI Front Desk',
+    price: '$297',
+    unit: '/month',
+    sub: '+ $497 setup, + $0.40 per minute the AI is on a call',
+    blurb: 'Every call answered, 24/7',
+    features: ['Everything in Missed-Call Rescue', 'AI answers every call, day and night', 'Emergencies flagged and sent to you', 'Jobs booked into your calendar or job software'],
+    cta: { label: 'Start free trial', href: '/book-meeting.html?source=pricing-front-desk' },
+    featured: true,
+    badge: 'Most popular',
+  },
+  {
+    name: 'Complete Growth System',
+    price: 'From $997',
+    unit: '/month',
+    sub: 'Setup quoted after a short call',
+    blurb: 'Win your whole area',
+    features: ['Everything in AI Front Desk', 'Website that turns visits into calls', 'Local search and Google Business Profile', 'Lead follow-up and past-customer campaigns'],
+    cta: { label: 'Book a free call', href: '/book-meeting.html?source=pricing-growth' },
+  },
+];
 
 export const renderPricing = () => {
   const path = '/pricing/';
@@ -98,12 +131,9 @@ export const renderPricing = () => {
 
     <section class="section-base section-pad section-seam" id="plans">
       <div class="main-container relative z-10">
-        <div class="mx-auto max-w-5xl">
-          ${sectionHead({ eyebrowText: 'Plans', title: 'Pick the plan that fits your business', lead: 'All prices are in USD and current as of December 2026. Quotes in AUD and GBP are available on request.' })}
-          <div class="pricing-table">${dataTable({ caption: 'AI receptionist plans and prices in USD', ...PLANS })}</div>
-          <p data-reveal class="text-tagline-2 mt-6 text-secondary/75"><strong>Ads add-on:</strong> Google Search ads and Google Local Services Ads management from $500 per month per channel, plus your ad spend, paid to Google directly.</p>
-          <p data-reveal class="text-tagline-2 mt-3 text-secondary/75">Missed-call texts and booking links do not use call minutes. You only pay per minute while the AI is on a call. Customised voices, cloned voices and extra languages are quoted per project.</p>
-          <p data-reveal class="text-tagline-2 mt-3 text-secondary/75">For dental clinics, the system handles booking, reminders and enquiry follow-up only. AI Front Desk is not available with HIPAA compliance.</p>
+        <div class="mx-auto max-w-6xl">
+          ${sectionHead({ eyebrowText: 'Plans', title: 'Pick the plan that fits your business', lead: 'Prices in USD. Every plan starts with a 14-day free trial.', center: true })}
+          ${planCards({ plans: PLAN_CARDS, note: '<strong>Ads add-on:</strong> Google Search ads and Local Services Ads from $500 per month per channel, plus ad spend paid to Google. Missed-call texts do not use minutes. For dental clinics, the system handles booking, reminders and enquiry follow-up only.' })}
         </div>
       </div>
     </section>

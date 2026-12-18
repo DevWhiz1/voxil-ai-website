@@ -12,6 +12,7 @@ import {
   icon,
   linkCard,
   page,
+  planCards,
   plain,
   sectionHead,
   stepsBlock,
@@ -98,6 +99,33 @@ const serviceSchema = ({ path, name, description, offers }) => ({
 });
 
 // ---------------------------------------------------------------------------
+// White-label plans: structure only. Partner prices are never published; each is quoted on a call.
+const PARTNER_PLANS = [
+  {
+    name: 'Per-project builds',
+    price: 'Quoted per build',
+    blurb: 'One build, one fixed price, no retainer',
+    features: ['GoHighLevel sub-account builds', 'Funnels, websites and automations', 'Snapshot setup', 'Delivery date agreed before we start'],
+    cta: { label: 'Send us a scope', href: '/book-meeting.html?source=partner-project' },
+  },
+  {
+    name: 'Dedicated GHL assistant',
+    price: 'Quoted monthly',
+    blurb: 'A GoHighLevel-trained assistant on your accounts',
+    features: ['Works only on your accounts', 'CRM, pipelines and calendars', 'Workflow and funnel updates', 'On your schedule'],
+    cta: { label: 'Book a partner call', href: '/book-meeting.html?source=partner-va' },
+    featured: true,
+    badge: 'Ongoing support',
+  },
+  {
+    name: 'White-label AI agents',
+    price: 'Quoted per agent',
+    blurb: 'AI voice and chat agents you resell as your own',
+    features: ['Built and tuned under your brand', 'Connected to your clients’ GoHighLevel', 'You set your own resale price', 'We never contact your clients unless you ask us to'],
+    cta: { label: 'Book a partner call', href: '/book-meeting.html?source=partner-ai' },
+  },
+];
+
 export const renderAgencyHub = (c) => {
   const path = agencyUrl();
   const crumbs = [
@@ -186,7 +214,17 @@ export const renderAgencyHub = (c) => {
     </section>`,
 
     `
-    <section class="section-soft section-pad section-seam">
+    <section class="section-soft section-pad section-seam" id="pricing">
+      <div class="main-container relative z-10">
+        <div class="mx-auto max-w-6xl">
+          ${sectionHead({ eyebrowText: 'Partner plans', title: 'What does a white-label partner <span class="text-gradient-teal">cost?</span>', lead: 'Every plan is quoted after a free partner call, based on your volume and the support you need.', center: true })}
+          ${planCards({ plans: PARTNER_PLANS, note: 'Support desk and larger programs are quoted too. Send us the scope and we reply with a fixed price and a delivery date.' })}
+        </div>
+      </div>
+    </section>`,
+
+    `
+    <section class="section-base section-pad section-seam">
       <div class="main-container relative z-10">
         <div data-reveal class="glass-card grid items-center gap-6 md:grid-cols-[auto_1fr_auto] md:p-8">
           <div class="flex -space-x-4">

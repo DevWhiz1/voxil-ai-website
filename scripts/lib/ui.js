@@ -356,3 +356,24 @@ export const videoGallery = (keys, { links = true, self = '' } = {}) => {
         </div>`;
   return { html, schemas: items.map((i) => i.schema) };
 };
+
+// Clean plan cards: name, price, one line, up to four bullets, one button.
+// plans: [{ name, price, unit, sub, blurb, features: [], cta: { label, href }, featured, badge }]
+export const planCards = ({ plans, note = '' }) => `
+          <div class="plan-cards">
+            ${plans
+              .map(
+                (p) => `
+            <article data-reveal class="plan-card${p.featured ? ' plan-card--featured' : ''}">
+              ${p.badge ? `<span class="plan-card__badge">${p.badge}</span>` : ''}
+              <h3 class="plan-card__name">${p.name}</h3>
+              <p class="plan-card__price${/\d/.test(p.price) ? '' : ' plan-card__price--text'}">${p.price}${p.unit ? `<span>${p.unit}</span>` : ''}</p>
+              ${p.sub ? `<p class="plan-card__sub">${p.sub}</p>` : ''}
+              <p class="plan-card__blurb">${p.blurb}</p>
+              <ul class="plan-card__list">${p.features.map((f) => `<li>${f}</li>`).join('')}</ul>
+              <a href="${p.cta.href}" class="cta cta-md ${p.featured ? 'cta-coral' : 'cta-ghost'} plan-card__cta">${p.cta.label}</a>
+            </article>`
+              )
+              .join('')}
+          </div>
+          ${note ? `<p data-reveal class="plan-note">${note}</p>` : ''}`;
