@@ -5,8 +5,43 @@
 // integrations or stats, and prices only from the published plans (USD).
 import { tradeDemoSections } from './trade-demo.js';
 import { SITE } from '../../content/site.js';
-import { ORG_ID, arrow, breadcrumbSchema, dataTable, faqBlock, faqSchema, featureCard, hero, linkCard, page, sectionHead, videoGallery, webPageSchema } from '../lib/ui.js';
+import { ORG_ID, arrow, breadcrumbSchema, checkList, dataTable, faqBlock, faqSchema, featureCard, hero, linkCard, page, sectionHead, videoGallery, webPageSchema } from '../lib/ui.js';
 import { PRICE_ROWS } from './plumbers.js';
+
+
+// Texas section per trade (Texas is our home market): real seasonal patterns and
+// the state licensing body, no invented stats. We serve Texas remotely, no office there.
+const TEXAS = {
+  hvac: {
+    title: 'Built for Texas heat, and the odd Texas freeze',
+    points: [
+      'Summer runs well past 100°F in much of Texas, and a no-cool call in July can’t wait until morning. The AI answers at any hour and flags homes with babies, older residents or medical needs.',
+      'Cold snaps, like the February 2021 winter storm, flip demand to no-heat calls overnight. Your emergency rules switch with the season.',
+      'Tune-up reminders go out in spring and fall, before the rush, so your techs aren’t booked out when the heat arrives.',
+      'We can show your TDLR air conditioning and refrigeration contractor license number on your site and booking texts.',
+    ],
+  },
+  electricians: {
+    title: 'Built for Texas storms and outages',
+    points: [
+      'Spring storms and Gulf Coast hurricane season bring waves of outage, surge and generator calls. The AI takes every one, flags safety issues and books the rest.',
+      'After a widespread outage, your phone rings all at once. Callers get answered and a callback time instead of a busy line.',
+      'Panel upgrade, EV charger and generator quotes get followed up until they book or say no.',
+      'We can show your TDLR electrical contractor license number on your site and booking texts.',
+    ],
+  },
+  roofers: {
+    title: 'Built for Texas hail and hurricane season',
+    points: [
+      'Spring hail across North and Central Texas and the June to November hurricane season on the Gulf Coast bring storm calls in waves. The AI answers all of them and books inspections in order.',
+      'Every storm caller lands on a list, so you can work a neighborhood after the crews are free.',
+      'Inspections can be timed around insurance adjuster visits, and every estimate gets followed up.',
+      'Leaks during a storm are flagged to your crew lead right away, with the address and what the caller can see.',
+    ],
+  },
+};
+
+const CITIES = ['Houston', 'Dallas–Fort Worth', 'Austin', 'San Antonio'];
 
 const CALCULATOR = '/resources/lead-loss-calculator/';
 const a = (href, text) => `<a href="${href}" class="font-semibold text-primary-700 underline underline-offset-4">${text}</a>`;
@@ -18,8 +53,8 @@ const TRADES = {
     audience: 'HVAC businesses',
     noun: 'HVAC contractors',
     business: 'HVAC business',
-    title: 'AI Receptionist for HVAC Companies: Book No-Heat Calls',
-    description: 'No-heat and no-cool calls answered day and night, booked into your schedule and followed up. Live in 10 business days. Try it free for 14 days.',
+    title: 'AI Receptionist for Texas HVAC Companies: Book Every Call',
+    description: 'No-cool calls in a Texas summer answered day and night, booked and followed up. For HVAC companies across Texas. Live in 10 business days, 14-day free trial.',
     eyebrow: 'For HVAC contractors',
     h1: 'AI receptionist and booking system <span class="text-gradient-teal">for HVAC companies</span>',
     lead: 'We build the complete system that turns searches and calls into booked HVAC jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call, and follow-up that books the estimate.',
@@ -48,8 +83,8 @@ const TRADES = {
     audience: 'Electrical contractors',
     noun: 'electricians',
     business: 'electrical business',
-    title: 'AI Receptionist for Electricians: Never Miss a Quote Call',
-    description: 'Calls answered while you’re on the job, quotes followed up and reviews requested automatically. From $97/mo. 14-day free trial.',
+    title: 'AI Receptionist for Texas Electricians: Never Miss a Quote',
+    description: 'Calls answered while you’re on the job, quotes followed up and reviews requested. For electricians across Texas. From $97/mo, 14-day free trial.',
     eyebrow: 'For electrical contractors',
     h1: 'AI receptionist and booking system <span class="text-gradient-teal">for electricians</span>',
     lead: 'We build the complete system that turns searches and calls into booked electrical jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call, and follow-up that books the quote.',
@@ -78,8 +113,8 @@ const TRADES = {
     audience: 'Roofing contractors',
     noun: 'roofers',
     business: 'roofing business',
-    title: 'AI Receptionist for Roofers: Answer Storm-Season Calls',
-    description: 'Storm calls answered, inspections booked and every estimate followed up. Try our AI demo. Live in 10 business days, 14-day free trial.',
+    title: 'AI Receptionist for Texas Roofers: Answer Storm Calls',
+    description: 'Texas hail and storm calls answered, inspections booked and every estimate followed up. Live in 10 business days, 14-day free trial.',
     eyebrow: 'For roofing contractors',
     h1: 'AI receptionist and booking system <span class="text-gradient-teal">for roofers</span>',
     lead: 'We build the complete system that turns searches and calls into signed roofing jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call after a storm, and follow-up that books the inspection.',
@@ -192,10 +227,10 @@ const renderTradeHub = (key) => {
     <section class="section-soft section-pad section-seam" id="areas">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-3xl">
-          ${sectionHead({ eyebrowText: 'Where we work', title: `Serving ${t.noun} across the US` })}
-          <div data-reveal class="prose-ink">
-            <p>We work remotely with ${t.noun} anywhere in the United States. The system is set up on your service area, your prices and your emergency rules.</p>
-          </div>
+          ${sectionHead({ eyebrowText: 'Where we work', title: `Serving ${t.noun} across Texas`, lead: `Texas is our home market: ${CITIES.join(', ')} and the towns around them. We work remotely, so ${t.noun} anywhere in the US can start too.` })}
+          <h3 data-reveal class="text-heading-6 font-semibold text-secondary">${TEXAS[key].title}</h3>
+          <div data-reveal class="mt-4">${checkList(TEXAS[key].points, '#0769b4')}</div>
+          <p data-reveal class="text-tagline-2 mt-6 text-secondary/65">We have no office in Texas. Everything is set up on your service area, your prices and your emergency rules, over video calls.</p>
         </div>
       </div>
     </section>
@@ -231,7 +266,7 @@ const renderTradeHub = (key) => {
         serviceType: `Website, local search, AI answering and follow-up for ${t.audience.toLowerCase()}`,
         audience: { '@type': 'BusinessAudience', name: t.audience },
         provider: { '@id': ORG_ID },
-        areaServed: [{ '@type': 'Country', name: 'United States' }],
+        areaServed: [{ '@type': 'State', name: 'Texas' }, ...['Houston', 'Dallas', 'Fort Worth', 'Austin', 'San Antonio'].map((name) => ({ '@type': 'City', name, containedInPlace: { '@type': 'State', name: 'Texas' } })), { '@type': 'Country', name: 'United States' }],
         url: `${SITE.url}${path}`,
         offers: [
           { '@type': 'Offer', name: 'Missed-Call Rescue', price: '97', priceCurrency: 'USD', description: '$200 one-time setup, then $97 per month' },

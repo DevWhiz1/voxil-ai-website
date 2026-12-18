@@ -3,7 +3,7 @@
 //   /plumbers/ai-answering-service/    AI answering service for plumbers
 //   /plumbers/missed-call-calculator/  missed-call cost calculator
 //   /plumbers/houston/                 first city page (Texas is the first market)
-// Rules (audit plan, Dec 18 2026): no Texas in site copy, titles or schema; city detail goes in sales calls and ads. Earlier rule:
+// Rules (Dec 19 2026, user: "Texas is our area"): Texas in titles, metas, schema and the Where we work section; never in the H1; no Texas office claimed.
 // Houston page. No invented reviews, results, integrations or stats. Prices come
 // from the published plans on /pricing/ (USD). Plain language for visitors.
 import { SITE } from '../../content/site.js';
@@ -12,6 +12,9 @@ import { ORG_ID, arrow, breadcrumbSchema, checkList, dataTable, faqBlock, faqSch
 import { calcField, simpleHero } from './resources.js';
 
 const BASE = '/plumbers/';
+// Texas is our home market (schema only names the state and its largest metros; no office claimed).
+const TX_AREAS = [{ '@type': 'State', name: 'Texas' }, ...['Houston', 'Dallas', 'Fort Worth', 'Austin', 'San Antonio'].map((name) => ({ '@type': 'City', name, containedInPlace: { '@type': 'State', name: 'Texas' } })), { '@type': 'Country', name: 'United States' }];
+
 const URLS = {
   hub: BASE,
   answering: `${BASE}ai-receptionist/`,
@@ -115,8 +118,8 @@ const objectionFaqs = [
 export const renderPlumbersHub = () => {
   const path = URLS.hub;
   const crumbs = crumbsFor();
-  const title = 'AI Receptionist for Plumbers: Answer Every Call 24/7';
-  const description = 'Burst pipe at 9 p.m.? We answer, flag emergencies to your on-call plumber and book the job. Try our AI demo. Live in 10 business days, 14-day free trial.';
+  const title = 'AI Receptionist for Texas Plumbers: Answer Every Call';
+  const description = 'Burst pipe at 9 p.m.? We answer, flag emergencies to your on-call plumber and book the job. For plumbers across Texas. 14-day free trial.';
   const vids = videoGallery(['missed-call-text-back', 'ai-receptionist-ghl', 'google-reviews-autopilot'], { self: path });
 
   const body = `
@@ -193,10 +196,15 @@ export const renderPlumbersHub = () => {
     <section class="section-base section-pad section-seam" id="areas">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-3xl">
-          ${sectionHead({ eyebrowText: 'Where we work', title: 'Serving plumbers across the US' })}
-          <div data-reveal class="prose-ink">
-            <p>We work remotely with plumbing businesses anywhere in the United States. The system is set up on your service area, your prices and your emergency rules.</p>
-          </div>
+          ${sectionHead({ eyebrowText: 'Where we work', title: 'Serving plumbers across Texas', lead: 'Texas is our home market: Houston, Dallas–Fort Worth, Austin, San Antonio and the towns around them. We work remotely, so plumbers anywhere in the US can start too.' })}
+          <h3 data-reveal class="text-heading-6 font-semibold text-secondary">Built for how Texas plumbing calls come in</h3>
+          <div data-reveal class="mt-4">${checkList([
+            'Freeze nights, like the February 2021 winter storm, bring burst-pipe calls all at once. The AI answers every one, walks callers to the shutoff and queues them for your crews.',
+            'Slab leak and water heater calls get the right questions up front, so you know what you are driving to.',
+            'Summer drain and sewer calls on holiday weekends get answered and booked, not sent to voicemail.',
+            'We can show your TSBPE license number on your site and booking texts. See our guide to <a href="/blog/texas-plumbing-license-number-advertising/">Texas plumbing license numbers in advertising</a>.',
+          ], '#0769b4')}</div>
+          <p data-reveal class="text-tagline-2 mt-6 text-secondary/65">We have no office in Texas. Everything is set up on your service area, your prices and your emergency rules, over video calls.</p>
           <div data-reveal class="mt-6 flex flex-wrap gap-3">
             <a href="${URLS.houston}" class="chip-link"><span>Plumbers in Houston</span></a>
           </div>
@@ -216,7 +224,7 @@ export const renderPlumbersHub = () => {
     schema: [
       webPageSchema({ path, title, description }),
       breadcrumbSchema(crumbs),
-      serviceSchema({ path, name: 'Booked-job systems for plumbers', description, areaServed: [{ '@type': 'Country', name: 'United States' }] }),
+      serviceSchema({ path, name: 'Booked-job systems for plumbers', description, areaServed: TX_AREAS }),
       faqSchema(objectionFaqs),
       ...vids.schemas,
     ],
@@ -325,7 +333,7 @@ export const renderPlumbersAnswering = () => {
     schema: [
       webPageSchema({ path, title, description }),
       breadcrumbSchema(crumbs),
-      serviceSchema({ path, name: 'AI answering service for plumbers', description, areaServed: [{ '@type': 'Country', name: 'United States' }] }),
+      serviceSchema({ path, name: 'AI answering service for plumbers', description, areaServed: TX_AREAS }),
       faqSchema(faqs),
       ...(vid.schema ? [vid.schema] : []),
     ],

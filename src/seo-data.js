@@ -1,8 +1,8 @@
 export const seoData = {
   index: {
-    title: 'AI Receptionist & Automation for Local Businesses | Voxilai',
+    title: 'AI Receptionist & Automation for Texas Businesses | Voxilai',
     description:
-      'Every missed call is a lost customer. We answer 24/7, text back missed calls and book into your calendar. Live in 10 business days. 14-day free trial.',
+      'Every missed call is a lost customer. We answer 24/7, text back missed calls and book your calendar. Serving Texas and the US. 14-day free trial.',
   },
   about: {
     title: 'About Voxilai: The Team Behind Your AI Front Desk',

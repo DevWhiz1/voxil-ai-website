@@ -34,7 +34,7 @@ export const homeTrades = () => `${HEADER_NOTE}
       </li>`
       ).join('\n      ')}
     </ul>
-    <p data-reveal class="mt-8 text-center text-tagline-2 text-secondary/65">Run a different kind of local business? <a href="/industries/" class="font-semibold text-primary-700 underline underline-offset-4">See all industries</a> or ask on a call.</p>
+    <p data-reveal class="mt-8 text-center text-tagline-2 text-secondary/65">Our home market is Texas: Houston, Dallas–Fort Worth, Austin and San Antonio. We work with businesses across the US remotely. Run a different kind of local business? <a href="/industries/" class="font-semibold text-primary-700 underline underline-offset-4">See all industries</a> or ask on a call.</p>
   </div>
 </section>
 `;
