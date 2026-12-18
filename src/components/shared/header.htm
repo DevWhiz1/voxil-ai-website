@@ -1,15 +1,12 @@
 <!-- =========================
-Header: a dark floating bar with rounded ends; links grouped in an inner pill.
+Header: a light frosted floating bar with rounded ends; links grouped in an inner pill.
 State classes are applied by src/js/common/header.js
 ===========================-->
 <header class="site-header fixed top-0 left-0 z-50 w-full">
   <div class="main-container pt-2.5 md:pt-3">
     <div class="site-bar">
-      <a href="/" class="site-bar__brand" aria-label="Voxilai home">
-        <span class="site-bar__mark">
-          <img src="/images/shared/logo.svg" alt="" width="122" height="122" />
-        </span>
-        <span class="site-bar__name">Voxil<span>ai</span></span>
+      <a href="/" class="site-bar__brand flex shrink-0 items-center transition-opacity duration-300 hover:opacity-85" aria-label="Voxilai home">
+        <img src="/images/shared/main-logo.svg" alt="Voxilai" width="657" height="267" />
       </a>
 
       <nav class="site-bar__nav hidden lg:flex" aria-label="Primary">
@@ -30,9 +27,9 @@ State classes are applied by src/js/common/header.js
 
       <button type="button" class="nav-hamburger site-bar__menu flex lg:hidden" aria-label="Open menu">
         <span class="flex flex-col gap-[5px]">
-          <span class="block h-0.5 w-5 rounded-full bg-white"></span>
-          <span class="block h-0.5 w-5 rounded-full bg-white"></span>
-          <span class="block h-0.5 w-3.5 rounded-full bg-white"></span>
+          <span class="block h-0.5 w-5 rounded-full bg-secondary"></span>
+          <span class="block h-0.5 w-5 rounded-full bg-secondary"></span>
+          <span class="block h-0.5 w-3.5 rounded-full bg-secondary"></span>
         </span>
       </button>
 
