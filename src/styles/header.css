@@ -35,50 +35,95 @@ Sidebar and header animations
 Dark premium nav
 =========================== */
 
-/* Transparent over the hero, solid + blurred once scrolled. */
+/* Floating dark bar: the header itself stays transparent; the bar inside it
+   is the visible nav. It deepens slightly once the page scrolls. */
 .site-header {
-  @apply transition-all duration-400;
-  transition-timing-function: var(--ease-out-expo);
   background: transparent;
-  border-bottom-color: transparent;
 }
 
-.site-header.is-scrolled {
-  @apply border-b border-stroke-2 bg-white/85 backdrop-blur-xl;
-  box-shadow: 0 10px 30px -18px rgba(12, 18, 32, 0.25);
+.site-bar {
+  @apply relative flex h-15 items-center justify-between gap-4 rounded-full pr-2 pl-2.5 md:h-16;
+  background: linear-gradient(100deg, rgba(23, 28, 40, 0.9), rgba(52, 58, 72, 0.88));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 18px 40px -20px rgba(12, 18, 32, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  transition: background 0.4s var(--ease-out-expo), box-shadow 0.4s var(--ease-out-expo);
 }
 
-/* Reading-progress sliver pinned to the header's bottom edge. */
+.site-header.is-scrolled .site-bar {
+  background: linear-gradient(100deg, rgba(17, 21, 31, 0.96), rgba(40, 46, 60, 0.95));
+  box-shadow: 0 22px 48px -18px rgba(12, 18, 32, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.site-bar__brand {
+  @apply flex shrink-0 items-center gap-2.5 rounded-full pr-2 transition-opacity duration-300 hover:opacity-90;
+}
+
+.site-bar__mark {
+  @apply flex size-10 items-center justify-center rounded-xl bg-white md:size-11;
+}
+
+.site-bar__mark img {
+  @apply size-7 md:size-8;
+}
+
+.site-bar__name {
+  @apply text-lg font-bold tracking-tight text-white md:text-xl;
+}
+
+.site-bar__name span {
+  color: var(--color-sky-300, #7dd3fc);
+}
+
+.site-bar__nav {
+  @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 items-center gap-0.5 rounded-full p-1;
+  background: rgba(10, 14, 22, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-nav-link {
+  @apply text-tagline-2 rounded-full px-3.5 py-2 font-medium whitespace-nowrap transition-colors duration-300 xl:px-4.5;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.site-nav-link:hover {
+  @apply text-white;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.site-nav-link.is-current {
+  @apply bg-white text-secondary;
+  box-shadow: 0 6px 16px -8px rgba(0, 0, 0, 0.5);
+}
+
+.site-bar__cta {
+  @apply items-center gap-2 rounded-full border border-coral-500 bg-coral-500 px-5 py-2.5 text-tagline-2 font-semibold whitespace-nowrap text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-coral-700 hover:bg-coral-700;
+  box-shadow: 0 10px 26px -10px rgba(7, 105, 180, 0.7);
+}
+
+.site-bar__cta svg {
+  @apply size-4;
+}
+
+.site-bar__menu {
+  @apply size-11 items-center justify-center rounded-full transition-colors;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-bar__menu:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* Reading-progress sliver along the bottom edge of the bar. */
 .scroll-progress {
-  @apply pointer-events-none absolute bottom-0 left-0 h-[2px] w-full origin-left scale-x-0;
+  @apply pointer-events-none absolute right-8 bottom-0 left-8 h-[2px] origin-left scale-x-0 rounded-full;
   background: linear-gradient(
     to right,
     var(--color-primary-400),
     var(--color-coral-400),
     var(--color-sky-400)
   );
-}
-
-.site-nav-link {
-  @apply text-tagline-2 relative rounded-lg px-2 py-2 font-medium whitespace-nowrap text-secondary/70 transition-colors duration-300 hover:text-secondary xl:px-3.5;
-}
-
-/* Underline grows from the centre on hover / current page. */
-.site-nav-link::after {
-  content: '';
-  @apply pointer-events-none absolute bottom-1 left-1/2 h-px w-0 -translate-x-1/2 bg-primary-500 transition-all duration-300;
-}
-
-.site-nav-link:hover::after {
-  @apply w-1/2;
-}
-
-.site-nav-link.is-current {
-  @apply text-secondary;
-}
-
-.site-nav-link.is-current::after {
-  @apply w-1/2;
 }
 
 /* Services mega-panel */
