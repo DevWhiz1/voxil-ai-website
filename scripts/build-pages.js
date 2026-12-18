@@ -22,20 +22,21 @@ import { renderAgencyHub, renderAgencyModel } from './templates/agencies.js';
 import { renderCaseStudiesHub, renderCaseStudy } from './templates/case-studies.js';
 import { renderBlogHub, renderPost } from './templates/blog.js';
 import { renderIndustriesHub, renderLocationsHub, renderServicesHub } from './templates/hubs.js';
-import { PLANS, renderPricing } from './templates/pricing.js';
+import { PLANS, PLAN_CARDS, renderPricing } from './templates/pricing.js';
 import { renderSupport } from './templates/support.js';
 import { PLUMBER_PAGES } from './templates/plumbers.js';
 import { TRADE_PAGES } from './templates/trades.js';
 import { GROWTH_PAGES } from './templates/growth.js';
-import { plain } from './lib/ui.js';
+import { faqBlock, faqSchema, plain, planCards } from './lib/ui.js';
 import { VIDEOS } from '../content/videos.js';
 import { footerLinks, footerLocations } from './templates/nav.js';
-import { homeHeroVideo, homeTrades, homeVideos, homeWhiteLabel } from './templates/home.js';
+import { demoButton, demoHeader, stickyBar } from './templates/demo-line.js';
+import { HOME_FAQS, homeHeroVideo, homeOffer, homePricing, homeProblem, homeProcess, homeProof, homeSystem, homeTrades, homeTry } from './templates/home.js';
 import { renderCalculator, renderChecklist, renderMediaKit, renderResourcesHub, renderStatsHub } from './templates/resources.js';
 import { renderIndustry } from './templates/industry.js';
 import { renderAutomationPicker, renderChatbotCostCalculator, renderPlatformPicker, renderPromptGenerator, renderSavingsCalculator, renderSmsCounter, renderSpeedScorecard, renderVoiceCostCalculator } from './templates/resources-tools.js';
 import { renderFollowUpTemplates, renderGlossary, renderReadiness, renderRoiCalculator, renderVoiceScripts } from './templates/resources-extra.js';
-import { chatKnowledge, renderFunnel, renderPortfolio } from './templates/portfolio.js';
+import { chatKnowledge, chatWidget, renderFunnel, renderPortfolio } from './templates/portfolio.js';
 import { renderLocation } from './templates/location.js';
 import { renderService } from './templates/service.js';
 
@@ -230,10 +231,20 @@ const partialDir = path.join(ROOT, 'src/components/shared/generated');
 fs.mkdirSync(partialDir, { recursive: true });
 const writePartial = (name, html) => fs.writeFileSync(path.join(partialDir, name), transform(html));
 writePartial('footer-links.htm', footerLinks());
+writePartial('demo-header.htm', demoHeader() || '<!-- demo line hidden until SITE.demoPhone is set -->');
+writePartial('sticky-cta.htm', stickyBar());
 writePartial('footer-locations.htm', footerLocations());
-writePartial('home-white-label.htm', homeWhiteLabel());
-writePartial('home-videos.htm', homeVideos());
 writePartial('home-trades.htm', homeTrades());
+writePartial('home-problem.htm', homeProblem());
+writePartial('home-try.htm', homeTry(chatWidget({ bot: 'plumber-demo', title: 'Sample Plumbing Co.', subtitle: 'AI receptionist, online now', greeting: 'Thanks for contacting Sample Plumbing Co. I am the AI assistant. What is going on with your plumbing today?', suggestions: ['My kitchen sink is backing up', 'I smell gas', 'What does a service call cost?'] }), demoButton('try')));
+writePartial('home-system.htm', homeSystem());
+writePartial('home-process.htm', homeProcess());
+writePartial('home-proof.htm', homeProof());
+writePartial('home-offer.htm', homeOffer());
+writePartial('home-pricing.htm', homePricing(planCards, PLAN_CARDS));
+writePartial('home-faq.htm', `${faqBlock({ faqs: HOME_FAQS, title: 'Straight answers for <span class="text-gradient-teal">trade owners</span>', lead: 'What plumbing, HVAC, electrical and roofing owners ask before they book.' })}\n<script type="application/ld+json">${JSON.stringify(faqSchema(HOME_FAQS))}</script>`);
+writePartial('hero-demo-button.htm', demoButton('hero') || '<a href="#try" class="cta cta-lg cta-ghost" data-cta="hero_try">Try the AI in your browser</a>');
+writePartial('demo-button.htm', demoButton('final', 'cta cta-lg cta-ghost') || '<!-- demo line hidden until SITE.demoPhone is set -->');
 writePartial('home-hero-video.htm', homeHeroVideo());
 fs.writeFileSync(path.join(partialDir, 'brand-mark.htm'), brandMark());
 fs.writeFileSync(path.join(partialDir, 'brand-mark-flat.htm'), brandMarkFlat());
@@ -260,8 +271,8 @@ const KEY_FACTS = [
   `- Trial: every Voxilai service comes with a 14-day free trial. Details: ${U}/support/`,
   '- Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.',
   '- Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.',
-  '- Where: remote team serving home service businesses across the United States, starting with Texas. No office in Texas. All prices are in USD.',
-  '- Timeline: packaged systems go live in 10 business days from the onboarding form. Larger custom builds take two to four weeks.',
+  '- Where: remote team serving home service businesses across the United States. No walk-in office. All prices are in USD.',
+  '- Timeline: packaged systems go live in 10 business days from the onboarding form. Larger custom builds are quoted on the call.',
   `- Pricing (USD): Missed-Call Rescue $200 setup + $97/mo; AI Front Desk $497 setup + $297/mo + $0.40 per minute of calls the AI answers; Complete Growth System from $997/mo (setup quoted). Ads add-on from $500/mo per channel plus ad spend. 14-day free trial on every service. White label partner pricing is shared on a call. Full pricing: ${U}/pricing/`,
   '',
   '## Best page for common questions',

@@ -1,3 +1,4 @@
+import { track } from '../utils/track';
 /* =========================
 Lead Loss Calculator, /resources/lead-loss-calculator/
 
@@ -36,7 +37,16 @@ const initCalculator = (form) => {
     setResult('recoverableYearly', money.format(recoverable * 12));
   };
 
-  inputs.forEach((input) => input.addEventListener('input', update));
+  let used = false;
+  inputs.forEach((input) =>
+    input.addEventListener('input', () => {
+      update();
+      if (!used) {
+        used = true;
+        track('calculator_used');
+      }
+    })
+  );
   update();
 };
 

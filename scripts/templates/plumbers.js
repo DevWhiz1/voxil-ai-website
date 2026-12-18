@@ -3,10 +3,11 @@
 //   /plumbers/ai-answering-service/    AI answering service for plumbers
 //   /plumbers/missed-call-calculator/  missed-call cost calculator
 //   /plumbers/houston/                 first city page (Texas is the first market)
-// Rules: no Texas in the hub's H1 or hero; Texas lives in titles, schema and the
+// Rules (audit plan, Dec 18 2026): no Texas in site copy, titles or schema; city detail goes in sales calls and ads. Earlier rule:
 // Houston page. No invented reviews, results, integrations or stats. Prices come
 // from the published plans on /pricing/ (USD). Plain language for visitors.
 import { SITE } from '../../content/site.js';
+import { tradeDemoSections } from './trade-demo.js';
 import { ORG_ID, arrow, breadcrumbSchema, checkList, dataTable, faqBlock, faqSchema, featureCard, hero, linkCard, page, sectionHead, stepsBlock, video, videoGallery, webPageSchema } from '../lib/ui.js';
 import { calcField, simpleHero } from './resources.js';
 
@@ -114,15 +115,15 @@ const objectionFaqs = [
 export const renderPlumbersHub = () => {
   const path = URLS.hub;
   const crumbs = crumbsFor();
-  const title = 'Plumbing Marketing Agency for Texas Plumbers | Voxilai';
-  const description = 'Complete systems for plumbing businesses: website, local search, AI answering, chat and follow-up that turn searches and calls into booked jobs. 14-day free trial.';
+  const title = 'AI Receptionist for Plumbers: Answer Every Call 24/7';
+  const description = 'Burst pipe at 9 p.m.? We answer, flag emergencies to your on-call plumber and book the job. Try our AI demo. Live in 10 business days, 14-day free trial.';
   const vids = videoGallery(['missed-call-text-back', 'ai-receptionist-ghl', 'google-reviews-autopilot'], { self: path });
 
   const body = `
     ${hero({
       crumbs,
       eyebrowText: 'For plumbing businesses',
-      h1: 'The complete growth system <span class="text-gradient-teal">for plumbing companies</span>',
+      h1: 'AI receptionist and booking system <span class="text-gradient-teal">for plumbers</span>',
       lead: 'We build the complete system that turns searches and calls into booked plumbing jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call and message, and follow-up that books the quote.',
       answer: 'A <strong>booked-job system for plumbers</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent leaks go straight to your on-call plumber, and quotes and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
       facts: [
@@ -176,6 +177,8 @@ export const renderPlumbersHub = () => {
       </div>
     </section>
 
+    ${tradeDemoSections('plumbers')}
+
     ${vids.html ? `
     <section class="section-soft section-pad section-seam" id="videos">
       <div class="main-container relative z-10">
@@ -190,9 +193,9 @@ export const renderPlumbersHub = () => {
     <section class="section-base section-pad section-seam" id="areas">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-3xl">
-          ${sectionHead({ eyebrowText: 'Where we work', title: 'Serving plumbers across the US, starting in Texas' })}
+          ${sectionHead({ eyebrowText: 'Where we work', title: 'Serving plumbers across the US' })}
           <div data-reveal class="prose-ink">
-            <p>We work remotely with plumbing businesses anywhere in the United States. Our first focus is Texas, starting with the Houston area.</p>
+            <p>We work remotely with plumbing businesses anywhere in the United States. The system is set up on your service area, your prices and your emergency rules.</p>
           </div>
           <div data-reveal class="mt-6 flex flex-wrap gap-3">
             <a href="${URLS.houston}" class="chip-link"><span>Plumbers in Houston</span></a>
@@ -213,7 +216,7 @@ export const renderPlumbersHub = () => {
     schema: [
       webPageSchema({ path, title, description }),
       breadcrumbSchema(crumbs),
-      serviceSchema({ path, name: 'Booked-job systems for plumbers', description, areaServed: [{ '@type': 'State', name: 'Texas' }, { '@type': 'Country', name: 'United States' }] }),
+      serviceSchema({ path, name: 'Booked-job systems for plumbers', description, areaServed: [{ '@type': 'Country', name: 'United States' }] }),
       faqSchema(objectionFaqs),
       ...vids.schemas,
     ],
@@ -322,7 +325,7 @@ export const renderPlumbersAnswering = () => {
     schema: [
       webPageSchema({ path, title, description }),
       breadcrumbSchema(crumbs),
-      serviceSchema({ path, name: 'AI answering service for plumbers', description, areaServed: [{ '@type': 'State', name: 'Texas' }, { '@type': 'Country', name: 'United States' }] }),
+      serviceSchema({ path, name: 'AI answering service for plumbers', description, areaServed: [{ '@type': 'Country', name: 'United States' }] }),
       faqSchema(faqs),
       ...(vid.schema ? [vid.schema] : []),
     ],

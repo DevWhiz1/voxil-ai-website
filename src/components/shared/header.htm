@@ -10,20 +10,24 @@ State classes are applied by src/js/common/header.js
       </a>
 
       <nav class="site-bar__nav hidden lg:flex" aria-label="Primary">
-        <a href="/" data-nav-link class="site-nav-link">Home</a>
+        <a href="/plumbers/" data-nav-link class="site-nav-link">Plumbers</a>
+        <a href="/hvac/" data-nav-link class="site-nav-link">HVAC</a>
+        <a href="/electricians/" data-nav-link class="site-nav-link">Electricians</a>
+        <a href="/roofers/" data-nav-link class="site-nav-link">Roofers</a>
         <a href="/pricing/" data-nav-link class="site-nav-link">Pricing</a>
-        <a href="/for-agencies/" data-nav-link class="site-nav-link">White Label</a>
-        <a href="/blog/" data-nav-link class="site-nav-link">Blog</a>
         <a href="/about.html" data-nav-link class="site-nav-link">About</a>
-        <a href="/contact.html" data-nav-link class="site-nav-link">Contact</a>
+        <a href="/for-agencies/" data-nav-link class="site-nav-link">For agencies</a>
       </nav>
 
-      <a href="/book-meeting.html" class="site-bar__cta hidden lg:inline-flex">
-        Book a call
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-          <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" />
-        </svg>
-      </a>
+      <div class="site-bar__actions hidden lg:flex">
+        <Component src="src/components/shared/generated/demo-header.htm" />
+        <a href="/book-meeting.html?source=header" class="site-bar__cta inline-flex" data-cta="header_book">
+          Book my free call
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" />
+          </svg>
+        </a>
+      </div>
 
       <button type="button" class="nav-hamburger site-bar__menu flex lg:hidden" aria-label="Open menu">
         <span class="flex flex-col gap-[5px]">

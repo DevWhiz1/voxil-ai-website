@@ -53,6 +53,21 @@ const withToc = (html) => {
   return { html: out, toc };
 };
 
+// Mid-article box (audit plan): placed before the middle H2 of posts with 3+ sections.
+const withMidCta = (html, slug) => {
+  const parts = html.split(/(?=<h2[\s>])/);
+  if (parts.length < 4) return html;
+  const mid = Math.floor(parts.length / 2);
+  const box = `<aside class="post-cta not-prose" aria-label="Get this built">
+  <p class="post-cta__title">Want this built for your business in 10 days?</p>
+  <p class="post-cta__text">We set it up on your number, prices and service area. Every plan starts with a 14-day free trial.</p>
+  <div class="post-cta__actions"><a href="/book-meeting.html?source=blog-${slug}" class="cta cta-md cta-coral" data-cta="section_blog">Book my free call</a><a href="/#try" class="cta cta-md cta-ghost" data-cta="section_blogdemo">Try our AI</a></div>
+</aside>
+`;
+  parts.splice(mid, 0, box);
+  return parts.join('');
+};
+
 export const readMinutes = (post) => Math.max(3, Math.round(plain(post.body).split(' ').length / 220));
 
 export const postCard = (post, filterable = false) => {
@@ -81,7 +96,8 @@ export const renderPost = (post, allPosts) => {
     { name: 'Blog', url: '/blog/' },
     { name: post.title, url: path },
   ];
-  const { html, toc } = withToc(post.body);
+  const { html: rawHtml, toc } = withToc(post.body);
+  const html = withMidCta(rawHtml, post.slug);
   const sources = sourcesIn(post.body);
   // Optional Voxilai Short (key from content/videos.js) shown above the article.
   const postVideo = post.video ? video({ key: post.video }) : null;

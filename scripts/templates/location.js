@@ -53,8 +53,8 @@ export const renderLocation = (slug, l) => {
       facts: [
         { label: 'Time zone', value: l.tzShort },
         { label: 'Delivery', value: 'Remote-first' },
-        { label: 'Go-live', value: '2-4 weeks' },
-        { label: 'Languages', value: l.languages },
+        { label: 'Go-live', value: '10 business days' },
+        { label: 'Free trial', value: '14 days' },
       ],
       pills: l.pills,
     }),

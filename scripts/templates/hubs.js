@@ -137,7 +137,7 @@ export const renderLocationsHub = () => {
     ${hubIntro('One remote team, <span class="text-gradient-teal">local knowledge for every market</span>', [
       'Voxilai is a remote-first agency, so we can serve businesses in the United States, the United Kingdom, Europe, Canada, Australia, the UAE and Pakistan with the same senior team. Each location page explains the local market, the industries we work with most there, the languages our AI agents speak for that audience, and the privacy and calling rules that shape how we build.',
       'Compliance differs by region. US outbound calling follows the TCPA, the UK uses UK GDPR and PECR, the EU adds GDPR and the AI Act, Canada has PIPEDA and CASL, and Australia has the Privacy Act and Spam Act. We design consent, disclosures and data handling for your market before anything goes live.',
-    ], ['Working sessions scheduled in your time zone', 'Voice agents in English, Spanish, French, German, Dutch, Arabic, Urdu and more', 'Consent and disclosure rules built in per region', 'Live in two to four weeks for most builds'])}
+    ], ['Working sessions scheduled in your time zone', 'Published prices in USD, from $97 a month', 'Consent and disclosure rules built in per region', 'Live in 10 business days from your onboarding form'])}
     ${faqBlock({ faqs, title: 'Locations <span class="text-gradient-teal">FAQ</span>' })}`;
   return page({
     path,

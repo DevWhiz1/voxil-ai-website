@@ -31,6 +31,10 @@ export const SITE = {
   url: 'https://www.voxilai.tech',
   name: 'Voxilai',
   email: 'info@voxilai.tech',
+  // Live AI demo line (a sample plumbing company). Leave empty until a real
+  // number is set up: every "Call our AI" button stays hidden while it is ''.
+  // Format: { display: '(555) 555-0100', tel: '+15555550100' }
+  demoPhone: null,
   logo: 'https://www.voxilai.tech/images/shared/main-logo.svg',
   ogImage: 'https://res.cloudinary.com/dxrr3gb42/image/upload/v1783155174/voxil_zwnian.png',
   sameAs: [

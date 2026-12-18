@@ -1,27 +1,27 @@
 export const seoData = {
   index: {
-    title: 'Voxilai: Growth Systems for Plumbers & Home Services',
+    title: 'AI Receptionist & Booking System for Home Services | Voxilai',
     description:
-      'Websites, local search, an AI receptionist and CRM follow-up that answer every call and book every job. From $97/mo with a 14-day trial.',
+      'Every missed call is a lost job. We answer 24/7, text back missed calls and chase quotes. Live in 10 business days. From $97/mo, 14-day free trial.',
   },
   about: {
-    title: 'About Voxilai | Meet Abdul Moeez & the Team',
+    title: 'About Voxilai: The Team Behind Your AI Front Desk',
     description:
-      'Meet the team behind Voxilai, a custom AI agent development and process automation agency helping businesses leverage generative AI for ROI.',
+      'Meet Abdul Moeez and Ahmad Ali, the two people who build and run your AI receptionist, follow-up and review system.',
   },
   contact: {
-    title: 'Contact Voxilai | Send a Brief or Book a Free Call',
+    title: 'Contact Voxilai: Email or Book a Free Call',
     description:
-      'Ready to automate your operations? Contact Voxilai to book your free AI strategy session and get a custom quote.',
+      'Email us or book a free 30-minute call. We reply within one business day and show you where calls and jobs are leaking.',
   },
   'book-meeting': {
-    title: 'Book a Free 30-Minute AI Strategy Call | Voxilai',
-    description: 'Schedule a free 30-minute call to map AI agents and automation opportunities for your business.',
-  },
-  testimonial: {
-    title: 'Client Testimonials & Reviews | Voxilai Agency',
+    title: 'Book a Free 30-Minute Missed-Call Audit | Voxilai',
     description:
-      'Feedback from founders and operators who shipped AI voice, chat and CRM systems with Voxilai, plus links to third-party reviews.',
+      'Pick a time. We show you where calls and jobs are leaking and give you a written list of fixes, whether you hire us or not.',
+  },
+  booked: {
+    title: "You're Booked | Voxilai",
+    description: 'Your free missed-call audit is booked. Here is what happens next and what to have ready.',
   },
   faq: {
     title: 'AI Automation FAQ: Pricing, Timelines & Support | Voxilai',

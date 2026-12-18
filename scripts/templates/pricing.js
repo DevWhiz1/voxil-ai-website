@@ -30,7 +30,7 @@ export const PLANS = {
 };
 
 // Plan cards shown on /pricing/ (PLANS above stays the source for llms.txt facts).
-const PLAN_CARDS = [
+export const PLAN_CARDS = [
   {
     name: 'Missed-Call Rescue',
     price: '$97',

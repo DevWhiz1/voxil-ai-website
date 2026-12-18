@@ -2258,3 +2258,48 @@
 .plan-note { margin-top: 1.5rem; text-align: center; font-size: 0.9rem; color: rgb(12 18 32 / 0.66); }
 .plan-note a { color: #05589a; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .plan-card__price--text { font-size: 1.6rem; color: #05589a; }
+
+/* Hero microcopy under the buttons (audit plan). */
+.hero-micro { margin-top: 1rem; font-size: 0.925rem; font-weight: 500; color: rgb(12 18 32 / 0.62); }
+
+/* Homepage: loss example card (problem section). */
+.loss-card {
+  padding: 2rem; border-radius: 1.5rem; background: #fff; text-align: center;
+  border: 1px solid rgb(220 38 38 / 0.16); box-shadow: 0 24px 60px -36px rgb(220 38 38 / 0.45);
+}
+.loss-card__label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #b91c1c; }
+.loss-card__line { margin-top: 0.75rem; font-size: 1.05rem; color: rgb(12 18 32 / 0.72); }
+.loss-card__line strong { color: #0c1220; }
+.loss-card__big { margin-top: 0.5rem; font-size: clamp(2.75rem, 6vw, 3.75rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: #b91c1c; }
+
+/* Homepage: strip under the four system cards. */
+.system-strip {
+  margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem;
+  padding: 1.1rem 1.5rem; border-radius: 1.25rem; background: #fff; border: 1px solid rgb(7 105 180 / 0.12);
+}
+.system-strip p { font-weight: 600; color: #0c1220; }
+
+/* Closing CTA calendar card; height reserved so nothing jumps when Calendly loads. */
+.cal-card { overflow: hidden; border-radius: 1.5rem; background: #fff; border: 1px solid rgb(12 18 32 / 0.09); box-shadow: 0 24px 60px -36px rgb(7 105 180 / 0.4); }
+.cal-lazy { min-height: 700px; display: flex; }
+.cal-lazy > div, .cal-lazy iframe { width: 100%; min-height: 700px; }
+.cal-lazy__msg { margin: auto; font-size: 0.95rem; color: rgb(12 18 32 / 0.6); }
+
+/* Trade pages: sample call transcript and the owner's text. */
+.transcript { display: grid; gap: 0.75rem; }
+.transcript__line { display: flex; gap: 0.75rem; align-items: flex-start; }
+.transcript__who { flex: none; width: 3.5rem; padding-top: 0.65rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(12 18 32 / 0.5); }
+.transcript__line p { padding: 0.65rem 1rem; border-radius: 1rem; font-size: 0.95rem; line-height: 1.5; background: #fff; border: 1px solid rgb(12 18 32 / 0.08); color: rgb(12 18 32 / 0.82); }
+.transcript__line--ai .transcript__who { color: #05589a; }
+.transcript__line--ai p { background: #eef6fd; border-color: rgb(7 105 180 / 0.18); }
+.owner-sms { padding: 1.75rem; border-radius: 1.5rem; background: #0c1220; color: #fff; box-shadow: 0 28px 60px -30px rgb(12 18 32 / 0.6); }
+.owner-sms__label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(255 255 255 / 0.6); }
+.owner-sms__bubble { margin-top: 1rem; padding: 0.9rem 1.1rem; border-radius: 1.1rem 1.1rem 1.1rem 0.3rem; background: #1d8fe1; font-weight: 600; line-height: 1.5; }
+.owner-sms__note { margin-top: 1rem; font-size: 0.875rem; color: rgb(255 255 255 / 0.65); }
+
+/* Blog: mid-article call to action. */
+.post-cta { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border-radius: 1.25rem; background: #eef6fd; border: 1px solid rgb(7 105 180 / 0.18); }
+.post-cta__title { font-size: 1.15rem; font-weight: 700; color: #0c1220; }
+.post-cta__text { margin-top: 0.4rem; font-size: 0.95rem; color: rgb(12 18 32 / 0.7); }
+.post-cta__actions { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.post-cta__actions a { text-decoration: none; }

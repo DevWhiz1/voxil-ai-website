@@ -13,6 +13,16 @@
       "statusCode": 301
     },
     {
+      "source": "/testimonial.html",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonial",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
       "source": "/services.html",
       "destination": "/services/",
       "statusCode": 301

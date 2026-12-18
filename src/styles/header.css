@@ -66,7 +66,7 @@ Dark premium nav
 }
 
 .site-nav-link {
-  @apply text-tagline-2 rounded-full px-3.5 py-2 font-medium whitespace-nowrap text-secondary/70 transition-colors duration-300 hover:text-secondary xl:px-4.5;
+  @apply text-tagline-2 rounded-full px-2.5 py-2 font-medium whitespace-nowrap text-secondary/70 transition-colors duration-300 hover:text-secondary xl:px-3.5;
 }
 
 .site-nav-link:hover {
@@ -233,4 +233,38 @@ Dark premium nav
 
 .financial-management-platform-header-scroll {
   @apply !top-2 transition-all duration-300 ease-in-out;
+}
+
+.site-bar__actions {
+  @apply items-center gap-3;
+}
+
+.site-bar__demo {
+  @apply items-center gap-1.5 text-tagline-2 font-semibold whitespace-nowrap text-primary-700 hover:text-primary-800;
+}
+
+/* Mobile sticky bottom bar: one tap to book (and to call the demo line once it exists). */
+.sticky-cta {
+  @apply fixed inset-x-0 bottom-0 z-40 grid grid-flow-col auto-cols-fr gap-2 px-3 pt-2;
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(7, 105, 180, 0.12);
+  box-shadow: 0 -10px 30px -18px rgba(7, 105, 180, 0.45);
+}
+
+.sticky-cta__btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-full border border-primary-700/25 bg-white px-4 text-tagline-2 font-semibold text-primary-700;
+}
+
+.sticky-cta__btn--primary {
+  @apply border-coral-500 bg-coral-500 text-white;
+}
+
+@media (max-width: 1023px) {
+  body { padding-bottom: 4.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .sticky-cta { display: none; }
 }

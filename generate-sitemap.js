@@ -57,6 +57,8 @@ function lastmodFor(page) {
 const rootPages = fs
   .readdirSync(__dirname)
   .filter((f) => f.endsWith('.html') && !EXCLUDED.has(f))
+  // Root pages marked noindex (e.g. /booked.html, the thank-you page) stay out too.
+  .filter((f) => !/<meta name="robots" content="noindex/.test(fs.readFileSync(path.join(__dirname, f), 'utf8')))
   .sort();
 
 const generatedPages = [];

@@ -1,3 +1,4 @@
+import { track } from '../utils/track';
 /* =========================
 Live chat widget (portfolio page and demo funnels)
 
@@ -17,17 +18,25 @@ const MAX_HISTORY = 12;
 const SITE = 'https://www.voxilai.tech';
 
 const VOXIL_REPLIES = [
-  [/price|cost|pricing|how much|budget|quote/i, `Every project is fixed-price and scoped on a free strategy call, because the cost depends on your channels and integrations. You can book one here: ${SITE}/book-meeting.html`],
-  [/ghl|gohighlevel|high level|highlevel/i, `Yes, GoHighLevel is one of our core platforms: setup, automation, Conversation AI, snapshots and migrations. More here: ${SITE}/services/gohighlevel-automation/`],
-  [/voice|call|receptionist|phone|vapi|retell/i, `We build AI voice agents and receptionists on Retell AI and Vapi that answer every call, qualify and book into your calendar. See ${SITE}/services/ai-voice-agents/`],
-  [/chat|whatsapp|instagram|dm|bot/i, `We build chatbots for your website, WhatsApp Business and Instagram DMs, trained on your business and connected to your CRM. See ${SITE}/services/ai-chatbots/`],
-  [/automat|make|n8n|zapier|workflow|crm/i, `We automate lead follow-up, CRM updates and back-office work with Make.com, n8n and Zapier. See ${SITE}/services/workflow-automation/`],
-  [/agency|white.?label|resell/i, `We work as a white label fulfillment partner for agencies, building under your brand. Details: ${SITE}/for-agencies/`],
-  [/seo|ads|google|rank|marketing/i, `We handle technical SEO, answer-engine optimization and paid ads that feed an automated funnel. See ${SITE}/services/seo-paid-ads/`],
-  [/funnel|website|landing/i, `We design funnels and websites with the automation behind them. Try the demos on our portfolio: ${SITE}/portfolio/`],
-  [/^(hi|hello|hey|salam|yo)\b/i, 'Hi! What would you like to automate: calls, chat, follow-up or your CRM?'],
+  [/price|cost|pricing|how much|budget|quote/i, `Plans start at $97 a month plus a $200 setup for Missed-Call Rescue. AI Front Desk is $297 a month plus $497 setup and $0.40 per call minute. Every plan has a 14-day free trial: ${SITE}/pricing/`],
+  [/trial|guarantee|risk/i, `Every plan starts with a 14-day free trial on your real calls. If it doesn't book jobs you would have missed, you walk away. Details: ${SITE}/support/`],
+  [/how long|when|live|days|setup time/i, 'Packaged plans go live in 10 business days from your onboarding form. You spend about an hour on it.'],
+  [/jobber|housecall|servicetitan|job software|calendar/i, `Bookings go straight into your calendar or GoHighLevel. For Jobber, Housecall Pro or ServiceTitan we show you exactly how jobs reach it on the call: ${SITE}/integrations/`],
+  [/emergenc|after.?hours|night|weekend/i, 'You decide what counts as an emergency. Those calls ring your on-call phone right away, and everything else gets booked.'],
+  [/agency|white.?label|resell/i, `We work with agencies as a white label partner, quoted on a call: ${SITE}/for-agencies/`],
+  [/^(hi|hello|hey|salam|yo)\b/i, 'Hi! What kind of business do you run, and where are calls or jobs slipping right now?'],
 ];
-const VOXIL_DEFAULT = `Good question. The quickest way to get a precise answer is a free 30-minute strategy call: ${SITE}/book-meeting.html. You can also email info@voxilai.tech.`;
+const VOXIL_DEFAULT = `Good question. The quickest way to a precise answer is the free 30-minute call: ${SITE}/book-meeting.html. You can also email info@voxilai.tech.`;
+
+// Sample plumbing company (homepage browser demo) when the API is unreachable.
+const PLUMBER_REPLIES = [
+  [/gas/i, 'This is the AI assistant for Sample Plumbing Co. If you smell gas, please leave the building now, avoid light switches and flames, and call your gas company emergency line or 911 from outside. I am alerting our on-call plumber right now.'],
+  [/flood|burst|leak|water everywhere|sewage|backing up/i, 'I am the AI assistant for Sample Plumbing Co. and I can help. Is water still running right now, and can you reach the main shutoff valve?'],
+  [/price|cost|how much|charge|fee/i, 'Our service call fee is $89. The plumber quotes the repair on site before starting. Would you like me to book a visit?'],
+  [/book|appointment|schedule|come out|time/i, 'I can book that. I have tomorrow at 8:00 AM or 1:00 PM. Which works better, and what is the service address?'],
+  [/real|robot|ai|human|who built/i, `I am an AI receptionist demo built by Voxilai. It can be set up on your own number with your prices and service area: ${SITE}/book-meeting.html`],
+];
+const PLUMBER_DEFAULT = 'Thanks for calling Sample Plumbing Co., I am the AI assistant. What is going on with your plumbing today, and what is the service address?';
 
 // Funnel bots fall back to the FAQ on their own page.
 const faqReply = (text) => {
@@ -48,6 +57,7 @@ const faqReply = (text) => {
 };
 
 const scripted = (bot, text) => {
+  if (bot === 'plumber-demo') return (PLUMBER_REPLIES.find(([re]) => re.test(text)) || [null, PLUMBER_DEFAULT])[1];
   if (bot !== 'voxil') return faqReply(text);
   const hit = VOXIL_REPLIES.find(([re]) => re.test(text));
   return hit ? hit[1] : VOXIL_DEFAULT;
@@ -129,6 +139,7 @@ const initChat = (root) => {
     busy = true;
     send.disabled = true;
     if (suggest) suggest.hidden = true;
+    if (!history.length) track('browser_demo_start', { bot });
     bubble('user', text);
     history.push({ role: 'user', content: text });
     const dots = typing();

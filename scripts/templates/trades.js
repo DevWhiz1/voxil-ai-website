@@ -3,6 +3,7 @@
 // Same rules as plumbers.js: no Texas in the H1 or hero (Texas lives in titles,
 // schema and the "Where we work" section), no invented reviews, results,
 // integrations or stats, and prices only from the published plans (USD).
+import { tradeDemoSections } from './trade-demo.js';
 import { SITE } from '../../content/site.js';
 import { ORG_ID, arrow, breadcrumbSchema, dataTable, faqBlock, faqSchema, featureCard, hero, linkCard, page, sectionHead, videoGallery, webPageSchema } from '../lib/ui.js';
 import { PRICE_ROWS } from './plumbers.js';
@@ -17,10 +18,10 @@ const TRADES = {
     audience: 'HVAC businesses',
     noun: 'HVAC contractors',
     business: 'HVAC business',
-    title: 'HVAC Marketing & AI Receptionist in Texas | Voxilai',
-    description: 'Websites, local search, an AI receptionist and follow-up for HVAC contractors. Every no-heat and no-cool call answered and booked. From $97/mo, 14-day free trial.',
+    title: 'AI Receptionist for HVAC Companies: Book No-Heat Calls',
+    description: 'No-heat and no-cool calls answered day and night, booked into your schedule and followed up. Live in 10 business days. Try it free for 14 days.',
     eyebrow: 'For HVAC contractors',
-    h1: 'HVAC marketing & AI receptionist <span class="text-gradient-teal">for HVAC contractors</span>',
+    h1: 'AI receptionist and booking system <span class="text-gradient-teal">for HVAC companies</span>',
     lead: 'We build the complete system that turns searches and calls into booked HVAC jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call, and follow-up that books the estimate.',
     answer: 'A <strong>complete growth system for HVAC contractors</strong> connects every step from search to finished job: homeowners find you on Google and in AI answers, your website and AI receptionist answer them day and night, no-heat and no-cool emergencies go straight to your on-call tech, and estimates and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
     problemTitle: 'The busiest week of summer is when calls go unanswered',
@@ -47,10 +48,10 @@ const TRADES = {
     audience: 'Electrical contractors',
     noun: 'electricians',
     business: 'electrical business',
-    title: 'Electrician Marketing & AI Answering in Texas | Voxilai',
-    description: 'Websites, local search, AI call answering and follow-up for electricians. Every call answered, every quote followed up. From $97/mo with a 14-day free trial.',
+    title: 'AI Receptionist for Electricians: Never Miss a Quote Call',
+    description: 'Calls answered while you’re on the job, quotes followed up and reviews requested automatically. From $97/mo. 14-day free trial.',
     eyebrow: 'For electrical contractors',
-    h1: 'Electrician marketing & AI answering <span class="text-gradient-teal">for electricians</span>',
+    h1: 'AI receptionist and booking system <span class="text-gradient-teal">for electricians</span>',
     lead: 'We build the complete system that turns searches and calls into booked electrical jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call, and follow-up that books the quote.',
     answer: 'A <strong>complete growth system for electricians</strong> connects every step from search to finished job: customers find you on Google and in AI answers, your website and AI receptionist answer them day and night, urgent calls like a power outage or burning smell go straight to you, and quotes and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
     problemTitle: 'You can’t answer the phone with your hands in a panel',
@@ -77,10 +78,10 @@ const TRADES = {
     audience: 'Roofing contractors',
     noun: 'roofers',
     business: 'roofing business',
-    title: 'Roofing Marketing & AI Answering in Texas | Voxilai',
-    description: 'Websites, local search, storm-season call answering and estimate follow-up for roofing contractors. From $97/mo with a 14-day free trial.',
+    title: 'AI Receptionist for Roofers: Answer Storm-Season Calls',
+    description: 'Storm calls answered, inspections booked and every estimate followed up. Try our AI demo. Live in 10 business days, 14-day free trial.',
     eyebrow: 'For roofing contractors',
-    h1: 'Roofing marketing & storm-season <span class="text-gradient-teal">call answering</span>',
+    h1: 'AI receptionist and booking system <span class="text-gradient-teal">for roofers</span>',
     lead: 'We build the complete system that turns searches and calls into signed roofing jobs: a website that converts, local search that gets you found, an AI receptionist and chat that answer every call after a storm, and follow-up that books the inspection.',
     answer: 'A <strong>complete growth system for roofers</strong> connects every step from search to signed job: homeowners find you on Google and in AI answers, your website and AI receptionist answer every call even after a storm, inspections are booked into your calendar, and estimates and reviews are followed up automatically. Plans start at $97 per month with a 14-day free trial.',
     problemTitle: 'After a storm, the roofer who answers first gets the job',
@@ -168,6 +169,8 @@ const renderTradeHub = (key) => {
       </div>
     </section>
 
+    ${tradeDemoSections(key)}
+
     ${vids.html ? `
     <section class="section-soft section-pad section-seam" id="videos">
       <div class="main-container relative z-10">
@@ -189,9 +192,9 @@ const renderTradeHub = (key) => {
     <section class="section-soft section-pad section-seam" id="areas">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-3xl">
-          ${sectionHead({ eyebrowText: 'Where we work', title: `Serving ${t.noun} across the US, starting in Texas` })}
+          ${sectionHead({ eyebrowText: 'Where we work', title: `Serving ${t.noun} across the US` })}
           <div data-reveal class="prose-ink">
-            <p>We work remotely with ${t.noun} anywhere in the United States. Our first focus is Texas, starting with the Houston area.</p>
+            <p>We work remotely with ${t.noun} anywhere in the United States. The system is set up on your service area, your prices and your emergency rules.</p>
           </div>
         </div>
       </div>
@@ -228,7 +231,7 @@ const renderTradeHub = (key) => {
         serviceType: `Website, local search, AI answering and follow-up for ${t.audience.toLowerCase()}`,
         audience: { '@type': 'BusinessAudience', name: t.audience },
         provider: { '@id': ORG_ID },
-        areaServed: [{ '@type': 'State', name: 'Texas' }, { '@type': 'Country', name: 'United States' }],
+        areaServed: [{ '@type': 'Country', name: 'United States' }],
         url: `${SITE.url}${path}`,
         offers: [
           { '@type': 'Offer', name: 'Missed-Call Rescue', price: '97', priceCurrency: 'USD', description: '$200 one-time setup, then $97 per month' },
