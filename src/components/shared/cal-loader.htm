@@ -1,0 +1,13 @@
+<!-- Calendar loader (skeleton + spinner), shown until Calendly's iframe is ready.
+     Hidden by src/js/common/cal-lazy.js. Sits beside [data-cal-target], never inside it. -->
+<div class="calendly-loader" data-cal-loader role="status" aria-live="polite">
+  <div class="vx-cal-loader__card" aria-hidden="true">
+    <span class="vx-cal-skel w-2/5"></span>
+    <span class="vx-cal-skel w-3/5"></span>
+    <span class="vx-cal-skel vx-cal-skel--grid"></span>
+  </div>
+  <span class="vx-cal-spinner" aria-hidden="true"></span>
+  <p class="text-tagline-2 mt-4 font-medium text-secondary/70">Loading available times…</p>
+  <p class="text-tagline-3 mt-1 text-secondary/60">This usually takes a few seconds.</p>
+</div>
+<div class="cal-target" data-cal-target></div>

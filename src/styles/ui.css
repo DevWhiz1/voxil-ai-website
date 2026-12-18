@@ -2281,9 +2281,11 @@
 
 /* Closing CTA calendar card; height reserved so nothing jumps when Calendly loads. */
 .cal-card { overflow: hidden; border-radius: 1.5rem; background: #fff; border: 1px solid rgb(12 18 32 / 0.09); box-shadow: 0 24px 60px -36px rgb(7 105 180 / 0.4); }
-.cal-lazy { min-height: 700px; display: flex; }
-.cal-lazy > div, .cal-lazy iframe { width: 100%; min-height: 700px; }
-.cal-lazy__msg { margin: auto; font-size: 0.95rem; color: rgb(12 18 32 / 0.6); }
+/* Calendar shell: the target gets Calendly's 760px height so the iframe never renders squashed;
+   the loader covers exactly that area until the scheduler is ready. */
+.cal-lazy { position: relative; }
+.cal-target { height: 760px; min-width: 320px; }
+.cal-target > div, .cal-target iframe { width: 100%; height: 100% !important; }
 
 /* Trade pages: sample call transcript and the owner's text. */
 .transcript { display: grid; gap: 0.75rem; }

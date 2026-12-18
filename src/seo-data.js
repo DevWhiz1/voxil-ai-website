@@ -7,7 +7,7 @@ export const seoData = {
   about: {
     title: 'About Voxilai: The Team Behind Your AI Front Desk',
     description:
-      'Meet Abdul Moeez and Ahmad Ali, the two people who build and run your AI receptionist, follow-up and review system.',
+      'Meet Abdul Moeez, Ahmad Ali and the experts who build and run your AI receptionist, follow-up and booking system.',
   },
   contact: {
     title: 'Contact Voxilai: Email or Book a Free Call',

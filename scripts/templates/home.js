@@ -180,7 +180,7 @@ export const homeProcess = () => `${HEADER_NOTE}
 </section>
 `;
 
-// Proof you can check: two recorded builds and the two people behind them.
+// Proof you can check: two recorded builds and the experts behind them.
 const PROOF_VIDEOS = ['ai-receptionist-ghl', 'construction-ghl-system'];
 
 export const homeProof = () => {
@@ -198,11 +198,11 @@ export const homeProof = () => {
           Real builds, recorded on screen with every step shown. No made-up numbers, no stock testimonials.
         </p>
         <div data-reveal class="mt-7 flex items-center gap-4">
-          <div class="flex -space-x-3">
+          <div class="flex shrink-0 -space-x-3">
             <img src="/images/team/abdulmoeez-160.webp" alt="Abdul Moeez" width="56" height="56" loading="lazy" class="size-14 rounded-full object-cover object-top ring-4 ring-white" />
             <img src="/images/team/ahmadali-160.webp" alt="Ahmad Ali" width="56" height="56" loading="lazy" class="size-14 rounded-full object-cover object-top ring-4 ring-white" />
           </div>
-          <p class="text-tagline-2 text-secondary/75">We’re a small, remote team. You talk to the two people who build your system: <a href="/about.html" class="font-semibold text-primary-700 underline underline-offset-4">Abdul and Ahmad</a>.</p>
+          <p class="text-tagline-2 text-secondary/75">Our experts will talk to you directly, from the first call to go-live. <a href="/about.html" class="font-semibold text-primary-700 underline underline-offset-4">Meet the team</a>.</p>
         </div>
         <div data-reveal class="mt-8 flex flex-wrap gap-3">
           <a href="/portfolio/" class="cta cta-md cta-ghost">See demo builds${arrow()}</a>
@@ -266,6 +266,6 @@ export const HOME_FAQS = [
   { q: 'Do I have to change my phone number?', a: 'No. We forward your missed or after-hours calls to it, and texts go out from your business number.' },
   { q: 'How much does it cost?', a: 'Missed-Call Rescue is $97 a month plus a $200 setup. AI Front Desk is $297 a month plus a $497 setup and $0.40 per minute the AI is on a call. The Complete Growth System starts at $997 a month. Every plan starts with a 14-day free trial. See <a href="/pricing/">pricing</a>.' },
   { q: 'How long until it’s live?', a: '10 business days from your onboarding form. You spend about an hour on it: a short kickoff call, a 10-minute form and a test call. If it isn’t live in 10 business days, we keep working free until it is.' },
-  { q: 'Who are you?', a: 'Voxilai (sometimes written as Voxil AI) is a small remote team run by Abdul Moeez and Ahmad Ali. We build on GoHighLevel, Vapi and Retell. Watch our builds on <a href="https://www.youtube.com/@voxilai">YouTube</a>.' },
+  { q: 'Who are you?', a: 'Voxilai (sometimes written as Voxil AI) is an AI automation agency led by Abdul Moeez and Ahmad Ali. We build on GoHighLevel, Vapi and Retell. Watch our builds on <a href="https://www.youtube.com/@voxilai">YouTube</a>.' },
   { q: 'What if I hate it?', a: 'Cancel inside the 14-day trial and pay nothing.' },
 ];

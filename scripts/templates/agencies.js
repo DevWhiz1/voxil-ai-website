@@ -227,7 +227,7 @@ export const renderAgencyHub = (c) => {
               <a href="${priceSheet}" class="cta cta-lg cta-ghost" data-cta="agency_final_pricesheet">Get the price sheet</a>
             </div>
             <div data-reveal class="mt-8 flex items-center gap-3">
-              <div class="flex -space-x-3">
+              <div class="flex shrink-0 -space-x-3">
                 <img src="/images/team/abdulmoeez-160.webp" alt="" width="44" height="44" loading="lazy" class="size-11 rounded-full object-cover object-top ring-4 ring-white" />
                 <img src="/images/team/ahmadali-160.webp" alt="" width="44" height="44" loading="lazy" class="size-11 rounded-full object-cover object-top ring-4 ring-white" />
               </div>
@@ -236,8 +236,8 @@ export const renderAgencyHub = (c) => {
           </div>
           <div data-reveal class="cal-card">
             <div class="cal-lazy" data-cal-lazy data-cal-kind="agency" data-cal-url="https://calendly.com/ahmadbajwa3095?hide_gdpr_banner=1&background_color=ffffff&text_color=0c1220&primary_color=0769b4&utm_campaign=agency">
-              <p class="cal-lazy__msg">Loading available times…</p>
-            </div>
+          <Component src="src/components/shared/cal-loader.htm" />
+        </div>
             <p class="text-tagline-3 border-t border-stroke-2 px-4 py-3 text-center text-secondary/60">Calendar not loading? <a href="${partnerBook}" class="font-semibold text-primary-700 underline underline-offset-4">Open the booking page</a></p>
           </div>
         </div>

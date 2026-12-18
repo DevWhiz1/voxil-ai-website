@@ -23,11 +23,59 @@ const loadScript = () =>
 // Decides the thank-you page (separate URLs so GA4 can tell them apart).
 let calKind = 'business';
 
+// Hides the loader once Calendly reports in (any calendly.* message from this
+// box's iframe) or its iframe has loaded; a 15s fallback means it never sticks.
+const showLoader = (box) => {
+  const loader = box.querySelector('[data-cal-loader]');
+  if (!loader) return;
+  loader.classList.remove('is-done');
+  loader.removeAttribute('aria-hidden');
+};
+
+// Call after the old iframe is removed, so only the new one is watched.
+const watchReady = (box) => {
+  const loader = box.querySelector('[data-cal-loader]');
+  if (!loader) return;
+  let done = false;
+  const hide = () => {
+    if (done) return;
+    done = true;
+    loader.classList.add('is-done');
+    loader.setAttribute('aria-hidden', 'true');
+    window.removeEventListener('message', onMsg);
+  };
+  const onMsg = (e) => {
+    const frame = box.querySelector('iframe');
+    if (typeof e.origin === 'string' && e.origin.includes('calendly.com') && typeof e.data?.event === 'string' && e.data.event.startsWith('calendly.') && (!frame || e.source === frame.contentWindow)) hide();
+  };
+  window.addEventListener('message', onMsg);
+  const target = box.querySelector('[data-cal-target]') || box;
+  // Fallback only: the iframe's load event fires before Calendly draws its slots,
+  // so wait a little longer to avoid flashing an empty white box.
+  const watch = (f) => f.addEventListener('load', () => setTimeout(hide, 2500), { once: true });
+  const existing = target.querySelector('iframe');
+  if (existing) watch(existing);
+  else {
+    const mo = new MutationObserver(() => {
+      const f = target.querySelector('iframe');
+      if (f) {
+        mo.disconnect();
+        watch(f);
+      }
+    });
+    mo.observe(target, { childList: true, subtree: true });
+  }
+  setTimeout(hide, 15000);
+};
+
 export const mountCalendar = async (box, url, kind = 'business', location = 'booking_page') => {
   calKind = kind;
+  const target = box.querySelector('[data-cal-target]') || box;
+  showLoader(box);
   await loadScript();
-  box.innerHTML = '';
-  window.Calendly?.initInlineWidget({ url, parentElement: box });
+  target.innerHTML = '';
+  watchReady(box);
+  window.Calendly?.initInlineWidget({ url, parentElement: target });
   track('calendar_view', { location, type: kind });
 };
 
