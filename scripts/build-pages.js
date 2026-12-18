@@ -236,7 +236,7 @@ writePartial('sticky-cta.htm', stickyBar());
 writePartial('footer-locations.htm', footerLocations());
 writePartial('home-trades.htm', homeTrades());
 writePartial('home-problem.htm', homeProblem());
-writePartial('home-try.htm', homeTry(chatWidget({ bot: 'plumber-demo', title: 'Sample Plumbing Co.', subtitle: 'AI receptionist, online now', greeting: 'Thanks for contacting Sample Plumbing Co. I am the AI assistant. What is going on with your plumbing today?', suggestions: ['My kitchen sink is backing up', 'I smell gas', 'What does a service call cost?'] }), demoButton('try')));
+writePartial('home-try.htm', homeTry(chatWidget({ bot: 'any-demo', title: 'AI receptionist demo', subtitle: 'Online now', greeting: 'Hi, I am an AI receptionist demo. What kind of business should I be today?', suggestions: ['Be a plumber', 'Be a med spa', 'Be a dental office', 'Be a law firm'] }), demoButton('try')));
 writePartial('home-system.htm', homeSystem());
 writePartial('home-process.htm', homeProcess());
 writePartial('home-proof.htm', homeProof());
@@ -264,10 +264,10 @@ const planLines = PLANS.head.slice(1).map((h, i) => {
 
 const KEY_FACTS = [
   '## Key facts',
-  '- What it is: Voxilai builds complete growth systems for plumbers and home service businesses: every call answered, every lead followed up, every job booked. It is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.',
+  '- What it is: Voxilai builds the AI receptionist, follow-up and booking system for local businesses (home services first: plumbers, HVAC, electricians, roofers), and white label AI and GoHighLevel fulfillment for marketing agencies. Every call answered, every lead followed up, every job booked. It is an AI automation agency (a done-for-you service), not a software product or app. Also written "Voxil AI". It is not connected to other products or apps with similar names.',
   '- Founder: Abdul Moeez.',
   `- Website: ${U}/ · YouTube: https://www.youtube.com/@voxilai · LinkedIn: https://www.linkedin.com/company/voxilai/ · Clutch: https://clutch.co/profile/voxil-ai`,
-  '- Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. First market: Texas, starting with the Houston area; other US states served remotely.',
+  '- Main focus: complete growth systems for home service businesses (plumbers, HVAC, roofers, electricians): website, local search and Google Maps, AI receptionist, chatbot, and CRM follow-up. Serves businesses across the United States remotely.',
   `- Trial: every Voxilai service comes with a 14-day free trial. Details: ${U}/support/`,
   '- Who it serves: small and service businesses (home services, HVAC, roofing, clinics, med spas, law firms, real estate) and marketing agencies that resell the work white label.',
   '- Main services: done-for-you AI receptionists, AI voice agents (built on Vapi and Retell AI), AI chatbots, missed call text back and lead follow-up, GoHighLevel setup, expert builds, migration, snapshots and SaaS mode, and white label GoHighLevel and AI fulfillment for agencies.',

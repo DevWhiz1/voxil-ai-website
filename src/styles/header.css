@@ -268,3 +268,25 @@ Dark premium nav
 @media (min-width: 1024px) {
   .sticky-cta { display: none; }
 }
+
+/* Industries dropdown */
+.site-dd { position: relative; }
+.site-dd__btn { display: inline-flex; align-items: center; gap: 0.25rem; }
+.site-dd__btn[aria-expanded='true'] svg { transform: rotate(180deg); }
+.site-dd__btn svg { transition: transform 0.2s; }
+.site-dd__panel {
+  position: absolute; top: calc(100% + 0.75rem); left: 50%; transform: translateX(-50%);
+  display: grid; grid-template-columns: repeat(2, minmax(11rem, 1fr)); gap: 0.25rem 1.5rem;
+  padding: 1.25rem 1.5rem; border-radius: 1.25rem; background: #fff;
+  border: 1px solid rgba(7, 105, 180, 0.12); box-shadow: 0 24px 60px -24px rgba(7, 105, 180, 0.45);
+}
+.site-dd__panel[hidden] { display: none; }
+.site-dd__group { margin-bottom: 0.35rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(12, 18, 32, 0.5); }
+.site-dd__panel a { display: block; padding: 0.4rem 0.6rem; margin-left: -0.6rem; border-radius: 0.6rem; font-size: 0.95rem; font-weight: 500; color: #0c1220; }
+.site-dd__panel a:hover, .site-dd__panel a:focus-visible { background: #eef4fa; color: #05589a; }
+.site-dd__panel .site-dd__all { grid-column: 1 / -1; margin-top: 0.5rem; padding-top: 0.75rem; border-top: 1px solid rgba(12, 18, 32, 0.08); border-radius: 0; font-weight: 600; color: #05589a; }
+
+/* Mobile menu industry group */
+.site-mobile-group { margin-top: 0.75rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(12, 18, 32, 0.5); }
+.site-mobile-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 0.15rem 1rem; padding: 0.5rem 0 0.75rem; }
+.site-mobile-sub a { padding: 0.45rem 0; font-size: 0.95rem; font-weight: 500; color: rgba(12, 18, 32, 0.8); }

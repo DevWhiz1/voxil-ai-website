@@ -1,8 +1,8 @@
 export const seoData = {
   index: {
-    title: 'AI Receptionist & Booking System for Home Services | Voxilai',
+    title: 'AI Receptionist & Automation for Local Businesses | Voxilai',
     description:
-      'Every missed call is a lost job. We answer 24/7, text back missed calls and chase quotes. Live in 10 business days. From $97/mo, 14-day free trial.',
+      'Every missed call is a lost customer. We answer 24/7, text back missed calls and book into your calendar. Live in 10 business days. 14-day free trial.',
   },
   about: {
     title: 'About Voxilai: The Team Behind Your AI Front Desk',
@@ -22,6 +22,10 @@ export const seoData = {
   booked: {
     title: "You're Booked | Voxilai",
     description: 'Your free missed-call audit is booked. Here is what happens next and what to have ready.',
+  },
+  'booked-partner': {
+    title: 'Partner Call Booked | Voxilai',
+    description: 'Your white label partner call is booked. Here is what to have ready.',
   },
   faq: {
     title: 'AI Automation FAQ: Pricing, Timelines & Support | Voxilai',

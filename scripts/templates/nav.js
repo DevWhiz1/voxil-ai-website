@@ -13,8 +13,8 @@ const footCol = (title, links) => `
           <ul class="space-y-2.5">${links.join('')}</ul>
         </div>`;
 
-// Footer columns for trade owners: trades, the system, resources, company.
-// No industry or city lists (the audit: they read as a general agency).
+// Footer columns: industries (home services first), the system, resources,
+// company with For agencies. No city or country lists.
 const FOOTER_SYSTEM = [
   ['/services/ai-receptionist/', 'AI Receptionist'],
   ['/plumbers/missed-call-text-back/', 'Missed-Call Text-Back'],
@@ -32,11 +32,16 @@ const FOOTER_RESOURCES = [
 // ---------------------------------------------------------------------------
 export const footerLinks = () => `${HEADER_NOTE}
 <div class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4 lg:col-span-8">
-  ${footCol('Trades', [
+  ${footCol('Industries', [
     footLink('/plumbers/', 'Plumbers'),
     footLink('/hvac/', 'HVAC'),
     footLink('/electricians/', 'Electricians'),
     footLink('/roofers/', 'Roofers'),
+    footLink('/industries/medical-clinics/', 'Clinics'),
+    footLink('/industries/med-spas/', 'Med spas'),
+    footLink('/industries/real-estate/', 'Real estate'),
+    footLink('/industries/law-firms/', 'Legal'),
+    footLink('/industries/', 'All industries'),
   ])}
   ${footCol('The system', FOOTER_SYSTEM.map(([href, l]) => footLink(href, l)))}
   ${footCol('Resources', [
@@ -52,7 +57,7 @@ export const footerLinks = () => `${HEADER_NOTE}
     footLink('/support/', '14-day free trial'),
     footLink('/faq.html', 'FAQ'),
     footLink('/contact.html', 'Contact'),
-    footLink('/for-agencies/', 'For agencies'),
+    footLink('/for-agencies/', 'For agencies: white label'),
     footLink('/book-meeting.html', 'Book a call'),
   ])}
 </div>

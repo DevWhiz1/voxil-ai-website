@@ -1,38 +1,42 @@
 <!-- =========================
-Book a meeting | Calendly inline scheduler. Marketing agencies: /for-agencies/ (partner calls).
+Book a meeting: "Which describes you?" routes local businesses to the missed-call audit and agencies to a partner call.
 Calendly's widget.js appends the booking iframe to .calendly-inline-widget,
 so the element must stay empty.
 Colors match the site: white background, ink text, teal accents.
 ===========================-->
 <section class="section-soft section-pad-sm">
   <div class="main-container relative z-10">
-    <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-10">
-      <!-- What to expect -->
+    <!-- Step 1: which describes you? Sets the agenda, the calendar tag and the thank-you page (src/js/common/book-router.js). -->
+    <fieldset data-reveal class="book-choice" data-book-choice>
+      <legend class="book-choice__legend">Which describes you?</legend>
+      <label class="book-choice__opt">
+        <input type="radio" name="book-type" value="business" checked />
+        <span><strong>I run a local business</strong>Free missed-call audit for your calls, leads and reviews</span>
+      </label>
+      <label class="book-choice__opt">
+        <input type="radio" name="book-type" value="agency" />
+        <span><strong>I run an agency</strong>White label partner call about your clients and fulfillment</span>
+      </label>
+    </fieldset>
+
+    <div class="mt-8 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-10">
       <aside class="flex flex-col gap-5">
-        <div data-reveal class="glass-card glass-card-topline" style="--accent: #0769b4">
-          <p class="text-tagline-3 font-semibold tracking-[0.14em] text-secondary/60 uppercase">On the call</p>
+        <div data-reveal class="glass-card glass-card-topline" style="--accent: #0769b4" data-book-panel="business">
+          <p class="text-tagline-3 font-semibold tracking-[0.14em] text-secondary/60 uppercase">On the audit</p>
           <ol class="mt-5 space-y-5">
-            <li class="flex gap-4">
-              <span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0769b4">01</span>
-              <div>
-                <p class="text-tagline-1 font-semibold text-secondary">Your calls and leads</p>
-                <p class="text-tagline-2 mt-1 text-secondary/65">We look at your missed calls, how fast you reply to leads and your Google reviews.</p>
-              </div>
-            </li>
-            <li class="flex gap-4">
-              <span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0769b4">02</span>
-              <div>
-                <p class="text-tagline-1 font-semibold text-secondary">Where jobs are lost</p>
-                <p class="text-tagline-2 mt-1 text-secondary/65">After-hours calls, calls during jobs, quotes nobody chased. We show you which ones cost you most.</p>
-              </div>
-            </li>
-            <li class="flex gap-4">
-              <span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0284c7">03</span>
-              <div>
-                <p class="text-tagline-1 font-semibold text-secondary">A clear next step</p>
-                <p class="text-tagline-2 mt-1 text-secondary/65">A written list of fixes and the plan and price that fits, from our published pricing. No pressure.</p>
-              </div>
-            </li>
+            <li class="flex gap-4"><span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0769b4">01</span><div><p class="text-tagline-1 font-semibold text-secondary">Your calls and leads</p><p class="text-tagline-2 mt-1 text-secondary/65">We look at your missed calls, how fast you reply to leads and your Google reviews.</p></div></li>
+            <li class="flex gap-4"><span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0769b4">02</span><div><p class="text-tagline-1 font-semibold text-secondary">Where customers are lost</p><p class="text-tagline-2 mt-1 text-secondary/65">After-hours calls, calls while you’re busy, quotes nobody chased. We show you which cost you most.</p></div></li>
+            <li class="flex gap-4"><span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0284c7">03</span><div><p class="text-tagline-1 font-semibold text-secondary">A clear next step</p><p class="text-tagline-2 mt-1 text-secondary/65">A written list of fixes and the plan that fits, from our published pricing. No pressure.</p></div></li>
+          </ol>
+          <p class="text-tagline-3 mt-5 text-secondary/60">Have ready: rough call volume, average job or visit value, and the calendar or software you book in.</p>
+        </div>
+
+        <div data-reveal class="glass-card glass-card-topline" style="--accent: #0769b4" data-book-panel="agency" hidden>
+          <p class="text-tagline-3 font-semibold tracking-[0.14em] text-secondary/60 uppercase">On the partner call</p>
+          <ol class="mt-5 space-y-5">
+            <li class="flex gap-4"><span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0769b4">01</span><div><p class="text-tagline-1 font-semibold text-secondary">Your agency</p><p class="text-tagline-2 mt-1 text-secondary/65">How many clients you have and what you resell: GoHighLevel, voice AI, websites.</p></div></li>
+            <li class="flex gap-4"><span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0769b4">02</span><div><p class="text-tagline-1 font-semibold text-secondary">What’s stuck</p><p class="text-tagline-2 mt-1 text-secondary/65">What is slowing your fulfillment now, and which builds are waiting.</p></div></li>
+            <li class="flex gap-4"><span class="step-num size-10 shrink-0 text-tagline-2" style="--accent: #0284c7">03</span><div><p class="text-tagline-1 font-semibold text-secondary">Pricing and a pilot</p><p class="text-tagline-2 mt-1 text-secondary/65">Partner pricing for your volume, and a fixed quote on one real pilot project.</p></div></li>
           </ol>
         </div>
 
@@ -41,32 +45,31 @@ Colors match the site: white background, ink text, teal accents.
           <div class="mt-4 space-y-4">
             <div class="flex items-center gap-3">
               <img src="/images/team/abdulmoeez-160.webp" alt="Abdul Moeez" width="48" height="48" class="size-12 rounded-xl object-cover object-top" />
-              <div>
-                <p class="text-tagline-2 font-semibold text-secondary">Abdul Moeez</p>
-                <p class="text-tagline-3 text-primary-700">AI Automation Expert</p>
-              </div>
+              <div><p class="text-tagline-2 font-semibold text-secondary">Abdul Moeez</p><p class="text-tagline-3 text-primary-700">AI Automation Expert</p></div>
             </div>
             <div class="flex items-center gap-3">
               <img src="/images/team/ahmadali-160.webp" alt="Ahmad Ali" width="48" height="48" class="size-12 rounded-xl object-cover object-top" />
-              <div>
-                <p class="text-tagline-2 font-semibold text-secondary">Ahmad Ali</p>
-                <p class="text-tagline-3 text-sky-700">GoHighLevel Specialist</p>
-              </div>
+              <div><p class="text-tagline-2 font-semibold text-secondary">Ahmad Ali</p><p class="text-tagline-3 text-sky-700">GoHighLevel Specialist</p></div>
             </div>
           </div>
           <div class="hairline my-5 lg:mt-auto"></div>
           <ul class="check-list" style="--accent: #0769b4">
             <li class="text-tagline-2">30 minutes, free, no obligation</li>
-            <li class="text-tagline-2">Have ready: rough call volume, average job value, job software</li>
             <li class="text-tagline-2">Prefer writing? Email <a href="mailto:info@voxilai.tech" class="font-semibold text-primary-700 underline underline-offset-4">info@voxilai.tech</a></li>
           </ul>
         </div>
       </aside>
 
-      <!-- Scheduler -->
-      <div data-reveal class="flex flex-col">
-      <Component src="src/components/shared/calendly.htm" />
-      </div>
+      <!-- Scheduler. Each audience can point at its own Calendly event: set data-url-business / data-url-agency. -->
+      <div data-reveal class="cal-card flex flex-col">
+        <div class="cal-lazy" data-cal-box
+          data-url-business="https://calendly.com/ahmadbajwa3095?hide_gdpr_banner=1&background_color=ffffff&text_color=0c1220&primary_color=0769b4&utm_campaign=business"
+          data-url-agency="https://calendly.com/ahmadbajwa3095?hide_gdpr_banner=1&background_color=ffffff&text_color=0c1220&primary_color=0769b4&utm_campaign=agency">
+          <p class="cal-lazy__msg">Loading available times…</p>
+        </div>
+        <p class="text-tagline-3 border-t border-stroke-2 px-4 py-3 text-center text-secondary/60">
+          Calendar not loading? Email <a href="mailto:info@voxilai.tech" class="font-semibold text-primary-700 underline underline-offset-4">info@voxilai.tech</a> and we’ll send times.
+        </p>
       </div>
     </div>
   </div>

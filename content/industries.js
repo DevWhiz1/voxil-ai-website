@@ -5,8 +5,8 @@ const link = (href, text) => `<a href="${href}" class="text-primary-600 underlin
 export default {
   'real-estate': {
     noun: 'real-estate teams',
-    title: 'AI for Real Estate | Voice Agents & Follow-Up | Voxilai',
-    description: 'AI automation for real estate: instant lead response, AI ISA calls, showing booking and long-term nurture for agents and brokerages. Free call.',
+    title: 'AI Receptionist for Real Estate: Answer Every Lead Fast',
+    description: 'Buyer and seller leads go cold in minutes. We answer every call and enquiry 24/7, qualify it and book showings. Live in 10 business days. 14-day free trial.',
     h1: 'AI for real estate that <span class="text-gradient-teal">answers every lead</span>',
     lead: 'Instant response to portal and ad leads, AI ISA calls, showing booking and long-term nurture, so agents spend time with serious buyers and sellers, not chasing cold inquiries.',
     answer: '<strong>AI for real estate</strong> automates lead response and nurture for agents, brokerages and property managers. AI agents reply to portal, website and ad leads within seconds, qualify buyers, sellers and renters, book showings or valuations into agents’ calendars, and keep long-term leads warm until they’re ready to move.',
@@ -151,8 +151,8 @@ export default {
 
   'law-firms': {
     noun: 'law firms',
-    title: 'AI for Law Firms | Legal Intake & Receptionist | Voxilai',
-    description: 'AI automation for law firms: 24/7 AI legal intake, conflict-check prep, consultation booking and client updates, integrated with Clio. Free call.',
+    title: 'AI Receptionist for Law Firms: Intake Calls Answered 24/7',
+    description: 'Potential clients call the next firm when you don’t pick up. We answer intake calls 24/7, collect the details and book consultations. 14-day free trial.',
     h1: 'AI for law firms that <span class="text-gradient-teal">never misses an intake</span>',
     lead: '24/7 AI intake and reception that captures case details, screens for fit, books consultations and keeps clients updated, while your attorneys practice law.',
     answer: '<strong>AI for law firms</strong> automates client intake and communication: an AI receptionist answers calls and chats 24/7, gathers case facts, screens against your practice areas, books consultations, collects documents and sends status updates, escalating urgent or sensitive matters to staff and never giving legal advice.',
@@ -248,8 +248,8 @@ export default {
 
   'medical-clinics': {
     noun: 'medical practices',
-    title: 'AI Receptionist for Medical Offices & Clinics | Voxilai',
-    description: 'AI automation for medical clinics: AI receptionist, patient scheduling, reminders, intake forms and recall campaigns, booking-only. Free call.',
+    title: 'AI Receptionist for Clinics: Booking and Reminders 24/7',
+    description: 'Patients hang up when the line is busy. We handle booking, reminders and enquiry follow-up day and night. Live in 10 business days. 14-day free trial.',
     h1: 'AI for medical clinics that <span class="text-gradient-teal">frees the front desk</span>',
     lead: 'An AI receptionist that answers every patient call, books and reschedules, sends reminders and handles routine questions, with a clear path to staff for anything clinical.',
     answer: '<strong>AI for medical clinics</strong> automates patient communication: AI receptionists answer calls 24/7, schedule and reschedule appointments, send reminders, collect intake information, answer routine questions about hours, insurance and preparation, and route clinical or urgent matters to staff. It handles booking, reminders and enquiry follow-up only, not clinical or health records.',
@@ -297,8 +297,8 @@ export default {
 
   'med-spas': {
     noun: 'med spas',
-    title: 'AI for Med Spas | Consult Booking & DM Replies | Voxilai',
-    description: 'AI automation for med spas: instant replies to Instagram and ad leads, consultation booking with deposits, reminders and rebooking. Free strategy call.',
+    title: 'AI Receptionist for Med Spas: Fewer No-Shows, More Rebooks',
+    description: 'No-shows and slow replies cost med spas bookings. We answer every call and DM, send reminders and rebook clients automatically. 14-day free trial.',
     h1: 'AI for med spas that <span class="text-gradient-teal">books consultations 24/7</span>',
     lead: 'Reply to Instagram DMs and ad leads instantly, book consultations with deposits, remind clients when treatments are due and fill your calendar, without adding front-desk staff.',
     answer: '<strong>AI for med spas</strong> automates the client journey: AI agents reply instantly to Instagram, Facebook, website and ad inquiries, answer treatment and pricing questions within approved guidelines, book consultations with deposits, send pre- and post-care messages, and prompt clients to rebook when treatments are due.',

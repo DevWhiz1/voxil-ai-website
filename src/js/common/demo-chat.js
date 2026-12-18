@@ -36,6 +36,20 @@ const PLUMBER_REPLIES = [
   [/book|appointment|schedule|come out|time/i, 'I can book that. I have tomorrow at 8:00 AM or 1:00 PM. Which works better, and what is the service address?'],
   [/real|robot|ai|human|who built/i, `I am an AI receptionist demo built by Voxilai. It can be set up on your own number with your prices and service area: ${SITE}/book-meeting.html`],
 ];
+// Any-business demo (homepage) when the API is unreachable: remembers the chosen business.
+const anyDemoReply = (text, state) => {
+  const m = text.match(/\b(?:be|as|am|run|i'm|im)\s+(?:a|an)?\s*([a-z][a-z &-]{2,30})/i);
+  if (!state.biz && m) {
+    state.biz = m[1].trim().replace(/[.!?]$/, '');
+    return `Great, I'm now the AI assistant for Sample ${state.biz.replace(/\b\w/g, (c) => c.toUpperCase())}. Go ahead and call in as a customer: what can I help you with today?`;
+  }
+  if (!state.biz) return 'What kind of business should I be today? For example a plumber, an HVAC company, a med spa, a dental office or a law firm.';
+  if (/price|cost|how much|charge|fee/i.test(text)) return 'The business confirms pricing directly, so I will not guess. I can book you in and they will go over it with you. Does tomorrow at 10:00 AM or 2:00 PM work?';
+  if (/gas|smoke|fire|emergenc|urgent|burst|flood/i.test(text)) return 'If anyone is in danger, please get to safety and call 911 now. I am alerting the on-call person right away. What is the address?';
+  if (/real|robot|ai|human|who built/i.test(text)) return `I am an AI receptionist demo built by Voxilai. It can be set up on your own number with your services and prices: ${SITE}/book-meeting.html`;
+  return 'I can help with that. Can I take your name and the best number to reach you, and would tomorrow at 10:00 AM or 2:00 PM work?';
+};
+
 const PLUMBER_DEFAULT = 'Thanks for calling Sample Plumbing Co., I am the AI assistant. What is going on with your plumbing today, and what is the service address?';
 
 // Funnel bots fall back to the FAQ on their own page.
@@ -56,7 +70,9 @@ const faqReply = (text) => {
   return best || 'Happy to help! The quickest way to get started is the short form at the top of this page, it takes about 30 seconds.';
 };
 
+const scriptedState = {};
 const scripted = (bot, text) => {
+  if (bot === 'any-demo') return anyDemoReply(text, scriptedState);
   if (bot === 'plumber-demo') return (PLUMBER_REPLIES.find(([re]) => re.test(text)) || [null, PLUMBER_DEFAULT])[1];
   if (bot !== 'voxil') return faqReply(text);
   const hit = VOXIL_REPLIES.find(([re]) => re.test(text));

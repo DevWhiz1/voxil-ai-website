@@ -6,9 +6,9 @@
 const link = (href, text) => `<a href="${href}" class="font-semibold text-primary-700 underline underline-offset-4">${text}</a>`;
 
 export const hub = {
-  title: 'White Label GHL Fulfillment & AI Automation | Voxilai',
+  title: 'White Label AI Voice Agents and GHL Fulfillment | Voxilai',
   description:
-    'White label GHL fulfillment and AI automation for agencies: GoHighLevel builds, AI voice agents and chatbots delivered in your accounts, under your brand.',
+    'We build AI agents, GHL systems and websites under your brand. Your clients never hear our name. Book a partner call.',
   h1: 'White label GHL fulfillment and <span class="text-gradient-teal">AI automation for agencies</span>',
   lead: 'White label GHL fulfillment for agencies that sold the work and need it built. We build it under your brand, inside your accounts, and your client never hears our name: GoHighLevel, AI voice and chat agents, funnels, websites and automations.',
   answer:

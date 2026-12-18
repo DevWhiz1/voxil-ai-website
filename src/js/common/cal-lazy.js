@@ -19,33 +19,39 @@ const loadScript = () =>
     document.head.appendChild(s);
   });
 
-const mount = async (box) => {
+// Which audience the visible calendar is for: 'business' or 'agency'.
+// Decides the thank-you page (separate URLs so GA4 can tell them apart).
+let calKind = 'business';
+
+export const mountCalendar = async (box, url, kind = 'business', location = 'booking_page') => {
+  calKind = kind;
   await loadScript();
   box.innerHTML = '';
-  window.Calendly?.initInlineWidget({ url: box.dataset.calUrl, parentElement: box });
-  track('calendar_view', { location: 'final' });
+  window.Calendly?.initInlineWidget({ url, parentElement: box });
+  track('calendar_view', { location, type: kind });
 };
 
-const box = document.querySelector('[data-cal-lazy]');
-if (box && 'IntersectionObserver' in window) {
+// Lazy calendars (closing CTA on most pages, partner CTA on /for-agencies/).
+document.querySelectorAll('[data-cal-lazy]').forEach((box) => {
+  if (!('IntersectionObserver' in window)) return;
   const io = new IntersectionObserver(
     (entries) => {
       if (entries.some((e) => e.isIntersecting)) {
         io.disconnect();
-        mount(box);
+        mountCalendar(box, box.dataset.calUrl, box.dataset.calKind || 'business', 'final');
       }
     },
     { rootMargin: '400px 0px' }
   );
   io.observe(box);
-}
+});
 
-// Any Calendly booking on the site: record it and show the thank-you page.
+// Any Calendly booking on the site: record it and show the matching thank-you page.
 let booked = false;
 window.addEventListener('message', (e) => {
   if (booked || typeof e.origin !== 'string' || !e.origin.includes('calendly.com')) return;
   if (e.data?.event !== 'calendly.event_scheduled') return;
   booked = true;
-  trackLead('booking_complete', { location: box ? 'final' : 'booking_page' });
-  setTimeout(() => window.location.assign('/booked.html'), 600);
+  trackLead(calKind === 'agency' ? 'partner_booking_complete' : 'booking_complete', { type: calKind });
+  setTimeout(() => window.location.assign(calKind === 'agency' ? '/booked-partner.html' : '/booked.html'), 600);
 });

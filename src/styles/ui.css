@@ -2303,3 +2303,21 @@
 .post-cta__text { margin-top: 0.4rem; font-size: 0.95rem; color: rgb(12 18 32 / 0.7); }
 .post-cta__actions { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .post-cta__actions a { text-decoration: none; }
+
+/* Hero: two small audience links under the buttons. */
+.hero-paths { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+.hero-paths a { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.95rem; font-weight: 600; color: #05589a; text-decoration: underline; text-decoration-color: rgb(7 105 180 / 0.35); text-underline-offset: 4px; }
+.hero-paths a::after { content: '→'; text-decoration: none; }
+.hero-paths a:hover { text-decoration-color: currentColor; }
+
+/* Booking page: "Which describes you?" */
+.book-choice { display: grid; gap: 0.75rem; border: 0; padding: 0; margin: 0; }
+@media (min-width: 768px) { .book-choice { grid-template-columns: 1fr 1fr; } }
+.book-choice__legend { grid-column: 1 / -1; margin-bottom: 0.75rem; font-size: 1.25rem; font-weight: 700; color: #0c1220; }
+.book-choice__opt { position: relative; display: flex; gap: 0.9rem; align-items: flex-start; padding: 1.1rem 1.25rem; border-radius: 1.1rem; background: #fff; border: 1.5px solid rgb(12 18 32 / 0.1); cursor: pointer; transition: border-color 0.2s, box-shadow 0.2s; }
+.book-choice__opt:hover { border-color: rgb(7 105 180 / 0.4); }
+.book-choice__opt:has(input:checked) { border-color: #0769b4; box-shadow: 0 0 0 1px #0769b4, 0 18px 40px -26px rgb(7 105 180 / 0.6); background: #f5faff; }
+.book-choice__opt:has(input:focus-visible) { outline: 2px solid #0769b4; outline-offset: 3px; }
+.book-choice__opt input { margin-top: 0.3rem; width: 1.1rem; height: 1.1rem; accent-color: #0769b4; flex: none; }
+.book-choice__opt span { display: block; font-size: 0.925rem; color: rgb(12 18 32 / 0.66); }
+.book-choice__opt strong { display: block; margin-bottom: 0.15rem; font-size: 1.05rem; color: #0c1220; }

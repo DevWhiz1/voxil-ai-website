@@ -58,11 +58,40 @@ const initCurrentLink = () => {
   });
 };
 
+// Industries dropdown: click or Enter/Space toggles, Escape and outside clicks close.
+const initDropdowns = () => {
+  document.querySelectorAll('[data-dd]').forEach((dd) => {
+    const btn = dd.querySelector('[data-dd-btn]');
+    const panel = dd.querySelector('[data-dd-panel]');
+    const set = (open) => {
+      btn.setAttribute('aria-expanded', String(open));
+      panel.hidden = !open;
+    };
+    btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+    dd.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        set(false);
+        btn.focus();
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!dd.contains(e.target)) set(false);
+    });
+    dd.addEventListener('focusout', (e) => {
+      if (!dd.contains(e.relatedTarget)) set(false);
+    });
+    // Light up "Industries" on any industry page.
+    const current = normalise(window.location.pathname);
+    if ((btn.dataset.navSection || '').split(' ').some((p) => p && current.startsWith(p))) btn.classList.add('is-current');
+  });
+};
+
 const init = () => {
   const header = document.querySelector('.site-header');
   if (header) initScrollState(header);
   initProgress();
   initCurrentLink();
+  initDropdowns();
 };
 
 if (document.readyState === 'loading') {

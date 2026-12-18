@@ -10,13 +10,35 @@ State classes are applied by src/js/common/header.js
       </a>
 
       <nav class="site-bar__nav hidden lg:flex" aria-label="Primary">
-        <a href="/plumbers/" data-nav-link class="site-nav-link">Plumbers</a>
-        <a href="/hvac/" data-nav-link class="site-nav-link">HVAC</a>
-        <a href="/electricians/" data-nav-link class="site-nav-link">Electricians</a>
-        <a href="/roofers/" data-nav-link class="site-nav-link">Roofers</a>
+        <div class="site-dd" data-dd>
+          <button type="button" class="site-nav-link site-dd__btn" aria-expanded="false" aria-controls="industries-menu" data-dd-btn data-nav-section="/plumbers/ /hvac/ /electricians/ /roofers/ /industries/">
+            Industries
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" /></svg>
+          </button>
+          <div class="site-dd__panel" id="industries-menu" data-dd-panel hidden>
+            <div>
+              <p class="site-dd__group">Home services</p>
+              <a href="/plumbers/">Plumbers</a>
+              <a href="/hvac/">HVAC</a>
+              <a href="/electricians/">Electricians</a>
+              <a href="/roofers/">Roofers</a>
+            </div>
+            <div>
+              <p class="site-dd__group">Health and wellness</p>
+              <a href="/industries/medical-clinics/">Clinics</a>
+              <a href="/industries/med-spas/">Med spas</a>
+              <p class="site-dd__group mt-4">Professional</p>
+              <a href="/industries/real-estate/">Real estate</a>
+              <a href="/industries/law-firms/">Legal</a>
+            </div>
+            <a href="/industries/" class="site-dd__all">All industries</a>
+          </div>
+        </div>
         <a href="/pricing/" data-nav-link class="site-nav-link">Pricing</a>
-        <a href="/about.html" data-nav-link class="site-nav-link">About</a>
         <a href="/for-agencies/" data-nav-link class="site-nav-link">For agencies</a>
+        <a href="/about.html" data-nav-link class="site-nav-link">About</a>
+        <a href="/blog/" data-nav-link class="site-nav-link">Blog</a>
+        <a href="/contact.html" data-nav-link class="site-nav-link">Contact</a>
       </nav>
 
       <div class="site-bar__actions hidden lg:flex">

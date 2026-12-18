@@ -10,8 +10,10 @@ Events:
 - demo_call_click:   a "Call our AI" link (data-demo-call="<location>")
 - browser_demo_start: first message sent in the browser demo chat
 - calendar_view:     the booking calendar was shown (booking page or final CTA)
-- booking_complete:  Calendly's "event scheduled" message (src/js/common/cal-lazy.js),
-                     then the visitor lands on /booked.html
+- booking_complete:  a local business booked (Calendly "event scheduled", see
+                     src/js/common/cal-lazy.js), then /booked.html
+- partner_booking_complete: an agency booked a partner call, then /booked-partner.html
+- book_type_select:  "Which describes you?" answered on the booking page
 - booking_page_view: the booking page was opened (top of the booking funnel)
 - form_submit:       the contact form was sent successfully
 - calculator_used:   the missed-call calculator returned a result
@@ -76,7 +78,6 @@ export const trackLead = (name, params = {}) => {
 
 if (window.location.pathname.startsWith('/book-meeting')) {
   track('booking_page_view');
-  track('calendar_view', { location: 'booking_page' });
 }
 
 document.addEventListener('click', (e) => {

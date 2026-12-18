@@ -23,6 +23,11 @@
       "permanent": true
     },
     {
+      "source": "/white-label{/}?",
+      "destination": "/for-agencies/",
+      "permanent": true
+    },
+    {
       "source": "/services.html",
       "destination": "/services/",
       "statusCode": 301

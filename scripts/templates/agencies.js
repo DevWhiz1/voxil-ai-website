@@ -19,6 +19,8 @@ import {
   webPageSchema,
   deepDive,
   video,
+  featureCard,
+  videoGallery,
 } from '../lib/ui.js';
 
 const MODEL_SLUGS = ['white-label-fulfillment', 'dedicated-ghl-va', 'white-label-support-desk', 'per-project-overflow'];
@@ -133,115 +135,114 @@ export const renderAgencyHub = (c) => {
     { name: 'For Agencies', url: path },
   ];
 
+  const priceSheet = `mailto:${SITE.email}?subject=${encodeURIComponent('White label price sheet')}&body=${encodeURIComponent('Hi Voxilai, please send the white label price sheet. Agency name: \nNumber of clients: \nWhat we resell (GHL, voice AI, websites): ')}`;
+  const partnerBook = '/book-meeting.html?type=agency&source=agency-page';
+  const vids = videoGallery(['ai-receptionist-ghl', 'construction-ghl-system', 'missed-call-text-back'], { self: path });
+
   const body = [
-    hero({ crumbs, eyebrowText: 'For Agencies', accent: '#0769b4', h1: c.h1, lead: c.lead, answer: c.answer, answerLabel: 'Partner snapshot', facts: c.facts, pills: c.pills, primary: 'Book a free partner call', secondary: { label: 'See the partner models', href: '#models' } }),
+    hero({ crumbs, eyebrowText: 'White label for agencies', accent: '#0769b4', h1: 'Sell AI voice agents and GHL builds <span class="text-gradient-teal">under your brand</span>', lead: 'We build them. You keep the client. AI voice and chat agents, GoHighLevel snapshots and workflows, websites, and missed-call and review systems, delivered in your sub-accounts.', answer: c.answer, answerLabel: 'Partner snapshot', facts: c.facts, pills: c.pills, primary: 'Book a partner call', primaryHref: partnerBook, primaryCta: 'agency_hero_book', secondary: { label: 'Get the white label price sheet', href: priceSheet } }),
 
     `
-    <section class="section-soft section-pad" id="models">
-      <span class="top-glow" aria-hidden="true"></span>
+    <section class="section-soft section-pad section-seam" id="pain">
       <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'Partner models', title: 'Four ways agencies <span class="text-gradient-teal">work with us</span>', lead: c.modelsIntro })}
+        ${sectionHead({ eyebrowText: 'The problem', title: 'Selling it is the easy part. <span class="text-gradient-teal">Delivering it is where agencies stall.</span>' })}
+        <div class="grid gap-4 md:grid-cols-3">
+          ${featureCard({ title: 'Hiring builders is slow', desc: 'Good GoHighLevel and voice AI builders take months to find and train, and the work doesn’t wait.', icon: 'users' })}
+          ${featureCard({ title: 'Delivery stalls when you close', desc: 'A good sales month becomes a backlog. Launch dates slip and new clients start the relationship waiting.', icon: 'clock' })}
+          ${featureCard({ title: 'Broken setups cause churn', desc: 'A workflow that misfires or a voice agent that fumbles calls is the fastest way to lose a retainer.', icon: 'refresh' })}
+        </div>
+      </div>
+    </section>`,
+
+    `
+    <section class="section-base section-pad section-seam" id="scope">
+      <div class="main-container relative z-10">
+        ${sectionHead({ eyebrowText: 'What we fulfill', title: 'The work agencies <span class="text-gradient-teal">hand us most</span>' })}
         <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          ${MODEL_SLUGS.map((s) => {
-            const m = metaFor(s);
-            return linkCard({ href: agencyUrl(s), title: m.name, desc: m.short, icon: m.icon, accent: m.accent, cta: 'See how it works' });
-          }).join('')}
-        </div>
-        <div data-reveal class="mt-5 flex flex-col items-start justify-between gap-4 rounded-2xl border border-primary-500/25 p-6 sm:flex-row sm:items-center md:p-7" style="background: linear-gradient(150deg, #eef6fd 0%, #ffffff 60%, #eef6fd 100%)">
-          <div class="flex items-center gap-4">
-            <span class="icon-tile" style="--accent: #1d8fe1">${icon('mic')}</span>
-            <div>
-              <p class="text-heading-6 font-semibold text-secondary">Sell AI voice agents and chatbots as your own</p>
-              <p class="text-tagline-2 mt-1 text-secondary/65">Custom Vapi and Retell agents connected to your clients’ GoHighLevel accounts.</p>
-            </div>
-          </div>
-          <a href="${agencyUrl('white-label-ai-agents')}" class="cta cta-md cta-teal shrink-0">White label AI agents${arrow()}</a>
+          ${linkCard({ href: agencyUrl('white-label-ai-agents'), title: 'Voice and chat agents', desc: 'Vapi and Retell voice agents and chatbots, with the booking logic behind them, branded as yours.', icon: 'mic', cta: 'White label AI agents' })}
+          ${linkCard({ href: agencyUrl('white-label-fulfillment'), title: 'GHL snapshots and workflows', desc: 'Sub-accounts, pipelines, workflows, calendars and snapshots you can reuse across clients.', icon: 'layers', cta: 'GHL fulfillment' })}
+          ${linkCard({ href: '/services/website-design/', title: 'Websites', desc: 'GoHighLevel and WordPress sites, wired to the CRM and tested before your client sees them.', icon: 'desktop', cta: 'Websites' })}
+          ${linkCard({ href: '/plumbers/missed-call-text-back/', title: 'Missed-call and review systems', desc: 'Missed-call text-back, quote follow-up and review requests, ready to resell to local businesses.', icon: 'chat', cta: 'See the system' })}
         </div>
       </div>
     </section>`,
 
     `
-    <section class="section-base section-pad section-seam">
+    <section class="section-soft section-pad section-seam" id="handoff">
       <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'In detail', title: 'The four models, <span class="text-gradient-warm">in detail</span>', lead: 'Same team behind all four. What changes is who holds the brief and how you pay for it.' })}
-        <div class="space-y-4">
-          ${c.details
-            .map((d, i) => {
-              const m = metaFor(d.slug);
-              return `
-          <article data-reveal class="glass-card grid gap-5 md:grid-cols-[auto_1fr_auto] md:items-start" style="--accent: ${m.accent}">
-            <span class="step-num" style="--accent: ${m.accent}">${String(i + 1).padStart(2, '0')}</span>
-            <div>
-              <h3 class="text-heading-6 font-semibold text-secondary">${m.name}</h3>
-              <p class="text-tagline-1 mt-2 text-secondary/70">${d.body}</p>
-              <p class="text-tagline-2 mt-3 text-secondary/75"><strong class="text-secondary">Best when:</strong> ${d.best}</p>
-            </div>
-            <a href="${agencyUrl(d.slug)}" class="link-arrow shrink-0 self-center" style="color: color-mix(in srgb, ${m.accent} 70%, #0c1220)">Full detail${arrow()}</a>
-          </article>`;
-            })
-            .join('')}
-        </div>
+        ${sectionHead({ eyebrowText: 'How the handoff works', title: 'Your brief. Our build. <span class="text-gradient-teal">Your client’s account.</span>', lead: 'You get a fixed price and a delivery date before we start. We talk in your Slack or WhatsApp, and your client only ever sees you.' })}
+        ${stepsBlock({ accent: '#0769b4', steps: [
+          { title: 'Your brief', desc: 'Send the scope, your snapshot or SOPs, and access to the sub-account.' },
+          { title: 'Our build', desc: 'We build and test it inside your account, following your naming rules.' },
+          { title: 'Your review', desc: 'You get an unbranded Loom walkthrough and notes. We fix anything you flag.' },
+          { title: 'Delivered', desc: 'Live in your client’s sub-account, presented as your team’s work.' },
+        ] })}
       </div>
     </section>`,
 
-    fitBlock(c.fit, c.notFit),
-
     `
-    <section class="section-base section-pad section-seam">
+    <section class="section-base section-pad section-seam" id="rules">
       <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'Scope', title: 'What we take <span class="text-gradient-teal">off your plate</span>', lead: 'The work agencies hand us most, all delivered under your brand.' })}
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          ${c.scope.map((s, i) => linkCard({ href: s.href, title: s.title, desc: s.desc, icon: s.icon, accent: ['#0769b4', '#1d8fe1', '#0769b4', '#0284c7', '#6bb3ec', '#0769b4'][i], cta: 'See the service' })).join('')}
+        <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16">
+          ${sectionHead({ eyebrowText: 'Your rules', title: 'Your clients never <span class="text-gradient-teal">hear our name</span>' })}
+          <div data-reveal>${checkList(['NDA on request, signed before you share anything', 'No contact with your clients unless you ask us to', 'Unbranded docs and Loom walkthroughs you can send as your own', 'Everything we build lives in your accounts and stays yours'], '#0769b4')}</div>
         </div>
       </div>
     </section>`,
 
     `
-    <section class="section-soft section-pad section-seam">
-      <span class="grid-field" aria-hidden="true"></span>
+    <section class="section-soft section-pad section-seam" id="proof">
       <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'Getting started', title: 'How a partnership <span class="text-gradient-warm">starts</span>', lead: 'Low risk by design: judge us on one real project first.', center: true })}
-        ${stepsBlock({ steps: c.steps, accent: '#0769b4' })}
+        ${sectionHead({ eyebrowText: 'Proof', title: 'Watch the builds <span class="text-gradient-teal">before you hand us one</span>', lead: 'Recorded builds from our own demo accounts, every step on screen. Demo funnels and sample businesses are labeled as demos.' })}
+        ${vids.html}
+        <div data-reveal class="mt-8 flex flex-wrap gap-3">
+          <a href="/portfolio/" class="cta cta-md cta-ghost">See demo builds${arrow()}</a>
+          <a href="https://www.youtube.com/@voxilai" target="_blank" rel="noopener" class="cta cta-md cta-ghost">More on YouTube</a>
+        </div>
       </div>
     </section>`,
 
     `
-    <section class="section-base section-pad section-seam">
-      <div class="main-container relative z-10">
-        ${sectionHead({ eyebrowText: 'Compare', title: c.compare.title, lead: c.compare.lead })}
-        ${dataTable(c.compare)}
-      </div>
-    </section>`,
-
-    `
-    <section class="section-soft section-pad section-seam" id="pricing">
+    <section class="section-base section-pad section-seam" id="pricing">
       <div class="main-container relative z-10">
         <div class="mx-auto max-w-6xl">
-          ${sectionHead({ eyebrowText: 'Partner plans', title: 'What does a white-label partner <span class="text-gradient-teal">cost?</span>', lead: 'Every plan is quoted after a free partner call, based on your volume and the support you need.', center: true })}
-          ${planCards({ plans: PARTNER_PLANS, note: 'Support desk and larger programs are quoted too. Send us the scope and we reply with a fixed price and a delivery date.' })}
+          ${sectionHead({ eyebrowText: 'Partner plans', title: 'What does a white label partner <span class="text-gradient-teal">cost?</span>', lead: 'Partner pricing depends on your volume and the support you need. Get the price sheet by email, or we walk you through it on a partner call.', center: true })}
+          ${planCards({ plans: PARTNER_PLANS, note: `<a href="${priceSheet}" data-cta="agency_pricesheet">Email me the white label price sheet</a>` })}
         </div>
       </div>
     </section>`,
+
+    faqBlock({ faqs: c.faqs, title: 'White label partner <span class="text-gradient-teal">FAQ</span>', lead: 'What agencies ask before handing us their first project.' }),
 
     `
-    <section class="section-base section-pad section-seam">
+    <section class="section-base section-pad" id="book" aria-labelledby="partner-book-title">
       <div class="main-container relative z-10">
-        <div data-reveal class="glass-card grid items-center gap-6 md:grid-cols-[auto_1fr_auto] md:p-8">
-          <div class="flex -space-x-4">
-            <img src="/images/team/abdulmoeez-160.webp" alt="Abdul Moeez" width="64" height="64" loading="lazy" class="size-16 rounded-2xl object-cover object-top ring-4 ring-white" />
-            <img src="/images/team/ahmadali-160.webp" alt="Ahmad Ali" width="64" height="64" loading="lazy" class="size-16 rounded-2xl object-cover object-top ring-4 ring-white" />
+        <div class="grid items-start gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+          <div class="lg:sticky lg:top-28">
+            ${eyebrow('Partner call, 30 minutes')}
+            <h2 id="partner-book-title" data-reveal class="text-heading-4 sm:text-heading-3 font-semibold tracking-tight text-secondary">Let’s talk about <span class="text-gradient-teal">your backlog</span></h2>
+            <p data-reveal class="text-tagline-1 mt-5 text-secondary/70">Tell us how many clients you have, what you resell and what is stuck. You leave with partner pricing and a fixed quote on one pilot project.</p>
+            <div data-reveal class="mt-8 flex flex-wrap gap-3">
+              <a href="${partnerBook}" class="cta cta-lg cta-coral" data-cta="agency_final_book">Book a partner call${arrow()}</a>
+              <a href="${priceSheet}" class="cta cta-lg cta-ghost" data-cta="agency_final_pricesheet">Get the price sheet</a>
+            </div>
+            <div data-reveal class="mt-8 flex items-center gap-3">
+              <div class="flex -space-x-3">
+                <img src="/images/team/abdulmoeez-160.webp" alt="" width="44" height="44" loading="lazy" class="size-11 rounded-full object-cover object-top ring-4 ring-white" />
+                <img src="/images/team/ahmadali-160.webp" alt="" width="44" height="44" loading="lazy" class="size-11 rounded-full object-cover object-top ring-4 ring-white" />
+              </div>
+              <p class="text-tagline-3 text-secondary/70">Abdul Moeez (AI automation) and Ahmad Ali (GoHighLevel) run every partnership personally.</p>
+            </div>
           </div>
-          <div>
-            <p class="text-heading-6 font-semibold text-secondary">Talk to the people who’ll build it</p>
-            <p class="text-tagline-2 mt-1 text-secondary/65">Abdul Moeez (AI automation) and Ahmad Ali (GoHighLevel) run every agency partnership personally. Email <a href="mailto:${SITE.email}" class="font-semibold text-primary-700 underline underline-offset-4">${SITE.email}</a> or book a call.</p>
+          <div data-reveal class="cal-card">
+            <div class="cal-lazy" data-cal-lazy data-cal-kind="agency" data-cal-url="https://calendly.com/ahmadbajwa3095?hide_gdpr_banner=1&background_color=ffffff&text_color=0c1220&primary_color=0769b4&utm_campaign=agency">
+              <p class="cal-lazy__msg">Loading available times…</p>
+            </div>
+            <p class="text-tagline-3 border-t border-stroke-2 px-4 py-3 text-center text-secondary/60">Calendar not loading? <a href="${partnerBook}" class="font-semibold text-primary-700 underline underline-offset-4">Open the booking page</a></p>
           </div>
-          <a href="/book-meeting.html" class="cta cta-md cta-coral shrink-0">Book a partner call${arrow()}</a>
         </div>
       </div>
     </section>`,
-
-    proofBlock(),
-    faqBlock({ faqs: c.faqs, title: 'White label partner <span class="text-gradient-teal">FAQ</span>', lead: 'What agencies ask before handing us their first project.' }),
   ].join('\n');
 
   const howTo = {
@@ -257,6 +258,7 @@ export const renderAgencyHub = (c) => {
     title: c.title,
     description: c.description,
     body,
+    sharedCta: false,
     schema: [webPageSchema({ path, title: c.title, description: c.description }), serviceSchema({ path, name: 'White label fulfillment for agencies', description: plain(c.answer), offers }), breadcrumbSchema(crumbs), faqSchema(c.faqs), howTo],
   });
 };
